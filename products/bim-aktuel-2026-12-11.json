@@ -1,0 +1,927 @@
+{
+  "schema_version": 1,
+  "brochure_id": "bim-aktuel-2026-12-11",
+  "currency": "TRY",
+  "products": [
+    {
+      "name": "KADİFE MANDAL TOKA ÇEŞİTLERİ",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 7500,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_8489_zcy_0019_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/kadife-mandal-toka-4-12/aktuel.aspx"
+    },
+    {
+      "name": "ŞEFFAF SU KOVASI ~10 L",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 9900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_9201_zcy_0008_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/seffaf-su-kovasi-10-l-4-12/aktuel.aspx"
+    },
+    {
+      "name": "PEDALLI TEMİZLİK SETİ ~14 L",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 31900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_4536_zcy_0006_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/pedalli-temizlik-seti-4-12/aktuel.aspx"
+    },
+    {
+      "name": "TEK FİYAT FIRÇA ÇEŞİTLERİ",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 3700,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_5400_zcy_0003_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/tek-fiyat-firca-cesitleri-4-12/aktuel.aspx"
+    },
+    {
+      "name": "TEK FİYAT MANDAL ÇEŞİTLERİ",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 4900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_103_zcy_0001_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/karma-mandal-cesitleri-4-12/aktuel.aspx"
+    },
+    {
+      "name": "ORTADAN AÇILIR KAPAKLI ÇÖP KOVASI ~10 L ~18x24x34 cm",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 9900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_2615_zcy_0009_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/ortadan-acilir-cop-kovasi-10-lt-4-12/aktuel.aspx"
+    },
+    {
+      "name": "TELEFON TUTUCU",
+      "brand": "Happy Life",
+      "quantity_text": null,
+      "price_minor": 1700,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_3434_zcy_0000_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/telefon-tutucu-4-12/aktuel.aspx"
+    },
+    {
+      "name": "ERZAK SAKLAMA KABI ~1700 ML",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 8900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_9129_zcy_0016_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/ucgen-uclu-erzak-saklama-kabi-1700-ml-4-12/aktuel.aspx"
+    },
+    {
+      "name": "ERZAK SAKLAMA KABI ~1000 ML",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 7500,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_2752_zcy_0015_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/ucgen-uclu-erzak-saklama-kabi-1000-ml-4-12/aktuel.aspx"
+    },
+    {
+      "name": "DOLAP İÇİ RAF",
+      "brand": "Okyanus Home",
+      "quantity_text": null,
+      "price_minor": 12500,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_9538_zcy_0004_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/dolap-ici-raf-4-12/aktuel.aspx"
+    },
+    {
+      "name": "ASKILI SIVI SABUNLUK",
+      "brand": "Okyanus Home",
+      "quantity_text": null,
+      "price_minor": 18900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_7393_zcy_0005_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/askili-sivi-sabunluk-4-12/aktuel.aspx"
+    },
+    {
+      "name": "DERİN ORGANİZER",
+      "brand": "Okyanus Home",
+      "quantity_text": null,
+      "price_minor": 7500,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_331_zcy_0002_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/derin-organizer-4-12/aktuel.aspx"
+    },
+    {
+      "name": "ÇOK AMAÇLI KAPAKLI SAKLAMA KUTUSU ~4 L",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 8900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_8426_zcy_0011_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/cok-amacli-kapakli-saklama-kutusu-4-lt-4-12/aktuel.aspx"
+    },
+    {
+      "name": "ÇOK AMAÇLI KAPAKLI SAKLAMA KUTUSU ~20 L",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 20900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_21_zcy_0010_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/cok-amacli-kapakli-saklama-kutusu-20-lt-4-12/aktuel.aspx"
+    },
+    {
+      "name": "SÜZGEÇLİ BADYA 4,5 L",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 6500,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_6402_zcy_0012_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/renkli-suzgecli-badya-4-5-litre-4-12/aktuel.aspx"
+    },
+    {
+      "name": "AHŞAP KAPAKLI ERZAK SAKLAMA KABI ~2,1 L 2x ~0,9 L",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 34900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_2396_zcy_0018_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/3-lu-ahsap-kapakli-erzak-saklama-kabi-4-12/aktuel.aspx"
+    },
+    {
+      "name": "AHŞAP TABANLI KEK FANUSU ~29x29x14 cm",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 37900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_8084_zcy_0014_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/ahsap-kek-fanusu-29-cm-4-12/aktuel.aspx"
+    },
+    {
+      "name": "ÇIRPICI ~34 cm",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 6500,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_9638_zcy_0013_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/abs-sapli-cirpici-4-12/aktuel.aspx"
+    },
+    {
+      "name": "DESENLİ SUFLE KABI",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 4500,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_3394_zcy_0017_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/kagit-10-lu-sufle-kabi-4-12/aktuel.aspx"
+    },
+    {
+      "name": "2 KATLI ÇEKMECELİ ORGANİZER",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 21900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_694_zcy_0007_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/2-katli-cekmeceli-organizer-4-12/aktuel.aspx"
+    },
+    {
+      "name": "KARNIYARIK TENCERE ~26 CM",
+      "brand": "CHEF'S",
+      "quantity_text": null,
+      "price_minor": 57900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_4072_zcyee_0020_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/chefs-karniyarik-tencere-26-cm-4-12/aktuel.aspx"
+    },
+    {
+      "name": "SİMLİ SOLİNGEN MEYVE BIÇAĞI",
+      "brand": "SOLİNGEN",
+      "quantity_text": null,
+      "price_minor": 13900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_4786_zcyee_0015_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/simli-solingen-3-lu-meyve-bicagi-4-12/aktuel.aspx"
+    },
+    {
+      "name": "ALÜMİNYUM DÖKÜM KEK KALIBI ÇEŞİTLERİ",
+      "brand": "ENGLISH HOME",
+      "quantity_text": null,
+      "price_minor": 39900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_9371_zcyee_0017_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/ehm-kek-kalibi-cesitleri-4-12/aktuel.aspx"
+    },
+    {
+      "name": "ÇELİK SÜZGEÇ ~17 CM",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 11900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_8915_zcyee_0014_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/celik-suzgec-17-cm-4-12/aktuel.aspx"
+    },
+    {
+      "name": "EMAYE KAPAKLI EMAYE TENCERE ~12 CM",
+      "brand": "CHEF'S PROFESSIONAL",
+      "quantity_text": null,
+      "price_minor": 39900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_6905_zcyee_0019_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/chefs-professional-emaye-kapakli-emaye-tencere-12-cm-4-12/aktuel.aspx"
+    },
+    {
+      "name": "RENDELİ ÇELİK KARIŞTIRMA KABI ~24 CM",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 49900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_2974_zcyee_0016_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/rendeli-celik-karistirma-kabi-24-cm-4-12/aktuel.aspx"
+    },
+    {
+      "name": "EMAYE TABAK/KASE ÇEŞİTLERİ",
+      "brand": "CHEFS' PROFESSIONAL",
+      "quantity_text": null,
+      "price_minor": 39900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_2248_zcyee_0018_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/chefs-professional-emaye-tabak-kase-cesitleri-4-12/aktuel.aspx"
+    },
+    {
+      "name": "DUO SAKLAMA KABI ~380 CC",
+      "brand": "LAV",
+      "quantity_text": null,
+      "price_minor": 5900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_9567_zcyee_0010_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/duo-saklama-kabi-380-cc-4-12/aktuel.aspx"
+    },
+    {
+      "name": "CAM KUPA SETİ ~200 ML",
+      "brand": "GLASS IN LOVE",
+      "quantity_text": null,
+      "price_minor": 22900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_4849_zcyee_0009_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/cam-kupa-seti-6li-200-ml-4-12/aktuel.aspx"
+    },
+    {
+      "name": "DESENLİ KAYIK SERVİS TABAĞI ~29x15 CM",
+      "brand": "BENANTE",
+      "quantity_text": null,
+      "price_minor": 15900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_3898_zcyee_0012_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/desenli-buyuk-boy-kayik-servis-tabagi-28-5x15-cm-4-12/aktuel.aspx"
+    },
+    {
+      "name": "DESENLİ KAYIK SERVİS TABAĞI ~25X13 CM",
+      "brand": "BENANTE",
+      "quantity_text": null,
+      "price_minor": 11900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_3104_zcyee_0011_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/desenli-kayik-servis-tabagi-25x13-cm-4-12/aktuel.aspx"
+    },
+    {
+      "name": "DESENLİ DİKDÖRTGEN SERVİS TABAĞI ~20X15,5 CM",
+      "brand": "BENANTE",
+      "quantity_text": null,
+      "price_minor": 10900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_1932_zcyee_0013_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/seramik-dikdortgen-tabak-20x16-cm-4-12/aktuel.aspx"
+    },
+    {
+      "name": "YILDIZ FİGÜRLÜ CAM BOROSİLİKAT KUPA ~440 ML",
+      "brand": "GLASS IN LOVE",
+      "quantity_text": null,
+      "price_minor": 24900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_3658_zcyee_0008_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/ici-yildiz-figurlu-cam-borosilikat-kupa-4-12/aktuel.aspx"
+    },
+    {
+      "name": "STANDLI BAMBU KAPAKLI CAM BAHARATLIK SETİ",
+      "brand": "GLASS IN LOVE",
+      "quantity_text": null,
+      "price_minor": 64900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_2467_zcyee_0007_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/borosilikat-6li-bambu-kapakli-standli-cam-baharatlik-4-12/aktuel.aspx"
+    },
+    {
+      "name": "TEK FİYAT PORSELEN TABAK ÇEŞİTLERİ",
+      "brand": "KÜTAHYA PORSELEN",
+      "quantity_text": null,
+      "price_minor": 7500,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_8918_zcyee_0021_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/tek-fiyat-porselen-tabak-cesitleri-4-12/aktuel.aspx"
+    },
+    {
+      "name": "INVITATION OVAL SERVİS TABAĞI ~17 CM",
+      "brand": "PAŞABAHÇE",
+      "quantity_text": null,
+      "price_minor": 10900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_3986_zcyee_0006_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/2li-invitation-oval-tabak-17-cm-4-12/aktuel.aspx"
+    },
+    {
+      "name": "INVITATION OVAL SERVİS TABAĞI ~29 CM",
+      "brand": "PAŞABAHÇE",
+      "quantity_text": null,
+      "price_minor": 8900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_6269_zcyee_0005_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/tekli-oval-invitation-tabak-29-cm-4-12/aktuel.aspx"
+    },
+    {
+      "name": "ICONIC KASE ~20 CM ~1580 CC",
+      "brand": "PAŞABAHÇE",
+      "quantity_text": null,
+      "price_minor": 8900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_9532_zcyee_0004_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/iconic-kase-20-cm-1540-cc-4-12/aktuel.aspx"
+    },
+    {
+      "name": "RAIN KASE ~185 CC",
+      "brand": "PAŞABAHÇE",
+      "quantity_text": null,
+      "price_minor": 11900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_4182_zcyee_0003_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/4lu-rain-kase-185-cc-4-12/aktuel.aspx"
+    },
+    {
+      "name": "RAIN KUPA ~300 CC",
+      "brand": "PAŞABAHÇE",
+      "quantity_text": null,
+      "price_minor": 14900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_6061_zcyee_0002_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/2li-rain-kupa-300-cc-4-12/aktuel.aspx"
+    },
+    {
+      "name": "RAIN MEŞRUBAT BARDAĞI ~350 CC",
+      "brand": "PAŞABAHÇE",
+      "quantity_text": null,
+      "price_minor": 9900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_6522_zcyee_0001_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/rain-mesrubat-bardagi-3lu-350-cc-4-12/aktuel.aspx"
+    },
+    {
+      "name": "RAIN SU BARDAĞI ~250 CC",
+      "brand": "PAŞABAHÇE",
+      "quantity_text": null,
+      "price_minor": 8900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_8792_zcyee_0000_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/rain-su-bardagi-3lu-250-cc-4-12/aktuel.aspx"
+    },
+    {
+      "name": "FİGÜRLÜ ÇOCUK ÇORAP ÇEŞİTLERİ",
+      "brand": "CASİLLİ",
+      "quantity_text": null,
+      "price_minor": 15900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_2974_tekss_0005_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/cocuk-corap-hayvan-figurlu-4-12/aktuel.aspx"
+    },
+    {
+      "name": "SÜTYEN ÇEŞİTLERİ",
+      "brand": "DAGİ",
+      "quantity_text": null,
+      "price_minor": 29900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_6120_tekss_0019_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/dagi-buyuk-beden-sutyen-cesitleri-4-12/aktuel.aspx"
+    },
+    {
+      "name": "SATEN İP ASKILI ATLET",
+      "brand": "DAGİ",
+      "quantity_text": null,
+      "price_minor": 18900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_3082_tekss_0018_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/dagi-buyuk-beden-ip-askili-atlet-4-12/aktuel.aspx"
+    },
+    {
+      "name": "BÜYÜK BEDEN BATO KÜLOT",
+      "brand": "DAGİ",
+      "quantity_text": null,
+      "price_minor": 21900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_1679_tekss_0017_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/dagi-buyuk-beden-bato-kulot-3-lu-4-12/aktuel.aspx"
+    },
+    {
+      "name": "ATLET ERKEK",
+      "brand": "KİĞILI DYNAMİC",
+      "quantity_text": null,
+      "price_minor": 14900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_5490_tekss_0011_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/kigili-erkek-buyuk-beden-atlet-4-12/aktuel.aspx"
+    },
+    {
+      "name": "BOXER ERKEK",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 13900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_1984_tekss_0010_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/dugmeli-pamuklu-erkek-buyuk-beden-boxer-4-12/aktuel.aspx"
+    },
+    {
+      "name": "SOKET ÇORAP ÇEŞİTLERİ KADIN",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 11900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_8356_tekss_0003_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/kadin-soket-corap-3-lu-4-12/aktuel.aspx"
+    },
+    {
+      "name": "ŞÖNİL ÇORAP ÇEŞİTLERİ KADIN",
+      "brand": "BOLERO",
+      "quantity_text": null,
+      "price_minor": 7900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_9951_tekss_0004_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/kadin-sonil-corap-4-12/aktuel.aspx"
+    },
+    {
+      "name": "TAM FERMUARLI POLAR",
+      "brand": "KİĞILI DYNAMİC",
+      "quantity_text": null,
+      "price_minor": 49900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_3468_tekss_0014_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/kigili-tam-fermuarli-polar-4-12/aktuel.aspx"
+    },
+    {
+      "name": "BİSİKLET YAKA TSHİRT",
+      "brand": "KİĞILI DYNAMİC",
+      "quantity_text": null,
+      "price_minor": 34900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_8574_tekss_0012_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/kigili-buyuk-beden-bisiklet-yaka-tshirt-2xl-3xl-4-12/aktuel.aspx"
+    },
+    {
+      "name": "BİSİKLET YAKA TSHİRT",
+      "brand": "KİĞILI DYNAMİC",
+      "quantity_text": null,
+      "price_minor": 32900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_7372_tekss_0012_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/kigili-bisiklet-yaka-tshirt-s-m-l-xl-4-12/aktuel.aspx"
+    },
+    {
+      "name": "PELUŞ MONT",
+      "brand": "KİĞILI DYNAMİC",
+      "quantity_text": null,
+      "price_minor": 73900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_9677_tekss_0013_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/kigili-pelus-mont-s-m-l-xl-4-12/aktuel.aspx"
+    },
+    {
+      "name": "TRİKO YELEK KADIN",
+      "brand": "GHOSS",
+      "quantity_text": null,
+      "price_minor": 39900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_1649_tekss_0009_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/buyuk-beden-kadin-yelek-4-12/aktuel.aspx"
+    },
+    {
+      "name": "KADİFE TAKIM KADIN",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 54900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_3452_tekss_0008_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/kadin-kadife-takim-buyuk-beden-4-12/aktuel.aspx"
+    },
+    {
+      "name": "ODUNCU GÖMLEK ERKEK",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 34900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_7239_tekss_0016_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/erkek-oduncu-gomlek-4-12/aktuel.aspx"
+    },
+    {
+      "name": "PİJAMA TAKIMI KADIN",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 47900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_265_tekss_0007_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/kadin-buyuk-beden-misir-soft-pijama-takimi-4-12/aktuel.aspx"
+    },
+    {
+      "name": "PİJAMA TAKIMI ERKEK",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 47900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_901_tekss_0006_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/erkek-buyuk-beden-misir-soft-pijama-takimi-4-12/aktuel.aspx"
+    },
+    {
+      "name": "VALİZ PP KÜÇÜK BOY ~55x36x25 cm",
+      "brand": "WEXTA",
+      "quantity_text": null,
+      "price_minor": 114900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_2107_tekss_0020_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/kucuk-boy-valiz-pp-wexta-4-12/aktuel.aspx"
+    },
+    {
+      "name": "PP VALİZ ORTA BOY ~65x43x28 cm",
+      "brand": "WEXTA",
+      "quantity_text": null,
+      "price_minor": 129900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_2026_tekss_0020_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/orta-boy-valiz-pp-wexta-4-12/aktuel.aspx"
+    },
+    {
+      "name": "PP VALİZ BÜYÜK BOY ~75x50x32 cm",
+      "brand": "WEXTA",
+      "quantity_text": null,
+      "price_minor": 149900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_2445_tekss_0020_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/buyuk-boy-valiz-pp-wexta-4-12/aktuel.aspx"
+    },
+    {
+      "name": "WELSOFT YORGAN ÇİFT KİŞİLİK ~195x215 CM",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 99900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_2235_tekss_0015_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/welsoft-yorgan-cift-kisilik-4-12/aktuel.aspx"
+    },
+    {
+      "name": "PVC MASA ÖRTÜSÜ ~140X180 CM",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 16900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_8421_tekss_0000_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/otantik-premium-masa-ortusu-140x180-cm-4-12/aktuel.aspx"
+    },
+    {
+      "name": "HAVUZ TABANLI TERLİK KADIN",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 23900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_5472_tekss_0002_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/kadin-ekose-desenli-havuz-taban-terlik-4-12/aktuel.aspx"
+    },
+    {
+      "name": "HAVUZ TABANLI TERLİK ERKEK",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 23900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_275_tekss_0001_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/erkek-ekose-desenli-havuz-taban-terlik-4-12/aktuel.aspx"
+    },
+    {
+      "name": "KESİM BIÇAĞI",
+      "brand": "ÖREN BAYAN",
+      "quantity_text": null,
+      "price_minor": 7500,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_9726_teksstt_0022_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/kesim-bicagi-4-12/aktuel.aspx"
+    },
+    {
+      "name": "ŞİŞ ÇEŞİTLERİ",
+      "brand": "ÖREN BAYAN",
+      "quantity_text": null,
+      "price_minor": 3900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_5000_teksstt_0004_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/sis-cesitleri-4-12/aktuel.aspx"
+    },
+    {
+      "name": "TIĞ ÇEŞİTLERİ",
+      "brand": "ÖREN BAYAN",
+      "quantity_text": null,
+      "price_minor": 2900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_2310_teksstt_0015_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/tig-cesitleri-4-12/aktuel.aspx"
+    },
+    {
+      "name": "MİSİNALI ŞİŞ ÇEŞİTLERİ",
+      "brand": "ÖREN BAYAN",
+      "quantity_text": null,
+      "price_minor": 2900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_4169_teksstt-copy.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/misinali-sis-cesitleri-4-12/aktuel.aspx"
+    },
+    {
+      "name": "ÖRGÜ AYRACI",
+      "brand": "ÖREN BAYAN",
+      "quantity_text": null,
+      "price_minor": 2900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_5623_teksstt_0007_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/ayrac-4-12/aktuel.aspx"
+    },
+    {
+      "name": "DİKİŞ MAKASI",
+      "brand": "ÖREN BAYAN",
+      "quantity_text": null,
+      "price_minor": 3900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_3183_teksstt_0010_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/dikis-makasi-4-12/aktuel.aspx"
+    },
+    {
+      "name": "TERZİ MAKASI",
+      "brand": "ÖREN BAYAN",
+      "quantity_text": null,
+      "price_minor": 3900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_7033_teksstt_0009_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/terzi-makasi-4-12/aktuel.aspx"
+    },
+    {
+      "name": "MEZURA ~1,5 M",
+      "brand": "ÖREN BAYAN",
+      "quantity_text": null,
+      "price_minor": 1900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_8957_teksstt_0000_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/mezura-4-12/aktuel.aspx"
+    },
+    {
+      "name": "METAL ÇITÇIT SET 10 MM",
+      "brand": "ÖREN BAYAN",
+      "quantity_text": "10 mm",
+      "price_minor": 3500,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_5407_teksstt_0016_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/citcit-15-li-4-12/aktuel.aspx"
+    },
+    {
+      "name": "KLASİK TOPLU İĞNE",
+      "brand": "ÖREN BAYAN",
+      "quantity_text": null,
+      "price_minor": 3700,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_7712_teksstt_0006_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/igne-kutusu-4-12/aktuel.aspx"
+    },
+    {
+      "name": "PERDE DÜĞMESİ ÇEŞİTLERİ",
+      "brand": "ÖREN BAYAN",
+      "quantity_text": null,
+      "price_minor": 2500,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_9106_teksstt_0003_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/perde-dugmesi-cesitleri-tr--4-12/aktuel.aspx"
+    },
+    {
+      "name": "DİKİŞ İĞNESİ ÇEŞİTLERİ",
+      "brand": "ÖREN BAYAN",
+      "quantity_text": null,
+      "price_minor": 1900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_4860_teksstt_0002_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/dikis-ignesi-cesitleri-cati-kilitli-1-5-sharp--igne-oyasi--4-12/aktuel.aspx"
+    },
+    {
+      "name": "İĞNE SETİ ÇEŞİTLERİ",
+      "brand": "ÖREN BAYAN",
+      "quantity_text": null,
+      "price_minor": 2500,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_1834_teksstt_0001_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/igne-seti-cesitleri-disk-mineli-sedef-cati--4-12/aktuel.aspx"
+    },
+    {
+      "name": "DİKİŞ MAKİNESİ İĞNE SETİ",
+      "brand": "ÖREN BAYAN",
+      "quantity_text": null,
+      "price_minor": 6900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_3507_teksstt_0014_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/dikis-makinesi-igne-seti-4-12/aktuel.aspx"
+    },
+    {
+      "name": "ŞİŞ KORUYUCU",
+      "brand": "ÖREN BAYAN",
+      "quantity_text": null,
+      "price_minor": 3200,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_9499_teksstt_0005_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/sis-koruyucu-4-12/aktuel.aspx"
+    },
+    {
+      "name": "DİKİŞ SÖKME VE İLİK AÇMA APARATI",
+      "brand": "ÖREN BAYAN",
+      "quantity_text": null,
+      "price_minor": 3500,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_6109_teksstt_0013_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/dikis-sokme-ve-ilik-acma-aparati-4-12/aktuel.aspx"
+    },
+    {
+      "name": "ÖRGÜ İLMEK AYRACI",
+      "brand": "ÖREN BAYAN",
+      "quantity_text": null,
+      "price_minor": 4500,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_3223_teksstt_0008_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/orgu-ilmek-ayraci-4-12/aktuel.aspx"
+    },
+    {
+      "name": "İŞARET KALEMİ",
+      "brand": "ÖREN BAYAN",
+      "quantity_text": null,
+      "price_minor": 4900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_3557_teksstt_0012_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/tekstil-isaret-kalemi-2-li-4-12/aktuel.aspx"
+    },
+    {
+      "name": "PUNCH İĞNE",
+      "brand": "ÖREN BAYAN",
+      "quantity_text": null,
+      "price_minor": 17500,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_458_teksstt_0020_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/punch-igne-seti-yedekli--4-12/aktuel.aspx"
+    },
+    {
+      "name": "TIĞ SETİ",
+      "brand": "ÖREN BAYAN",
+      "quantity_text": null,
+      "price_minor": 15500,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_9771_teksstt_0024_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/5-li-tig-seti-4-12/aktuel.aspx"
+    },
+    {
+      "name": "MİNİ ULTRA KESKİN MAKAS",
+      "brand": "ÖREN BAYAN",
+      "quantity_text": null,
+      "price_minor": 7900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_2339_teksstt_0023_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/mini-ultra-keskin-makas-4-12/aktuel.aspx"
+    },
+    {
+      "name": "ÇİFT UÇLU CIMBIZ",
+      "brand": "ÖREN BAYAN",
+      "quantity_text": null,
+      "price_minor": 3900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_1676_teksstt_0021_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/cift-uclu-cimbiz-4-12/aktuel.aspx"
+    },
+    {
+      "name": "YUVARLAK CIRT BANT",
+      "brand": "ÖREN BAYAN",
+      "quantity_text": null,
+      "price_minor": 4900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_1150_teksstt_0011_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/yuvarlak-cirt-bant-2-renk-1er-adet--4-12/aktuel.aspx"
+    },
+    {
+      "name": "PLASTİK ÇIT ÇIT SETİ",
+      "brand": "ÖREN BAYAN",
+      "quantity_text": null,
+      "price_minor": 14500,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_862_teksstt_0018_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/plastik-cit-cit-seti-6-renk-siyah-beyaz-pembe-mavi-somon-sari--4-12/aktuel.aspx"
+    },
+    {
+      "name": "PUF İĞNEDENLİK",
+      "brand": "ÖREN BAYAN",
+      "quantity_text": null,
+      "price_minor": 6900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_8595_teksstt_0017_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/puf-ignedenlik-4-12/aktuel.aspx"
+    },
+    {
+      "name": "PUNCH İĞNE SETİ",
+      "brand": "ÖREN BAYAN",
+      "quantity_text": null,
+      "price_minor": 17900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1726_kucuk_543X467_9383_teksstt_0019_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/uclu-punch-igne-seti-4-12/aktuel.aspx"
+    }
+  ]
+}
