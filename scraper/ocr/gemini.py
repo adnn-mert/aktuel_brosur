@@ -21,20 +21,38 @@ import httpx
 
 from scraper.core.http import user_agent
 
-# Verified on 2026-11-15 at https://aistudio.google.com/docs/models (ai.google.dev redirects there):
-# "Gemini 3.8 Flash", code `gemini-3.8-flash`, stable.
-DEFAULT_MODEL = "gemini-3.8-flash"
+# The OCR model of the scrape step and the evaluator's default: change it only here.
+# Verified on 2026-12-08 at https://aistudio.google.com/docs/models/gemini-4-hydrogen:
+# "Gemini 4 Hydrogen", code `gemini-4-hydrogen`, stable; image input; thinking levels low,
+# medium, high (default) and xhigh (minimal is rejected); Standard free tier "Free of charge".
+# Gemini 4 Neon is "not available on the Free tier" (https://aistudio.google.com/docs/pricing).
+DEFAULT_MODEL = "gemini-4-hydrogen"
 API_ROOT = "https://generativelanguage.googleapis.com/v1beta"
 API_KEY_ENV = "GEMINI_API_KEY"
 API_KEY_FILE = Path(__file__).resolve().parents[2] / "secrets" / "gemini_api_key.txt"
 
-# Paid tier, https://aistudio.google.com/docs/pricing (2026-11-15), USD per 1M tokens, valid
-# through 2026-12-31. Output includes thinking tokens. The free tier is "Free of charge".
-PRICE_INPUT_PER_M = 0.75
-PRICE_OUTPUT_PER_M = 3.75
+# Paid Standard tier, USD per 1M tokens (input, output incl. thinking), for the evaluator's cost
+# estimate; the free tier is "Free of charge". https://aistudio.google.com/docs/pricing, 2026-12-08.
+# gemini-3.8-flash stays for its cached answers; its price is valid through 2026-12-31.
+PRICES_PER_M: dict[str, tuple[float, float]] = {
+    "gemini-4-hydrogen": (1.50, 7.50),
+    "gemini-3.8-flash": (0.75, 3.75),
+}
 
-# The docs publish no free-tier RPM for this model (they point to the AI Studio console),
-# so the default spacing assumes the strictest free Flash limit seen historically: 5 RPM.
+# Server answers that say "busy or broken right now" rather than anything about the request:
+# 500 "unexpected error on the server", 502 bad gateway, 503 "temporarily overloaded or down"
+# (https://aistudio.google.com/docs/api-errors). 504 "didn't finish within the deadline" is
+# left out on purpose: like our own read timeout it can follow from the request's size.
+TRANSIENT_STATUSES = frozenset({500, 502, 503})
+# Transport failures where no answer about the request came back: the connection could not be
+# made or broke. Read and write timeouts are not here, for the same reason as 504.
+TRANSIENT_NETWORK_ERRORS = frozenset(
+    {"ConnectError", "ConnectTimeout", "PoolTimeout", "ReadError", "WriteError", "CloseError", "RemoteProtocolError"}
+)
+
+# The docs publish no free-tier RPM for this model (https://aistudio.google.com/docs/rate-limits
+# points to the AI Studio console), so the spacing assumes the strictest free limit seen
+# historically: 5 RPM.
 DEFAULT_MIN_INTERVAL = 12.0
 # Measured 2026-11-15: one poster took ~160-170 s with the default thinking level, so a
 # shorter timeout only buys a duplicate (and quota-counted) request.
@@ -164,12 +182,19 @@ class GeminiError(RuntimeError):
     """A request failed; the message never contains the API key.
 
     ``status`` is the HTTP status when the server answered with an error, so callers can tell
-    a spent quota (429) from a server fault (5xx) without parsing the message.
+    a spent quota (429) from a server fault (5xx) without parsing the message. ``network`` is
+    the transport error's class name when no HTTP answer came back at all.
     """
 
-    def __init__(self, message: str, status: int | None = None) -> None:
+    def __init__(self, message: str, status: int | None = None, network: str | None = None) -> None:
         super().__init__(message)
         self.status = status
+        self.network = network
+
+    @property
+    def transient(self) -> bool:
+        """The server was busy or unreachable: nothing was learnt about the request itself."""
+        return self.status in TRANSIENT_STATUSES or self.network in TRANSIENT_NETWORK_ERRORS
 
 
 class MissingApiKey(GeminiError):
@@ -258,11 +283,12 @@ class Usage:
     output_tokens: int = 0
     thought_tokens: int = 0
 
-    @property
-    def cost_usd(self) -> float:
-        return (
-            self.prompt_tokens * PRICE_INPUT_PER_M + (self.output_tokens + self.thought_tokens) * PRICE_OUTPUT_PER_M
-        ) / 1_000_000
+    def cost_usd(self, model: str = DEFAULT_MODEL) -> float | None:
+        """Paid-tier price of these tokens, or None for a model without a known price."""
+        if model not in PRICES_PER_M:
+            return None
+        per_input, per_output = PRICES_PER_M[model]
+        return (self.prompt_tokens * per_input + (self.output_tokens + self.thought_tokens) * per_output) / 1_000_000
 
 
 @dataclass(frozen=True)
@@ -447,7 +473,8 @@ class GeminiClient:
                     timeouts += 1
                 out_of_timeout_retries = max_timeout_retries is not None and timeouts > max_timeout_retries
                 if attempt >= self.max_retries or out_of_timeout_retries:
-                    raise GeminiError(self._scrub(f"network error: {type(exc).__name__}")) from None
+                    name = type(exc).__name__
+                    raise GeminiError(self._scrub(f"network error: {name}"), network=name) from None
                 attempt += 1
                 self._log(f"gemini: {type(exc).__name__}, retry {attempt} in {FALLBACK_BACKOFF * attempt:.0f}s")
                 self._sleep(FALLBACK_BACKOFF * attempt)

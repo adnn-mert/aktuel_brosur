@@ -301,9 +301,21 @@ def test_report_and_compare_names_carry_the_chain() -> None:
     assert evaluate.compare_name("tkkoop") == "compare_tkkoop.txt"
 
 
+def test_report_and_compare_names_carry_any_model_but_the_earlier_one() -> None:
+    """gemini-3.8-flash reports keep their names; another model's never overwrite them."""
+    assert evaluate.report_stem("bim", "brochure", "LOW", "gemini-3.8-flash") == "report_brochure_low"
+    assert evaluate.report_stem("bim", "brochure", "LOW", "gemini-4-hydrogen") == "report_brochure_low_gemini-4-hydrogen"
+    assert evaluate.report_stem("bim", "poster", None, "gemini-4-hydrogen") == "report_gemini-4-hydrogen"
+    assert evaluate.report_stem("tkkoop", "brochure", "LOW", "gemini-4-hydrogen") == (
+        "report_tkkoop_brochure_low_gemini-4-hydrogen"
+    )
+    assert evaluate.compare_name("tkkoop", "gemini-3.8-flash") == "compare_tkkoop.txt"
+    assert evaluate.compare_name("tkkoop", "gemini-4-hydrogen") == "compare_tkkoop_gemini-4-hydrogen.txt"
+
+
 def test_tkkoop_rejects_poster_mode(capsys) -> None:
     with pytest.raises(SystemExit) as info:
-        evaluate.main(["--chain", "tkkoop", "--dry-run"])
+        evaluate.main(["--model", MODEL, "--chain", "tkkoop", "--dry-run"])
     assert info.value.code == 2
     assert "supports --batch brochure only" in capsys.readouterr().err
 
@@ -321,7 +333,7 @@ def test_tkkoop_end_to_end_offline_scores_against_the_cards(tmp_path: Path, caps
     write_tk_inputs(tmp_path, [bim_entry("bim-indirim-1"), entry])
     write_tk_answer(tmp_path, entry)
 
-    code = evaluate.main(["--chain", "tkkoop", "--batch", "brochure", "--offline", "--out", str(tmp_path),
+    code = evaluate.main(["--model", MODEL, "--chain", "tkkoop", "--batch", "brochure", "--offline", "--out", str(tmp_path),
                           "--base-url", BASE, "--thinking-level", "low"])
     assert code == 0
     out = capsys.readouterr().out
@@ -405,7 +417,7 @@ def test_dry_run_counts_requests_from_the_cache_alone(tmp_path: Path, capsys, mo
     chunks = evaluate.chunk_pages(evaluate.page_urls(big, BASE), 2)
     write_tk_answer(tmp_path, big, index=0, count=2, urls=chunks[0])
 
-    code = evaluate.main(["--chain", "tkkoop", "--batch", "brochure", "--thinking-level", "LOW", "--dry-run",
+    code = evaluate.main(["--model", MODEL, "--chain", "tkkoop", "--batch", "brochure", "--thinking-level", "LOW", "--dry-run",
                           "--max-pages-per-request", "2", "--max-retries", "1", "--out", str(tmp_path),
                           "--base-url", BASE])
     assert code == 0
@@ -419,9 +431,23 @@ def test_dry_run_counts_requests_from_the_cache_alone(tmp_path: Path, capsys, mo
     assert not list(tmp_path.glob("report*"))
 
 
+def test_answers_of_another_model_are_not_reused(tmp_path: Path, capsys, monkeypatch) -> None:
+    no_network(monkeypatch)
+    entry = tk_entry(pages=1)
+    write_tk_inputs(tmp_path, [entry])
+    write_tk_answer(tmp_path, entry)  # cached for the earlier model
+    argv = ["--chain", "tkkoop", "--batch", "brochure", "--thinking-level", "LOW", "--dry-run",
+            "--out", str(tmp_path), "--base-url", BASE]
+    assert evaluate.main(["--model", MODEL, *argv]) == 0
+    assert "1 request(s), 1 cached" in capsys.readouterr().out
+    assert evaluate.main(argv) == 0  # the default model: nothing of the earlier one counts as cached
+    out = capsys.readouterr().out
+    assert "model gemini-4-hydrogen" in out and "1 request(s), 0 cached" in out
+
+
 def test_dry_run_without_a_cached_catalog_points_to_prefetch(tmp_path: Path, capsys, monkeypatch) -> None:
     no_network(monkeypatch)
-    code = evaluate.main(["--chain", "tkkoop", "--batch", "brochure", "--dry-run", "--out", str(tmp_path),
+    code = evaluate.main(["--model", MODEL, "--chain", "tkkoop", "--batch", "brochure", "--dry-run", "--out", str(tmp_path),
                           "--base-url", BASE])
     assert code == 1
     assert "--prefetch" in capsys.readouterr().err
@@ -440,7 +466,7 @@ def test_prefetch_downloads_inputs_but_never_calls_gemini(tmp_path: Path, capsys
 
     monkeypatch.setattr(evaluate, "GeminiClient", refuse)
     monkeypatch.setattr(evaluate, "load_api_key", refuse)
-    code = evaluate.main(["--chain", "tkkoop", "--batch", "brochure", "--thinking-level", "LOW", "--prefetch",
+    code = evaluate.main(["--model", MODEL, "--chain", "tkkoop", "--batch", "brochure", "--thinking-level", "LOW", "--prefetch",
                           "--out", str(tmp_path), "--base-url", BASE])
     assert code == 0
     assert sorted(calls) == sorted(routes)
@@ -454,7 +480,7 @@ def test_prefetch_downloads_inputs_but_never_calls_gemini(tmp_path: Path, capsys
 
 def test_prefetch_and_offline_cannot_be_combined(capsys) -> None:
     with pytest.raises(SystemExit):
-        evaluate.main(["--chain", "tkkoop", "--batch", "brochure", "--prefetch", "--offline"])
+        evaluate.main(["--model", MODEL, "--chain", "tkkoop", "--batch", "brochure", "--prefetch", "--offline"])
     assert "cannot be combined" in capsys.readouterr().err
 
 
@@ -463,7 +489,7 @@ def test_compare_for_tkkoop_has_only_brochure_columns(tmp_path: Path, capsys, mo
     entry = tk_entry()
     write_tk_inputs(tmp_path, [entry])
     write_tk_answer(tmp_path, entry, thinking=None)
-    code = evaluate.main(["--chain", "tkkoop", "--compare", "--out", str(tmp_path), "--base-url", BASE])
+    code = evaluate.main(["--model", MODEL, "--chain", "tkkoop", "--compare", "--out", str(tmp_path), "--base-url", BASE])
     assert code == 0
     out = capsys.readouterr().out
     header = next(line for line in out.splitlines() if line.startswith("brochure "))

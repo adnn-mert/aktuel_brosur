@@ -12,9 +12,10 @@ Rules (PLAN.md, Aşama 3B):
   ``ocr_state.json``; when it still matches, the earlier product file is carried over from
   the previous output and no request is sent.
 - The free tier allows about 20 requests a day, retries included. This step sends at most
-  ``RUN_REQUEST_LIMIT`` per run and ``DAILY_REQUEST_LIMIT`` per quota day, stops at the first
-  HTTP 429, retries a 5xx at most once, and gives up on a brochure after
-  ``MAX_FAILED_ATTEMPTS`` failed reads.
+  ``RUN_REQUEST_LIMIT`` per run and ``DAILY_REQUEST_LIMIT`` per quota day, never retries in
+  the same run, stops at the first HTTP 429 or busy server (``GeminiError.transient``), and
+  gives up on a brochure after ``MAX_FAILED_ATTEMPTS`` failed reads. A busy server is not the
+  brochure's fault: it is read again in a later run.
 - Nothing here may fail the job or the publication: every problem is logged, the exit code
   is always 0, and the output is checked after each change; a change that breaks the check
   is rolled back so ``out/`` is published as it was without that brochure's OCR.
@@ -27,6 +28,7 @@ import copy
 import hashlib
 import json
 import os
+import re
 import shutil
 import sys
 import time
@@ -55,6 +57,8 @@ from scraper.ocr.gemini import (
     BROCHURE_STORES,
     DEFAULT_MODEL,
     MAX_INLINE_REQUEST_BYTES,
+    TRANSIENT_NETWORK_ERRORS,
+    TRANSIENT_STATUSES,
     GeminiClient,
     GeminiError,
     OcrResult,
@@ -73,18 +77,20 @@ __all__ = ["API_KEY_ENV", "add_arguments", "main"]
 # name in gemini.BROCHURE_STORES for the prompt.
 OCR_CHAINS: tuple[str, ...] = ("sok", "hakmar")
 
+# The model is chosen in gemini.DEFAULT_MODEL (shared with the evaluator). Readings made by an
+# earlier model stay valid: a reading is keyed by the page fingerprint, not by the model.
 MODEL = DEFAULT_MODEL
 THINKING_LEVEL = "LOW"
 # The page prompt is gemini._pages_prompt; it has no version of its own yet.
 PROMPT_VERSION = f"pages-{BROCHURE_PROMPT_VERSION}"
 
-# Free tier: ~20 requests a day per project, retries included. 15 leaves room for manual
-# measurements; 5 per run spreads the day over the three scheduled runs.
+# Free tier: ~20 requests a day per project, retries included, was the working figure for the
+# earlier model. The docs publish no per-model free limits (they point to the AI Studio
+# console), so it is kept for gemini-4-hydrogen until the console says otherwise. 15 leaves
+# room for manual measurements; 5 per run spreads the day over the three scheduled runs.
 DAILY_REQUEST_LIMIT = 15
 RUN_REQUEST_LIMIT = 5
 MAX_FAILED_ATTEMPTS = 3
-SERVER_ERROR_RETRIES = 1
-SERVER_ERROR_BACKOFF = 30.0
 
 MAX_PAGES_PER_REQUEST = 10
 # Inline images are sent base64-encoded (4/3 larger) and the whole request may be 20 MB;
@@ -206,6 +212,33 @@ def convert_products(raw: Sequence[dict[str, Any]], offset: int, page_count: int
     return kept, dropped
 
 
+# Errors recorded by versions that counted a busy server against the brochure: the message of
+# a GeminiError for a transient status or network failure, or the old "no request left for the
+# retry" failure that followed a 5xx.
+_STATUSES = "|".join(str(status) for status in sorted(TRANSIENT_STATUSES))
+_NETWORK = "|".join(sorted(TRANSIENT_NETWORK_ERRORS))
+_TRANSIENT_RECORDED = re.compile(
+    rf"^(?:HTTP (?:{_STATUSES})\b|network error: (?:{_NETWORK})\b|server error and no request left to retry it)"
+)
+
+
+def is_transient_error(text: str) -> bool:
+    return _TRANSIENT_RECORDED.match(text) is not None
+
+
+def forgive_transient(record: BrochureRecord) -> BrochureRecord:
+    """Clear failed attempts that a busy server caused before such errors stopped counting.
+
+    Only the last error is on record, and the old step gave a brochure up after three failed
+    reads: if the last one was the server's fault, the count is not trusted and starts again.
+    Errors written by this version are never transient (they are not recorded), so a record is
+    forgiven at most once.
+    """
+    if record.failed_attempts and record.last_error and is_transient_error(record.last_error):
+        return replace(record, failed_attempts=0, last_error=None)
+    return record
+
+
 def rejection(kept: int, dropped: int, page_count: int) -> str | None:
     """Why a reading must not be published, or None."""
     needed = max(MIN_PRODUCTS, page_count)
@@ -314,8 +347,15 @@ class OcrReport:
         self.outcomes.append(Outcome(brochure_id, result, detail))
 
 
-class _QuotaStop(Exception):
-    pass
+class _Stop(Exception):
+    """Gemini cannot take requests now (quota spent or server busy): no more requests this run.
+
+    Not the brochure's fault, so it does not count against it; a later run reads it again.
+    """
+
+    def __init__(self, reason: str, detail: str) -> None:
+        super().__init__(detail)
+        self.reason = reason
 
 
 class _Failed(Exception):
@@ -451,6 +491,13 @@ class OcrStep:
             record = previous.brochures.get(t.id)
             if record is None or record.fingerprint != t.fingerprint:
                 continue
+            forgiven = forgive_transient(record)
+            if forgiven is not record:
+                self.report.notes.append(
+                    f"{t.id}: {record.failed_attempts} failed attempt(s) cleared, the last was a busy server: "
+                    f"{_one_line(record.last_error or '')}"
+                )
+                record = forgiven
             if record.reading is not None:
                 try:
                     self.published[t.id] = self._load_previous(t, record.reading)
@@ -514,9 +561,9 @@ class OcrStep:
             return
         try:
             data, requests = self._read_guarded(t)
-        except _QuotaStop as exc:
-            self.report.stopped = "stopped after HTTP 429"
-            self.report.add(t.id, "stopped", f"HTTP 429 (quota): {_one_line(exc)}")
+        except _Stop as exc:
+            self.report.stopped = f"stopped after {exc.reason}"
+            self.report.add(t.id, "stopped", f"{exc.reason}: {_one_line(str(exc))}")
             self._save_state()
             return
         except _Skipped as exc:
@@ -559,7 +606,7 @@ class OcrStep:
     def _read_guarded(self, t: Target) -> tuple[dict[str, Any], int]:
         try:
             return self._read(t)
-        except (_QuotaStop, _Skipped, _Failed):
+        except (_Stop, _Skipped, _Failed):
             raise
         except Exception as exc:  # A bug must cost this brochure an attempt, not the whole step.
             raise _Failed(f"internal error: {type(exc).__name__}: {exc}") from exc
@@ -611,30 +658,24 @@ class OcrStep:
 
     def _request(self, images: list[bytes], mime: str, chain: str) -> OcrResult:
         assert self.reader is not None
-        retries = 0
-        while True:
-            if self.budget.remaining < 1:
-                raise _Failed("server error and no request left to retry it")
-            # Counted (and saved) before sending: a step killed mid-request still paid for it.
-            self.budget.spend()
-            self._save_state()
-            sent_before = self.reader.requests_sent
-            try:
-                result, _raw = self.reader.read_brochure(images, mime, chain=chain)
-                return result
-            except GeminiError as exc:
-                if self.reader.requests_sent == sent_before:
-                    self.budget.refund()
-                    self._save_state()
-                if exc.status == 429:
-                    raise _QuotaStop(str(exc)) from None
-                server_error = exc.status is not None and exc.status >= 500
-                if server_error and retries < SERVER_ERROR_RETRIES and self._time_left_for([len(images)]):
-                    retries += 1
-                    self.log(f"ocr: {_one_line(exc)}; retrying once in {SERVER_ERROR_BACKOFF:.0f}s")
-                    self.sleep(SERVER_ERROR_BACKOFF)
-                    continue
-                raise _Failed(_one_line(exc)) from None
+        # Counted (and saved) before sending: a step killed mid-request still paid for it.
+        self.budget.spend()
+        self._save_state()
+        sent_before = self.reader.requests_sent
+        try:
+            result, _raw = self.reader.read_brochure(images, mime, chain=chain)
+            return result
+        except GeminiError as exc:
+            if self.reader.requests_sent == sent_before:
+                self.budget.refund()
+                self._save_state()
+            # No retry in this run: it would spend a request of the small daily budget on a
+            # server that just said it is busy; the next scheduled run tries again.
+            if exc.status == 429:
+                raise _Stop("HTTP 429 (quota)", str(exc)) from None
+            if exc.transient:
+                raise _Stop("a busy or unreachable Gemini server", str(exc)) from None
+            raise _Failed(_one_line(exc)) from None
 
     def _images(self, t: Target) -> list[bytes]:
         images: list[bytes] = []

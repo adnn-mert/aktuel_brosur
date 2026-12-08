@@ -2,9 +2,37 @@
 
 `python -m scraper ocr --state-dir state --out out` runs in `scrape.yml` between "Scrape" and
 "Publish". It reads the page images of new brochures whose chain prints prices only in the
-images, with Gemini (`gemini-3.8-flash`, `thinkingLevel: LOW`, the page prompt in
+images, with Gemini (`gemini-4-hydrogen`, `thinkingLevel: LOW`, the page prompt in
 `gemini._pages_prompt`), and adds the products to `out/`. Code: `pipeline.py` (the step),
 `state.py` (what it remembers between runs).
+
+## Model
+
+`gemini.DEFAULT_MODEL` is the only place the model is named; the step (`pipeline.MODEL`) and
+`python -m scraper.ocr.evaluate` (default `--model`) both use it. Checked on 2026-12-08 in the
+official docs:
+
+| | `gemini-4-hydrogen` (used) | `gemini-4-neon` |
+|---|---|---|
+| free tier of the Gemini API | yes, "Free of charge" | "not available on the Free tier" |
+| image input | yes | yes |
+| thinking levels | low, medium, high (default), xhigh; minimal is rejected | low, medium, high, xhigh |
+| paid Standard price per 1M tokens (input / output incl. thinking) | $1.50 / $7.50 | $3.00 / $15.00 |
+
+Sources: <https://aistudio.google.com/docs/models/gemini-4-hydrogen>,
+<https://aistudio.google.com/docs/models/gemini-4-neon>, <https://aistudio.google.com/docs/pricing>,
+<https://aistudio.google.com/docs/whats-new-gemini-4-hydrogen>. The docs publish no free-tier
+RPM or RPD for these models (<https://aistudio.google.com/docs/rate-limits> points to the AI
+Studio console), so the budget below still assumes about 20 requests a day; check the console
+and lower the limits if it shows less. The docs show `thinkingLevel` with `LOW` in the
+`ThinkingConfig` reference and Hydrogen with `thinking_level="low"` in the SDK examples; the
+REST `generateContent` request with `thinkingConfig.thinkingLevel: LOW` is the same one
+`gemini-3.8-flash` was read with.
+
+Changing the model does not re-read anything: a reading is keyed by the page fingerprint and
+records the model it was made with (`reading.model`). The evaluator keys its answer cache by
+model (and thinking level, media resolution, prompt version), and its report files carry the
+model in their name except for `gemini-3.8-flash`, whose earlier reports keep their names.
 
 ## What it publishes
 
@@ -30,7 +58,7 @@ render ourselves (Şok WebP). If it matches the record in the previous output (`
 from the `data` branch), the earlier `products_ocr` file is copied over and no request is sent.
 New pages mean a new reading. Records of brochures that left the catalog are deleted.
 
-## Budget (free tier: about 20 requests a day, retries included)
+## Budget (free tier: about 20 requests a day, retries included; see "Model")
 
 Constants at the top of `pipeline.py`:
 
@@ -39,12 +67,32 @@ Constants at the top of `pipeline.py`:
 | `DAILY_REQUEST_LIMIT` | 15 | requests per quota day (America/Los_Angeles calendar day, when Google resets the quota: 10:00 or 11:00 in Turkey) |
 | `RUN_REQUEST_LIMIT` | 5 | requests per run (three scheduled runs a day) |
 | `MAX_FAILED_ATTEMPTS` | 3 | failed readings of the same pages before a brochure is given up |
-| `SERVER_ERROR_RETRIES` | 1 | retries after HTTP 5xx; HTTP 429 stops OCR for the run |
 | `MAX_PAGES_PER_REQUEST` | 10 | more pages are split into even requests; `page_index` is mapped back |
 | `TIME_BUDGET` | 50 min | a brochure is started only if all its requests fit, even at their timeout |
 
 Every request is counted (and saved to `ocr_state.json`) before it is sent. Order: brochures
 valid today before upcoming ones, newest start first; expired brochures are never read.
+
+## Errors: whose fault
+
+Nothing is retried in the same run: a retry would spend a request of the small daily budget,
+and the next scheduled run tries again anyway.
+
+| answer | counts against the brochure | rest of the run |
+|---|---|---|
+| HTTP 429 (quota) | no | stops |
+| HTTP 500, 502, 503; connection failed or broke (`ConnectError`, `ConnectTimeout`, `PoolTimeout`, `ReadError`, `WriteError`, `CloseError`, `RemoteProtocolError`) | no: the server was busy or unreachable (`GeminiError.transient`) | stops |
+| HTTP 504, our read or write timeout | yes: "didn't finish within the deadline" can follow from the request's size, and must not hold the queue forever | goes on |
+| other 4xx, unparseable answer, too few or unusable products, output check failure | yes | goes on |
+
+A request that was sent counts against the day's budget whatever the answer. A brochure that
+was stopped is not written to `ocr_state.json` at all, so its count stays as it was; with
+several requests, the answers already received are dropped and it is read whole next time.
+
+Earlier versions counted busy-server errors as failures. When a record's last error is one
+of the busy-server errors above (or the old "server error and no request left to retry it"),
+its failed attempts are cleared on load and the run notes it; only the last error is kept,
+so the count cannot be trusted. Records given up for other reasons stay given up.
 
 ## Running it locally
 

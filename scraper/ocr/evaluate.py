@@ -613,8 +613,7 @@ def render_text(
         f"brochures: {summary.brochures}  posters: {summary.posters}",
         f"live Gemini requests this run (incl. retries): {live}",
         f"tokens (all evaluated posters): in {usage.prompt_tokens}, out {usage.output_tokens}, "
-        f"thinking {usage.thought_tokens}; paid-tier cost estimate ${usage.cost_usd:.4f} "
-        f"(${usage.cost_usd / posters:.4f} per poster, ${usage.cost_usd / max(requests, 1):.4f} per request)",
+        f"thinking {usage.thought_tokens}; " + _cost_text(usage.cost_usd(model), posters, requests),
     ]
     if unassigned is not None:
         lines.append(f"OCR products without a valid page_index: {unassigned}")
@@ -657,7 +656,20 @@ def render_text(
     return "\n".join(lines) + "\n"
 
 
-def render_comparison(runs: Sequence[Run], brochure_ids: Sequence[str]) -> str:
+def _cost_text(cost: float | None, posters: int, requests: int) -> str:
+    if cost is None:
+        return "paid-tier cost estimate n/a (no price on record for this model)"
+    return (
+        f"paid-tier cost estimate ${cost:.4f} "
+        f"(${cost / posters:.4f} per poster, ${cost / max(requests, 1):.4f} per request)"
+    )
+
+
+def _money(cost: float | None) -> str:
+    return "n/a" if cost is None else f"${cost:.4f}"
+
+
+def render_comparison(runs: Sequence[Run], brochure_ids: Sequence[str], model: str = DEFAULT_MODEL) -> str:
     """Side-by-side table of cached runs; a dash means that run has no complete answer for the brochure."""
     by_run = [{r.brochure_id: r for r in run.results} for run in runs]
     labels = [run.label for run in runs]
@@ -668,7 +680,7 @@ def render_comparison(runs: Sequence[Run], brochure_ids: Sequence[str]) -> str:
         return f"{first:<{id_width}}  " + "  ".join(f"{c:>{width}}" for c in cells)
 
     lines = [
-        "comparison from cached answers (no network)",
+        f"comparison from cached answers (no network), model {model}",
         "cell = matched/written  price-correct/matched; '-' = not cached for this run",
         "",
         row("brochure", labels),
@@ -703,7 +715,7 @@ def render_comparison(runs: Sequence[Run], brochure_ids: Sequence[str]) -> str:
         mean = f"{sum(run.latencies) / len(run.latencies):.1f}s" if run.latencies else "n/a"
         lines.append(
             f"  {run.label}: requests {run.reads}, mean latency {mean}, tokens in {run.usage.prompt_tokens} "
-            f"out {run.usage.output_tokens} thinking {run.usage.thought_tokens}, cost ${run.usage.cost_usd:.4f}"
+            f"out {run.usage.output_tokens} thinking {run.usage.thought_tokens}, cost {_money(run.usage.cost_usd(model))}"
         )
     return "\n".join(lines) + "\n"
 
@@ -728,19 +740,31 @@ def parse_levels(text: str) -> list[str | None]:
     return [None if level == "-" else level for level in levels]
 
 
-def report_stem(chain: str, mode: str, thinking_level: str | None) -> str:
-    """Report file name without extension; one file per chain, mode and thinking level.
+# Reports written before the model became part of their names were all made with this model;
+# they keep their names, every other model's reports carry it.
+UNNAMED_REPORT_MODEL = "gemini-3.8-flash"
 
-    BİM keeps the names its earlier reports were written under.
+
+def _model_suffix(model: str) -> str:
+    return "" if model == UNNAMED_REPORT_MODEL else "_" + model.replace("/", "_")
+
+
+def report_stem(chain: str, mode: str, thinking_level: str | None, model: str = UNNAMED_REPORT_MODEL) -> str:
+    """Report file name without extension; one file per chain, mode, thinking level and model.
+
+    BİM and gemini-3.8-flash keep the names their earlier reports were written under.
     """
     if mode == "poster":
-        return "report" if chain == "bim" else f"report_{chain}"
-    level = (thinking_level or "default").lower()
-    return f"report_brochure_{level}" if chain == "bim" else f"report_{chain}_brochure_{level}"
+        stem = "report" if chain == "bim" else f"report_{chain}"
+    else:
+        level = (thinking_level or "default").lower()
+        stem = f"report_brochure_{level}" if chain == "bim" else f"report_{chain}_brochure_{level}"
+    return stem + _model_suffix(model)
 
 
-def compare_name(chain: str) -> str:
-    return "compare.txt" if chain == "bim" else f"compare_{chain}.txt"
+def compare_name(chain: str, model: str = UNNAMED_REPORT_MODEL) -> str:
+    stem = "compare" if chain == "bim" else f"compare_{chain}"
+    return f"{stem}{_model_suffix(model)}.txt"
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -784,7 +808,8 @@ def build_parser() -> argparse.ArgumentParser:
         "--thinking-level",
         type=str.upper,
         default=None,
-        help="LOW, MEDIUM or HIGH for gemini-3.8-flash (default: the model's own, MEDIUM)",
+        help="LOW, MEDIUM, HIGH (and XHIGH on Gemini 4; MINIMAL is rejected there). Default: the model's own "
+        "(HIGH on gemini-4-hydrogen, MEDIUM on gemini-3.8-flash); production uses LOW",
     )
     p.add_argument("--interval", type=float, default=DEFAULT_MIN_INTERVAL, help="seconds between Gemini requests")
     p.add_argument(
@@ -857,8 +882,8 @@ def _compare(args: argparse.Namespace, store: Store, base: str, catalog: dict[st
     if not any(run.results for run in runs):
         print("no cached results for any run", file=sys.stderr)
         return 1
-    text = render_comparison(runs, [b["id"] for b in brochures])
-    path = args.out / compare_name(args.chain)
+    text = render_comparison(runs, [b["id"] for b in brochures], args.model)
+    path = args.out / compare_name(args.chain, args.model)
     path.write_text(text, encoding="utf-8")
     print(text)
     print(f"report: {path}")
@@ -1016,7 +1041,7 @@ def main(argv: Sequence[str] | None = None) -> int:
                 "price_accuracy": summary.price_accuracy,
                 "poster_match_rate": summary.poster_match_rate,
             },
-            "usage": asdict(run.usage) | {"cost_usd_paid_tier": run.usage.cost_usd},
+            "usage": asdict(run.usage) | {"cost_usd_paid_tier": run.usage.cost_usd(args.model)},
             "latencies_s": run.latencies,
             "requests_evaluated": run.reads,
             "live_requests": live,
@@ -1028,7 +1053,7 @@ def main(argv: Sequence[str] | None = None) -> int:
             "unmatched_written": {r.brochure_id: [w.get("name") for w in r.unmatched_written] for r in run.results},
         }
         # One file per chain, mode and thinking level, so a later run never overwrites another.
-        stem = report_stem(args.chain, args.batch, args.thinking_level)
+        stem = report_stem(args.chain, args.batch, args.thinking_level, args.model)
         (out / f"{stem}.json").write_text(json.dumps(report, ensure_ascii=False, indent=1), encoding="utf-8")
         (out / f"{stem}.txt").write_text(text, encoding="utf-8")
         print()

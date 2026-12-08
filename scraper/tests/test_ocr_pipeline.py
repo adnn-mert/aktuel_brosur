@@ -24,7 +24,8 @@ from scraper.core.pipeline import OutputError, run, verify_output
 from scraper.core.source import SourceContext, SourceResult, products_path
 from scraper.core.validate import ContractError, validate_catalog, validate_ocr_state, validate_products
 from scraper.ocr import pipeline as ocr
-from scraper.ocr.gemini import BROCHURE_STORES, GeminiClient, parse_brochure_response
+from scraper.ocr import evaluate
+from scraper.ocr.gemini import BROCHURE_STORES, DEFAULT_MODEL, GeminiClient, parse_brochure_response
 from scraper.ocr.state import STATE_FILE, quota_day, us_pacific_offset
 from scraper.tests.conftest import FIXTURES, mock_http
 
@@ -267,7 +268,9 @@ def test_allow_list_and_limits() -> None:
     # Chains with written prices or no pages never belong on the list.
     assert not {"bim", "migros", "a101", "gratis", "carrefoursa"} & set(ocr.OCR_CHAINS)
     assert (ocr.DAILY_REQUEST_LIMIT, ocr.RUN_REQUEST_LIMIT, ocr.MAX_FAILED_ATTEMPTS) == (15, 5, 3)
-    assert ocr.MODEL == "gemini-3.8-flash" and ocr.THINKING_LEVEL == "LOW"
+    assert ocr.MODEL == "gemini-4-hydrogen" and ocr.THINKING_LEVEL == "LOW"
+    # One constant for the scrape step and the evaluator.
+    assert ocr.MODEL == DEFAULT_MODEL == evaluate.build_parser().parse_args([]).model
     assert ocr.MAX_PAGES_PER_REQUEST == 10
 
 
@@ -392,7 +395,7 @@ def test_reads_a_new_brochure_and_publishes_it_beside_the_scrape_output(tmp_path
     request = fake.requests[0]
     assert request["generationConfig"]["thinkingConfig"] == {"thinkingLevel": "LOW"}
     assert "Şok" in request["contents"][0]["parts"][0]["text"]
-    assert fake.urls == ["https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent"]
+    assert fake.urls == ["https://generativelanguage.googleapis.com/v1beta/models/gemini-4-hydrogen:generateContent"]
     assert fake.headers[0]["x-goog-api-key"] == FAKE_KEY and FAKE_KEY not in fake.urls[0]
     assert all(p["inlineData"]["mimeType"] == "image/webp" for p in request["contents"][0]["parts"] if "inlineData" in p)
 
@@ -422,7 +425,7 @@ def test_reads_a_new_brochure_and_publishes_it_beside_the_scrape_output(tmp_path
         "products_url": "products_ocr/sok-a.json",
         "product_count": 6,
         "read_at": "2026-11-17T09:00:00Z",
-        "model": "gemini-3.8-flash",
+        "model": "gemini-4-hydrogen",
         "thinking_level": "LOW",
         "prompt_version": "pages-b1",
         "requests": 1,
@@ -460,6 +463,24 @@ def test_unchanged_brochure_is_carried_over_without_a_request(tmp_path) -> None:
     record = state_of(second)["brochures"]["sok-a"]
     assert record["reading"]["read_at"] == "2026-11-17T09:00:00Z"
     verify_output(second)
+
+
+def test_reading_by_the_earlier_model_is_still_carried_over(tmp_path) -> None:
+    """Changing the model does not force re-reads: a reading is keyed by the page fingerprint."""
+    first = scrape(tmp_path, "run1", sok(Spec("a", pages=3)))
+    step(first, FakeGemini(fixture_answer()))
+    state = state_of(first)
+    state["model"] = "gemini-3.8-flash"
+    state["brochures"]["sok-a"]["reading"]["model"] = "gemini-3.8-flash"
+    (first / STATE_FILE).write_text(json.dumps(state), encoding="utf-8")
+
+    second = scrape(tmp_path, "run2", sok(Spec("a", pages=3)), state=first)
+    fake = FakeGemini()
+    report = step(second, fake, state=first, now=NOW + timedelta(hours=6))
+    assert fake.requests == [] and results(report) == {"sok-a": "cached"}
+    saved = state_of(second)
+    assert saved["model"] == "gemini-4-hydrogen"
+    assert saved["brochures"]["sok-a"]["reading"]["model"] == "gemini-3.8-flash"
 
 
 def test_changed_pages_are_read_again(tmp_path) -> None:
@@ -676,24 +697,146 @@ def test_http_429_stops_ocr_for_the_run(tmp_path) -> None:
     verify_output(out)
 
 
-def test_server_error_is_retried_once(tmp_path) -> None:
-    out = scrape(tmp_path, "out", sok(Spec("a")))
-    fake = FakeGemini(503, priced(1))
-    report = step(out, fake)
-    assert len(fake.requests) == 2 and results(report) == {"sok-a": "read"}
-    state = state_of(out)
-    assert state["usage"]["attempts"] == 2
-    assert state["brochures"]["sok-a"]["reading"]["requests"] == 2
+BUSY = "HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary."
 
 
-def test_second_server_error_fails_the_brochure(tmp_path) -> None:
-    out = scrape(tmp_path, "out", sok(Spec("a")))
-    fake = FakeGemini(500, 503, priced(1))
+def connection_refused(_body: dict[str, Any]) -> dict[str, Any]:
+    raise httpx.ConnectError("connection refused")
+
+
+@pytest.mark.parametrize("busy", [503, 500, 502, connection_refused])
+def test_busy_server_stops_the_run_without_counting_against_the_brochure(tmp_path, busy) -> None:
+    first = scrape(tmp_path, "run1", sok(Spec("a"), Spec("b", start=TODAY - timedelta(days=1))))
+    fake = FakeGemini(busy, priced(1))
+    report = step(first, fake)
+    # No retry and no other brochure in this run: the server said it is busy.
+    assert len(fake.requests) == 1
+    assert results(report) == {"sok-a": "stopped", "sok-b": "not read"}
+    assert report.stopped and "busy" in report.stopped
+    state = state_of(first)
+    # The request was sent, so it counts against the quota, but not against the brochure.
+    assert state["usage"]["attempts"] == 1
+    assert state["brochures"] == {}
+    assert "ocr_products_url" not in brochure_of(first, "sok-a")
+    verify_output(first)
+
+    # The next run reads it.
+    second = scrape(tmp_path, "run2", sok(Spec("a"), Spec("b", start=TODAY - timedelta(days=1))), state=first)
+    fake = FakeGemini(priced(1), priced(1))
+    report = step(second, fake, state=first, now=NOW + timedelta(hours=8))
+    assert results(report) == {"sok-a": "read", "sok-b": "read"}
+    assert state_of(second)["usage"]["attempts"] == 3
+
+
+def test_busy_server_in_a_later_chunk_drops_the_partial_reading(tmp_path) -> None:
+    out = scrape(tmp_path, "out", sok(Spec("long", pages=12)))
+    fake = FakeGemini(priced(6), 503)
     report = step(out, fake)
-    assert len(fake.requests) == 2 and results(report) == {"sok-a": "failed"}
-    record = state_of(out)["brochures"]["sok-a"]
-    assert record["failed_attempts"] == 1 and "HTTP 503" in record["last_error"]
+    assert results(report) == {"sok-long": "stopped"}
+    assert state_of(out)["usage"]["attempts"] == 2 and state_of(out)["brochures"] == {}
+    assert not (out / "products_ocr").exists()
+
+
+def read_timeout(_body: dict[str, Any]) -> dict[str, Any]:
+    raise httpx.ReadTimeout("slow")
+
+
+@pytest.mark.parametrize("answer_", [504, read_timeout])
+def test_deadline_errors_count_against_the_brochure(tmp_path, answer_) -> None:
+    """504 and our own read timeout can follow from the request's size, so they do count."""
+    out = scrape(tmp_path, "out", sok(Spec("a"), Spec("b", start=TODAY - timedelta(days=1))))
+    fake = FakeGemini(answer_, priced(1))
+    report = step(out, fake)
+    assert results(report) == {"sok-a": "failed", "sok-b": "read"}
+    assert state_of(out)["brochures"]["sok-a"]["failed_attempts"] == 1
     assert state_of(out)["usage"]["attempts"] == 2
+
+
+def test_busy_server_between_real_failures_keeps_the_count(tmp_path) -> None:
+    state_dir = scrape(tmp_path, "run0", sok(Spec("bad")))
+    answers = [answer([]), answer([]), 503, answer([])]
+    counts = []
+    for n, item in enumerate(answers, start=1):
+        out = scrape(tmp_path, f"run{n}", sok(Spec("bad")), state=state_dir)
+        step(out, FakeGemini(item), state=state_dir, now=NOW + timedelta(days=n))
+        counts.append(state_of(out)["brochures"]["sok-bad"]["failed_attempts"])
+        state_dir = out
+    assert counts == [1, 2, 2, 3]
+    out = scrape(tmp_path, "run9", sok(Spec("bad")), state=state_dir)
+    fake = FakeGemini(priced(1))
+    report = step(out, fake, state=state_dir, now=NOW + timedelta(days=9))
+    assert fake.requests == [] and results(report) == {"sok-bad": "given up"}
+
+
+def recorded_failure(tmp_path: Path, attempts: int, error: str) -> Path:
+    """A previous output whose record for ``sok-a`` says ``attempts`` failures, the last ``error``."""
+    previous = scrape(tmp_path, "previous", sok(Spec("a")))
+    step(previous, FakeGemini(answer([])))
+    state = state_of(previous)
+    state["brochures"]["sok-a"] |= {"failed_attempts": attempts, "last_error": error}
+    (previous / STATE_FILE).write_text(json.dumps(state), encoding="utf-8")
+    return previous
+
+
+@pytest.mark.parametrize(
+    "error",
+    [
+        BUSY,
+        "HTTP 500: Internal error encountered.",
+        "network error: ConnectError",
+        "server error and no request left to retry it",
+    ],
+)
+def test_brochure_given_up_by_busy_server_errors_is_read_again(tmp_path, error) -> None:
+    """Older versions counted a busy server against the brochure; such records start again."""
+    previous = recorded_failure(tmp_path, 3, error)
+    out = scrape(tmp_path, "out", sok(Spec("a")), state=previous)
+    fake = FakeGemini(priced(1))
+    report = step(out, fake, state=previous, now=NOW + timedelta(days=1))
+    assert len(fake.requests) == 1 and results(report) == {"sok-a": "read"}
+    assert any("sok-a: 3 failed attempt(s) cleared" in n for n in report.notes)
+    record = state_of(out)["brochures"]["sok-a"]
+    assert record["failed_attempts"] == 0 and "last_error" not in record
+
+
+def test_cleared_record_counts_real_failures_from_zero(tmp_path) -> None:
+    previous = recorded_failure(tmp_path, 3, BUSY)
+    out = scrape(tmp_path, "out", sok(Spec("a")), state=previous)
+    report = step(out, FakeGemini(answer([])), state=previous, now=NOW + timedelta(days=1))
+    assert results(report) == {"sok-a": "failed"}
+    assert state_of(out)["brochures"]["sok-a"]["failed_attempts"] == 1
+
+
+@pytest.mark.parametrize(
+    "error",
+    ["only 0 usable products, need 5", "HTTP 400: bad request", "HTTP 504: Deadline expired", "network error: ReadTimeout"],
+)
+def test_brochure_given_up_by_real_failures_stays_given_up(tmp_path, error) -> None:
+    previous = recorded_failure(tmp_path, 3, error)
+    out = scrape(tmp_path, "out", sok(Spec("a")), state=previous)
+    fake = FakeGemini(priced(1))
+    report = step(out, fake, state=previous, now=NOW + timedelta(days=1))
+    assert fake.requests == [] and results(report) == {"sok-a": "given up"}
+    assert state_of(out)["brochures"]["sok-a"]["failed_attempts"] == 3
+
+
+@pytest.mark.parametrize(
+    ("text", "transient"),
+    [
+        (BUSY, True),
+        ("HTTP 503, retry in 400s: busy", True),
+        ("HTTP 502: bad gateway", True),
+        ("network error: RemoteProtocolError", True),
+        ("HTTP 5030: not a status", False),
+        ("HTTP 429: quota", False),
+        ("HTTP 504: Deadline expired", False),
+        ("network error: ReadTimeout", False),
+        ("response is not JSON (finishReason=MAX_TOKENS): x", False),
+        ("internal error: KeyError: 'HTTP 503'", False),
+    ],
+)
+def test_recorded_error_classification(text: str, transient: bool) -> None:
+    assert ocr.is_transient_error(text) is transient
 
 
 def test_brochure_is_given_up_after_three_failed_attempts(tmp_path) -> None:
@@ -851,7 +994,7 @@ def test_cli_creates_the_client_from_the_environment_only(tmp_path, monkeypatch)
     out = scrape(tmp_path, "out", sok(Spec("a")))
     assert ocr.main(args(out), environ={"GEMINI_API_KEY": " k-123 "}, http=mock_http({}), now=NOW) == 0
     assert created and created[0]["key"] == "k-123"
-    assert created[0]["thinking_level"] == "LOW" and created[0]["model"] == "gemini-3.8-flash"
+    assert created[0]["thinking_level"] == "LOW" and created[0]["model"] == "gemini-4-hydrogen"
     # The step does its own retry accounting; the client must not retry behind its back.
     assert created[0]["max_retries"] == 0
     assert brochure_of(out, "sok-a")["ocr_products_url"] == "products_ocr/sok-a.json"

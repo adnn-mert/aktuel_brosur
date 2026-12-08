@@ -10,6 +10,7 @@ from scraper.ocr import evaluate
 from scraper.ocr.gemini import (
     API_KEY_ENV,
     BROCHURE_PROMPT_VERSION,
+    DEFAULT_MODEL,
     MAX_INLINE_REQUEST_BYTES,
     GeminiClient,
     GeminiError,
@@ -27,6 +28,9 @@ from scraper.ocr.matching import match_products, normalize_name, pair_score, sim
 from scraper.ocr.metrics import Poster, classify_error, evaluate_brochure, poster_group, summarize
 from scraper.ocr.prices import parse_ocr_price
 from scraper.tests.conftest import FIXTURES, mock_http
+
+# Cached answers and report names of the earlier model must keep working with --model.
+MODEL = "gemini-3.8-flash"
 
 FAKE_KEY = "test-key-not-real-123"
 CARD = "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1705_kucuk_543X467_{id}_{group}_0001_vector-smart-object.jpg"
@@ -138,7 +142,10 @@ def test_parse_response_skips_thought_parts_and_reads_usage() -> None:
     assert result.usage.prompt_tokens == 1290
     assert result.usage.thought_tokens == 800
     assert result.finish_reason == "STOP"
-    assert result.usage.cost_usd == pytest.approx((1290 * 0.75 + 1210 * 3.75) / 1e6)
+    assert result.usage.cost_usd("gemini-3.8-flash") == pytest.approx((1290 * 0.75 + 1210 * 3.75) / 1e6)
+    assert result.usage.cost_usd("gemini-4-hydrogen") == pytest.approx((1290 * 1.50 + 1210 * 7.50) / 1e6)
+    assert result.usage.cost_usd() == result.usage.cost_usd(DEFAULT_MODEL)
+    assert result.usage.cost_usd("some-unpriced-model") is None
 
 
 def test_parse_response_rejects_bad_bodies() -> None:
@@ -206,7 +213,7 @@ def test_client_sends_key_in_header_not_url_and_paces_requests() -> None:
         client.read_poster(b"img")
     assert seen[0].headers["x-goog-api-key"] == FAKE_KEY
     assert FAKE_KEY not in str(seen[0].url)
-    assert str(seen[0].url).endswith("/models/gemini-3.8-flash:generateContent")
+    assert str(seen[0].url).endswith("/models/gemini-4-hydrogen:generateContent")
     assert "Mozilla" not in seen[0].headers["user-agent"]
     assert fake.sleeps == [12.0]
     assert client.requests_sent == 2
@@ -347,7 +354,7 @@ def test_evaluate_runs_offline_from_cache(tmp_path: Path, capsys) -> None:
     cache.parent.mkdir(parents=True)
     cache.write_text(json.dumps({"image_url": image, "response": gemini_fixture()}), encoding="utf-8")
 
-    code = evaluate.main(["--offline", "--out", str(tmp_path), "--base-url", base, "--max-images", "5"])
+    code = evaluate.main(["--model", MODEL, "--offline", "--out", str(tmp_path), "--base-url", base, "--max-images", "5"])
     assert code == 0
     report = json.loads((tmp_path / "report.json").read_text(encoding="utf-8"))
     assert report["summary"]["matched"] == 1
@@ -424,7 +431,6 @@ def test_live_read_caches_response_with_latency(tmp_path: Path) -> None:
 
 # --- brochure batch mode --------------------------------------------------------------------
 
-MODEL = "gemini-3.8-flash"
 BASE = "https://data.example/"
 
 
@@ -621,6 +627,30 @@ def test_brochure_request_times_out_once_then_retries_exactly_once() -> None:
     assert fake.sleeps == [30.0]
 
 
+def test_error_tells_a_busy_server_from_a_problem_with_the_request() -> None:
+    def failing(answer):
+        def handler(request: httpx.Request) -> httpx.Response:
+            if isinstance(answer, type):
+                raise answer("boom", request=request)
+            return httpx.Response(answer, json={"error": {"message": f"status {answer}"}})
+
+        return handler
+
+    def error_of(answer) -> GeminiError:
+        with gemini_client(failing(answer), FakeTime(), min_interval=0, max_retries=0) as client:
+            with pytest.raises(GeminiError) as caught:
+                client.read_brochure([b"a"])
+        return caught.value
+
+    for transient in (500, 502, 503, httpx.ConnectError, httpx.ConnectTimeout, httpx.RemoteProtocolError):
+        assert error_of(transient).transient, transient
+    # 504 and our own read timeout can follow from the request's size; 4xx are about the request.
+    for real in (400, 403, 404, 429, 504, httpx.ReadTimeout, httpx.WriteTimeout):
+        assert not error_of(real).transient, real
+    assert error_of(httpx.ConnectError).network == "ConnectError"
+    assert error_of(503).status == 503 and error_of(503).network is None
+
+
 def test_brochure_request_recovers_when_the_retry_succeeds() -> None:
     responses: list = [httpx.ReadTimeout("slow"), httpx.Response(200, json=brochure_fixture())]
 
@@ -747,7 +777,7 @@ def test_brochure_mode_end_to_end_offline(tmp_path: Path, capsys) -> None:
     write_data(tmp_path, [other, entry])
     write_brochure_cache(tmp_path, [p["url"] for p in entry["pages"]], thinking="LOW")
 
-    code = evaluate.main(["--batch", "brochure", "--offline", "--out", str(tmp_path), "--base-url", BASE,
+    code = evaluate.main(["--model", MODEL, "--batch", "brochure", "--offline", "--out", str(tmp_path), "--base-url", BASE,
                           "--max-brochures", "1", "--thinking-level", "low"])
     assert code == 0
     out = capsys.readouterr().out
@@ -776,7 +806,7 @@ def test_brochure_mode_end_to_end_offline(tmp_path: Path, capsys) -> None:
 
 def test_brochure_mode_offline_without_cache_reports_nothing_evaluated(tmp_path: Path, capsys) -> None:
     write_data(tmp_path, [catalog_entry("bim-indirim-1", 2)])
-    code = evaluate.main(["--batch", "brochure", "--offline", "--out", str(tmp_path), "--base-url", BASE])
+    code = evaluate.main(["--model", MODEL, "--batch", "brochure", "--offline", "--out", str(tmp_path), "--base-url", BASE])
     assert code == 1
     captured = capsys.readouterr()
     assert "nothing evaluated" in captured.err
@@ -797,7 +827,7 @@ def test_compare_prints_runs_side_by_side_without_network(tmp_path: Path, capsys
     write_brochure_cache(tmp_path, urls)  # brochure / default
     write_brochure_cache(tmp_path, urls, thinking="LOW")  # brochure / LOW; poster / LOW stays missing
 
-    code = evaluate.main(["--compare", "--out", str(tmp_path), "--base-url", BASE])
+    code = evaluate.main(["--model", MODEL, "--compare", "--out", str(tmp_path), "--base-url", BASE])
     assert code == 0
     out = capsys.readouterr().out
     lines = {line.split()[0]: line for line in out.splitlines() if line.strip()}
@@ -817,7 +847,7 @@ def test_compare_prints_runs_side_by_side_without_network(tmp_path: Path, capsys
 
 def test_compare_fails_when_nothing_is_cached(tmp_path: Path, capsys) -> None:
     write_data(tmp_path, [catalog_entry("bim-indirim-1", 2)])
-    assert evaluate.main(["--compare", "--out", str(tmp_path), "--base-url", BASE]) == 1
+    assert evaluate.main(["--model", MODEL, "--compare", "--out", str(tmp_path), "--base-url", BASE]) == 1
     assert "no cached results" in capsys.readouterr().err
 
 
