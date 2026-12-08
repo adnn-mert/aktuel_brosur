@@ -41,7 +41,10 @@ jobs:
             exit 1
           fi
           if git ls-remote --exit-code --tags origin "refs/tags/$TAG" > /dev/null; then
-            git fetch --depth=1 origin "refs/tags/$TAG:refs/tags/$TAG"
+            # actions/checkout already created $TAG locally as a lightweight tag on the commit; for an
+            # annotated tag the remote ref points at a tag object, so without --force the fetch is
+            # rejected with "would clobber existing tag". git checkout peels the tag to its commit.
+            git fetch --force --depth=1 origin "refs/tags/$TAG:refs/tags/$TAG"
             git checkout --detach "$TAG"
           fi
 

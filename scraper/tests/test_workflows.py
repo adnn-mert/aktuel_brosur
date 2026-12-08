@@ -214,3 +214,20 @@ def test_release_workflow() -> None:
     assert 'gh release create "$TAG" "${apks[@]}"' in publish["run"]
     assert 'gh release upload "$TAG" "${apks[@]}"' in publish["run"]
     assert "Bilinmeyen kaynaklardan" in publish["run"]
+
+
+def test_release_workflow_tag_fetch_is_forced() -> None:
+    # actions/checkout leaves a lightweight local tag; an annotated remote tag would make a plain
+    # fetch fail with "would clobber existing tag", so the fetch must be forced.
+    job = load("release.yml")["jobs"]["release"]
+    check = next(s for s in job["steps"] if s.get("name", "").startswith("Check the tag"))
+    fetches = [
+        line.strip()
+        for line in check["run"].splitlines()
+        if line.strip().startswith("git fetch")
+    ]
+    assert fetches == ['git fetch --force --depth=1 origin "refs/tags/$TAG:refs/tags/$TAG"']
+    # The rest of the step is unchanged: regex guard, ls-remote existence check, detached checkout.
+    assert r'^v[0-9A-Za-z._-]+$' in check["run"]
+    assert 'git ls-remote --exit-code --tags origin "refs/tags/$TAG"' in check["run"]
+    assert 'git checkout --detach "$TAG"' in check["run"]
