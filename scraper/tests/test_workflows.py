@@ -42,7 +42,7 @@ def test_every_workflow_parses_and_pins_known_actions(path: Path) -> None:
 
 def test_scrape_workflow() -> None:
     wf = load("scrape.yml")
-    assert wf["on"]["schedule"] == [{"cron": "17 3,9,15 * * *"}]
+    assert wf["on"]["schedule"] == [{"cron": "17 3,7,11,15,19,23 * * *"}]
     assert "workflow_dispatch" in wf["on"]
     assert wf["concurrency"] == {"group": "scrape", "cancel-in-progress": False}
     # issues: write lets scraper.alerts open and close source-failing issues.

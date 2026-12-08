@@ -6,7 +6,7 @@ library;
 import 'brochure_grouping.dart' show dateOnly;
 
 /// A catalog older than this is fetched again when the app resumes. The
-/// scraper publishes three times a day, so half an hour keeps the shown
+/// scraper publishes every four hours, so half an hour keeps the shown
 /// data close to the published one without a download on every glance.
 const Duration catalogMaxAge = Duration(minutes: 30);
 

@@ -3,7 +3,7 @@
 > **Türkçe özet:** Çarşı Pazar, Türkiye'deki marketlerin aktüel broşürlerini tek uygulamada
 > toplayan bir Android uygulamasıdır. Yaşlı kullanıcılar düşünülerek tasarlandı: büyük düğmeler,
 > büyük yazı, yüksek kontrast, iki parmakla ya da + / − düğmeleriyle yakınlaştırma ve internetsiz
-> okuma. Sunucusu yoktur: broşürleri günde üç kez bir GitHub Actions işi toplar, uygulama yalnızca
+> okuma. Sunucusu yoktur: broşürleri dört saatte bir, bir GitHub Actions işi toplar, uygulama yalnızca
 > yayınlanan veriyi okur. Mağazada değildir; APK dosyaları [Releases](https://github.com/adnn-mert/aktuel_brosur/releases/latest)
 > sayfasındadır. Üç dosya vardır: çoğu telefon için **arm64**, eski telefonlar için **armv7**,
 > bilgisayardaki emülatör için **x86_64**. Sürümler artık sabit bir anahtarla imzalanır ve birbirinin
