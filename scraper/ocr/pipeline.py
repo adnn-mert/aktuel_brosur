@@ -16,6 +16,9 @@ Rules (PLAN.md, Aşama 3B):
   the same run, stops at the first HTTP 429 or busy server (``GeminiError.transient``), and
   gives up on a brochure after ``MAX_FAILED_ATTEMPTS`` failed reads. A busy server is not the
   brochure's fault: it is read again in a later run.
+- The one exception: when the main model answers busy or 429, the same request goes once to
+  ``FALLBACK_MODEL`` (its free quota is separate), and the rest of the run uses that model.
+  Both requests count against the budget; if the fallback is busy too, the run stops as above.
 - Nothing here may fail the job or the publication: every problem is logged, the exit code
   is always 0, and the output is checked after each change; a change that breaks the check
   is rolled back so ``out/`` is published as it was without that brochure's OCR.
@@ -81,6 +84,13 @@ OCR_CHAINS: tuple[str, ...] = ("sok", "hakmar")
 # earlier model stay valid: a reading is keyed by the page fingerprint, not by the model.
 MODEL = DEFAULT_MODEL
 THINKING_LEVEL = "LOW"
+# Read with the same thinking level and prompt when MODEL is busy or out of quota; measured at
+# ~98% with LOW. Free-tier quotas are per model, so a busy MODEL says nothing about this one.
+# None turns the fallback off (``--no-fallback`` does the same for one run).
+FALLBACK_MODEL: str | None = "gemini-3.8-flash"
+# Pause before the fallback request: the busy answer usually comes back at once, and both
+# models live on the same host, which gets at most one request a second.
+FALLBACK_PAUSE = 2.0
 # The page prompt is gemini._pages_prompt; it has no version of its own yet.
 PROMPT_VERSION = f"pages-{BROCHURE_PROMPT_VERSION}"
 
@@ -304,6 +314,7 @@ class Output:
 
 
 class Reader(Protocol):
+    model: str
     requests_sent: int
 
     def read_brochure(
@@ -342,6 +353,7 @@ class OcrReport:
     disabled: bool = False
     dry_run: bool = False
     stopped: str | None = None
+    fallback: str | None = None
 
     def add(self, brochure_id: str, result: str, detail: str = "") -> None:
         self.outcomes.append(Outcome(brochure_id, result, detail))
@@ -356,6 +368,15 @@ class _Stop(Exception):
     def __init__(self, reason: str, detail: str) -> None:
         super().__init__(detail)
         self.reason = reason
+
+
+class _Busy(Exception):
+    """One model cannot take requests now; ``stop`` is what ends the run if no other model can."""
+
+    def __init__(self, what: str, stop: _Stop) -> None:
+        super().__init__(what)
+        self.what = what
+        self.stop = stop
 
 
 class _Failed(Exception):
@@ -375,6 +396,7 @@ class OcrStep:
         now: datetime,
         today: date,
         reader: Reader | None,
+        fallback: Reader | None = None,
         http: HttpClient | None = None,
         dry_run: bool = False,
         run_limit: int = RUN_REQUEST_LIMIT,
@@ -387,6 +409,9 @@ class OcrStep:
         self.now = now
         self.today = today
         self.reader = reader
+        self.fallback = fallback
+        # The model that takes the requests: the main one until it answers busy or 429.
+        self.active = reader
         self.http = http
         self.dry_run = dry_run
         self.run_limit = min(run_limit, RUN_REQUEST_LIMIT)
@@ -394,7 +419,9 @@ class OcrStep:
         self.sleep = sleep
         self.log = log
         self.started = clock()
-        self.report = OcrReport(dry_run=dry_run, run_limit=self.run_limit)
+        self.report = OcrReport(
+            dry_run=dry_run, run_limit=self.run_limit, fallback=fallback.model if fallback else None
+        )
         self.state = OcrState()
         self.budget = Budget(quota_day(now), 0, self.run_limit, DAILY_REQUEST_LIMIT)
         self.output: Output | None = None
@@ -560,7 +587,7 @@ class OcrStep:
             self.report.add(t.id, "not read", self.report.stopped)
             return
         try:
-            data, requests = self._read_guarded(t)
+            data, requests, model = self._read_guarded(t)
         except _Stop as exc:
             self.report.stopped = f"stopped after {exc.reason}"
             self.report.add(t.id, "stopped", f"{exc.reason}: {_one_line(str(exc))}")
@@ -577,7 +604,7 @@ class OcrStep:
             products_url=ocr_products_path(t.id),
             product_count=len(data["products"]),
             read_at=self.now,
-            model=MODEL,
+            model=model,
             thinking_level=THINKING_LEVEL,
             prompt_version=PROMPT_VERSION,
             requests=requests,
@@ -585,7 +612,7 @@ class OcrStep:
         if self._commit():
             self.state.brochures[t.id] = BrochureRecord(t.fingerprint, reading, 0, None, self.now)
             self._save_state()
-            self.report.add(t.id, "read", f"{len(data['products'])} products, {requests} request(s)")
+            self.report.add(t.id, "read", f"{len(data['products'])} products, {requests} request(s), {model}")
             return
         del self.published[t.id]
         self._fail(t, "output check failed with this reading")
@@ -603,7 +630,7 @@ class OcrStep:
         self.report.add(t.id, "failed", f"attempt {record.failed_attempts + 1}/{MAX_FAILED_ATTEMPTS}: {error}")
         self._save_state()
 
-    def _read_guarded(self, t: Target) -> tuple[dict[str, Any], int]:
+    def _read_guarded(self, t: Target) -> tuple[dict[str, Any], int, str]:
         try:
             return self._read(t)
         except (_Stop, _Skipped, _Failed):
@@ -611,7 +638,7 @@ class OcrStep:
         except Exception as exc:  # A bug must cost this brochure an attempt, not the whole step.
             raise _Failed(f"internal error: {type(exc).__name__}: {exc}") from exc
 
-    def _read(self, t: Target) -> tuple[dict[str, Any], int]:
+    def _read(self, t: Target) -> tuple[dict[str, Any], int, str]:
         page_count = len(t.pages)
         # Before downloading anything: the fewest requests the page count allows must fit.
         by_count = [len(c) for c in plan_requests([0] * page_count)]
@@ -631,13 +658,16 @@ class OcrStep:
 
         products: list[Product] = []
         dropped = 0
+        models: list[str] = []
         requests_before = self.budget.used_this_run
         for chunk in plan:
             chunk_images = [images[i] for i in chunk]
             mimes = {image_mime(i) for i in chunk_images}
             if len(mimes) != 1:
                 raise _Failed(f"pages mix image types: {', '.join(sorted(mimes))}")
-            result = self._request(chunk_images, mimes.pop(), t.brochure["chain_id"])
+            result, model = self._request(chunk_images, mimes.pop(), t.brochure["chain_id"])
+            if model not in models:
+                models.append(model)
             kept, lost = convert_products(result.products, chunk[0], page_count)
             products += kept
             dropped += lost
@@ -654,27 +684,56 @@ class OcrStep:
         errors = check_ocr_products(data, t.brochure, ocr_products_path(t.id))
         if errors:
             raise _Failed("; ".join(errors[:2]))
-        return data, requests
+        # A brochure split over several requests may have been finished by the fallback.
+        return data, requests, "+".join(models)
 
-    def _request(self, images: list[bytes], mime: str, chain: str) -> OcrResult:
-        assert self.reader is not None
+    def _request(self, images: list[bytes], mime: str, chain: str) -> tuple[OcrResult, str]:
+        """One request with the active model; returns the answer and the model that gave it."""
+        reader = self.active
+        assert reader is not None
+        try:
+            return self._send(reader, images, mime, chain), reader.model
+        except _Busy as busy:
+            fallback = self.fallback
+            if fallback is None or reader is fallback:
+                raise busy.stop from None
+            # Not again this run: the main model just said it cannot take requests now.
+            self.active = fallback
+            message = f"{reader.model} {busy.what}, retrying with {fallback.model}"
+            self.log(message)
+            self.report.notes.append(f"{message}; the rest of this run uses {fallback.model}")
+            if self.budget.remaining < 1 or not self._time_left_for([len(images)]):
+                raise busy.stop from None
+            self.sleep(FALLBACK_PAUSE)
+            try:
+                return self._send(fallback, images, mime, chain), fallback.model
+            except _Busy as again:
+                raise again.stop from None
+
+    def _send(self, reader: Reader, images: list[bytes], mime: str, chain: str) -> OcrResult:
+        if self.budget.remaining < 1:
+            # Only after a fallback retry took the request a later chunk was planned with.
+            raise _Skipped(self._budget_text())
         # Counted (and saved) before sending: a step killed mid-request still paid for it.
         self.budget.spend()
         self._save_state()
-        sent_before = self.reader.requests_sent
+        sent_before = reader.requests_sent
         try:
-            result, _raw = self.reader.read_brochure(images, mime, chain=chain)
+            result, _raw = reader.read_brochure(images, mime, chain=chain)
             return result
         except GeminiError as exc:
-            if self.reader.requests_sent == sent_before:
+            if reader.requests_sent == sent_before:
                 self.budget.refund()
                 self._save_state()
-            # No retry in this run: it would spend a request of the small daily budget on a
-            # server that just said it is busy; the next scheduled run tries again.
+            # No retry of the same model in this run: it would spend a request of the small
+            # daily budget on a server that just said it is busy; the next run tries again.
             if exc.status == 429:
-                raise _Stop("HTTP 429 (quota)", str(exc)) from None
+                stop = _Stop(f"HTTP 429 (quota) from {reader.model}", str(exc))
+                raise _Busy("out of quota (HTTP 429)", stop) from None
             if exc.transient:
-                raise _Stop("a busy or unreachable Gemini server", str(exc)) from None
+                what = f"HTTP {exc.status}" if exc.status is not None else exc.network
+                stop = _Stop(f"a busy or unreachable Gemini server ({reader.model})", str(exc))
+                raise _Busy(f"busy ({what})", stop) from None
             raise _Failed(_one_line(exc)) from None
 
     def _images(self, t: Target) -> list[bytes]:
@@ -749,12 +808,18 @@ def add_arguments(parser: argparse.ArgumentParser) -> None:
         default=RUN_REQUEST_LIMIT,
         help=f"lower the per-run request limit (at most {RUN_REQUEST_LIMIT})",
     )
+    parser.add_argument(
+        "--no-fallback",
+        action="store_true",
+        help=f"do not retry with {FALLBACK_MODEL} when {MODEL} is busy or out of quota",
+    )
 
 
 def main(
     args: argparse.Namespace,
     *,
     reader: Reader | None = None,
+    fallback: Reader | None = None,
     http: HttpClient | None = None,
     now: datetime | None = None,
     clock: Callable[[], float] = time.monotonic,
@@ -773,12 +838,21 @@ def main(
 
     now = now or datetime.now(UTC).replace(microsecond=0)
     today = args.today or now.astimezone(TURKEY).date()
-    own_client: GeminiClient | None = None
+    own_clients: list[GeminiClient] = []
     if reader is None and key and not args.dry_run:
-        own_client = GeminiClient(
-            key, model=MODEL, thinking_level=THINKING_LEVEL, max_retries=0, sleep=sleep, clock=clock, log=log
-        )
-        reader = own_client
+
+        def client(model: str) -> GeminiClient:
+            own = GeminiClient(
+                key, model=model, thinking_level=THINKING_LEVEL, max_retries=0, sleep=sleep, clock=clock, log=log
+            )
+            own_clients.append(own)
+            return own
+
+        reader = client(MODEL)
+        if FALLBACK_MODEL and FALLBACK_MODEL != MODEL and not args.no_fallback:
+            fallback = client(FALLBACK_MODEL)
+    if args.no_fallback:
+        fallback = None
     step: OcrStep | None = None
     try:
         step = OcrStep(
@@ -787,6 +861,7 @@ def main(
             now=now,
             today=today,
             reader=None if args.dry_run else reader,
+            fallback=None if args.dry_run else fallback,
             http=http,
             dry_run=args.dry_run,
             run_limit=max(0, args.max_requests),
@@ -804,8 +879,8 @@ def main(
         _append_summary(f"## OCR\n\n- {message}\n")
         return 0
     finally:
-        if own_client is not None:
-            own_client.close()
+        for own in own_clients:
+            own.close()
         if step is not None and step.http is not None and http is None:
             step.http.close()
 
@@ -819,8 +894,9 @@ def main(
 
 def _header(report: OcrReport) -> str:
     mode = "dry run" if report.dry_run else ("disabled" if report.disabled else "live")
+    models = f"{MODEL}, fallback {report.fallback}" if report.fallback else MODEL
     return (
-        f"OCR ({mode}, {MODEL}, thinking {THINKING_LEVEL}): {report.requests} request(s) this run, "
+        f"OCR ({mode}, {models}, thinking {THINKING_LEVEL}): {report.requests} request(s) this run, "
         f"{report.used_today}/{DAILY_REQUEST_LIMIT} on this quota day"
     )
 

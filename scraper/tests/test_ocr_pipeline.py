@@ -35,6 +35,7 @@ TODAY = date(2026, 11, 17)
 NOW = datetime(2026, 11, 17, 9, 0, tzinfo=UTC)
 HAKMAR_IMG = "https://hakmar.com.tr/wp-content/uploads/2026/11/{key}-{i}.jpg"
 JPEG = b"\xff\xd8\xff\xe0" + b"jpeg-bytes" * 10
+FLASH = "gemini-3.8-flash"
 
 
 # --- scrape side: fake sources run through the real pipeline ---------------------------------
@@ -190,10 +191,10 @@ class FakeGemini:
             return httpx.Response(item, json={"error": {"message": message}})
         return httpx.Response(200, json=item)
 
-    def client(self) -> GeminiClient:
+    def client(self, model: str = ocr.MODEL) -> GeminiClient:
         return GeminiClient(
             FAKE_KEY,
-            model=ocr.MODEL,
+            model=model,
             thinking_level=ocr.THINKING_LEVEL,
             max_retries=0,
             min_interval=0,
@@ -225,6 +226,8 @@ def step(
     clock: Callable[[], float] = lambda: 0.0,
     dry_run: bool = False,
     run_limit: int = ocr.RUN_REQUEST_LIMIT,
+    fallback: FakeGemini | None = None,
+    log: Callable[[str], None] = lambda _msg: None,
 ) -> ocr.OcrReport:
     return ocr.OcrStep(
         out,
@@ -232,6 +235,8 @@ def step(
         now=now,
         today=today,
         reader=fake.client() if fake else None,
+        fallback=fallback.client(FLASH) if fallback else None,
+        log=log,
         http=mock_http(http_routes or {}, http_calls),
         dry_run=dry_run,
         run_limit=run_limit,
@@ -737,6 +742,189 @@ def test_busy_server_in_a_later_chunk_drops_the_partial_reading(tmp_path) -> Non
     assert not (out / "products_ocr").exists()
 
 
+# --- fallback model ------------------------------------------------------------------------------
+
+
+def test_fallback_model_setting() -> None:
+    assert ocr.FALLBACK_MODEL == FLASH and ocr.FALLBACK_MODEL != ocr.MODEL
+
+
+@pytest.mark.parametrize(("busy", "what"), [(503, "busy (HTTP 503)"), (500, "busy (HTTP 500)"),
+                                           (connection_refused, "busy (ConnectError)"),
+                                           (429, "out of quota (HTTP 429)")])
+def test_busy_main_model_hands_the_request_to_the_fallback(tmp_path, busy, what) -> None:
+    out = scrape(tmp_path, "out", sok(Spec("a", pages=3)))
+    main, flash = FakeGemini(busy), FakeGemini(fixture_answer())
+    logged: list[str] = []
+    report = step(out, main, fallback=flash, log=logged.append)
+
+    assert results(report) == {"sok-a": "read"} and not report.stopped
+    assert len(main.requests) == 1 and len(flash.requests) == 1
+    # Same request (prompt, images, thinking level) to the other model.
+    assert flash.requests[0] == main.requests[0]
+    assert flash.urls == [f"https://generativelanguage.googleapis.com/v1beta/models/{FLASH}:generateContent"]
+    assert f"gemini-4-hydrogen {what}, retrying with {FLASH}" in logged
+    assert any(f"retrying with {FLASH}" in n for n in report.notes)
+    state = state_of(out)
+    assert state["usage"]["attempts"] == 2  # both requests count
+    reading = state["brochures"]["sok-a"]["reading"]
+    assert reading["model"] == FLASH and reading["thinking_level"] == "LOW" and reading["requests"] == 2
+    assert brochure_of(out, "sok-a")["ocr_products_url"] == "products_ocr/sok-a.json"
+    verify_output(out)
+
+
+@pytest.mark.parametrize("again", [503, 429, connection_refused])
+def test_busy_fallback_stops_the_run_without_counting_against_the_brochure(tmp_path, again) -> None:
+    out = scrape(tmp_path, "out", sok(Spec("a"), Spec("b", start=TODAY - timedelta(days=1))))
+    main, flash = FakeGemini(503, priced(1)), FakeGemini(again, priced(1))
+    report = step(out, main, fallback=flash)
+    assert len(main.requests) == 1 and len(flash.requests) == 1
+    assert results(report) == {"sok-a": "stopped", "sok-b": "not read"}
+    assert report.stopped and FLASH in report.stopped
+    state = state_of(out)
+    assert state["usage"]["attempts"] == 2 and state["brochures"] == {}
+    assert not (out / "products_ocr").exists()
+    verify_output(out)
+
+
+def test_after_a_busy_answer_the_rest_of_the_run_uses_the_fallback(tmp_path) -> None:
+    specs = [Spec(f"b{i}", start=TODAY - timedelta(days=i)) for i in range(3)]
+    out = scrape(tmp_path, "out", sok(*specs))
+    main, flash = FakeGemini(503, priced(1), priced(1)), FakeGemini(*[priced(1)] * 3)
+    report = step(out, main, fallback=flash)
+    assert len(main.requests) == 1 and len(flash.requests) == 3
+    assert list(results(report).values()) == ["read"] * 3
+    state = state_of(out)
+    assert state["usage"]["attempts"] == 4
+    assert {r["reading"]["model"] for r in state["brochures"].values()} == {FLASH}
+    assert [r["reading"]["requests"] for _, r in sorted(state["brochures"].items())] == [2, 1, 1]
+
+
+def test_fallback_busy_later_in_the_run_stops_it(tmp_path) -> None:
+    specs = [Spec(f"b{i}", start=TODAY - timedelta(days=i)) for i in range(3)]
+    out = scrape(tmp_path, "out", sok(*specs))
+    main, flash = FakeGemini(429, priced(1)), FakeGemini(priced(1), 503, priced(1))
+    report = step(out, main, fallback=flash)
+    assert len(main.requests) == 1 and len(flash.requests) == 2
+    assert results(report) == {"sok-b0": "read", "sok-b1": "stopped", "sok-b2": "not read"}
+    state = state_of(out)
+    assert state["usage"]["attempts"] == 3 and list(state["brochures"]) == ["sok-b0"]
+
+
+def test_both_attempts_count_against_the_run_limit(tmp_path) -> None:
+    specs = [Spec(f"b{i}", start=TODAY - timedelta(days=i)) for i in range(5)]
+    out = scrape(tmp_path, "out", sok(*specs))
+    main, flash = FakeGemini(503), FakeGemini(*[priced(1)] * 5)
+    report = step(out, main, fallback=flash)
+    # 1 busy + 4 fallback = the run's 5 requests.
+    assert len(main.requests) + len(flash.requests) == 5 and len(flash.requests) == 4
+    assert list(results(report).values()) == ["read"] * 4 + ["not read"]
+    assert "this run 5/5" in report.outcomes[-1].detail
+    assert state_of(out)["usage"]["attempts"] == 5
+
+
+def test_no_fallback_request_without_budget_left(tmp_path) -> None:
+    out = scrape(tmp_path, "out", sok(Spec("a")))
+    main, flash = FakeGemini(503), FakeGemini(priced(1))
+    report = step(out, main, fallback=flash, run_limit=1)
+    assert flash.requests == []
+    assert results(report) == {"sok-a": "stopped"} and "busy" in (report.stopped or "")
+    assert state_of(out)["usage"]["attempts"] == 1 and state_of(out)["brochures"] == {}
+
+
+def test_fallback_taking_the_last_request_leaves_a_later_chunk_unread(tmp_path) -> None:
+    """A brochure planned in two requests gets no third one: it waits, uncounted."""
+    out = scrape(tmp_path, "out", sok(Spec("long", pages=12)))
+    main, flash = FakeGemini(503), FakeGemini(priced(6), priced(6))
+    report = step(out, main, fallback=flash, run_limit=2)
+    assert len(main.requests) == 1 and len(flash.requests) == 1
+    assert results(report) == {"sok-long": "not read"}
+    assert state_of(out)["usage"]["attempts"] == 2 and state_of(out)["brochures"] == {}
+    assert not (out / "products_ocr").exists()
+
+
+def test_brochure_finished_by_the_fallback_names_both_models(tmp_path) -> None:
+    out = scrape(tmp_path, "out", sok(Spec("long", pages=12)))
+    main, flash = FakeGemini(priced(6), 503), FakeGemini(priced(6))
+    report = step(out, main, fallback=flash)
+    assert results(report) == {"sok-long": "read"}
+    reading = state_of(out)["brochures"]["sok-long"]["reading"]
+    assert reading["model"] == f"gemini-4-hydrogen+{FLASH}" and reading["requests"] == 3
+
+
+def test_errors_that_are_not_busy_do_not_use_the_fallback(tmp_path) -> None:
+    out = scrape(tmp_path, "out", sok(Spec("a"), Spec("b", start=TODAY - timedelta(days=1))))
+    main, flash = FakeGemini(400, priced(1)), FakeGemini(priced(1))
+    report = step(out, main, fallback=flash)
+    assert flash.requests == [] and results(report) == {"sok-a": "failed", "sok-b": "read"}
+    assert state_of(out)["brochures"]["sok-b"]["reading"]["model"] == "gemini-4-hydrogen"
+
+
+def test_cli_no_fallback_keeps_the_old_behaviour(tmp_path, monkeypatch) -> None:
+    created: list[str] = []
+
+    class Spy:
+        requests_sent = 0
+
+        def __init__(self, key: str, **kwargs: Any) -> None:
+            self.model = kwargs["model"]
+            created.append(self.model)
+
+        def read_brochure(self, images, mime_type="image/jpeg", chain="bim"):
+            self.requests_sent += 1
+            raise ocr.GeminiError("HTTP 503: busy", status=503)
+
+        def close(self) -> None:
+            pass
+
+    monkeypatch.setattr(ocr, "GeminiClient", Spy)
+    out = scrape(tmp_path, "out", sok(Spec("a")))
+    assert ocr.main(args(out, "--no-fallback"), environ={"GEMINI_API_KEY": "k"}, http=mock_http({}), now=NOW) == 0
+    assert created == ["gemini-4-hydrogen"]
+    assert state_of(out)["usage"]["attempts"] == 1 and state_of(out)["brochures"] == {}
+
+
+def test_fallback_constant_none_turns_it_off(tmp_path, monkeypatch) -> None:
+    created: list[str] = []
+
+    class Spy:
+        requests_sent = 0
+
+        def __init__(self, key: str, **kwargs: Any) -> None:
+            self.model = kwargs["model"]
+            created.append(self.model)
+
+        def read_brochure(self, images, mime_type="image/jpeg", chain="bim"):
+            self.requests_sent += 1
+            return parse_brochure_response(priced(len(images)), len(images)), {}
+
+        def close(self) -> None:
+            pass
+
+    monkeypatch.setattr(ocr, "GeminiClient", Spy)
+    monkeypatch.setattr(ocr, "FALLBACK_MODEL", None)
+    out = scrape(tmp_path, "out", sok(Spec("a")))
+    assert ocr.main(args(out), environ={"GEMINI_API_KEY": "k"}, http=mock_http({}), now=NOW) == 0
+    assert created == ["gemini-4-hydrogen"]
+
+
+def test_cli_logs_the_switch(tmp_path, capsys) -> None:
+    out = scrape(tmp_path, "out", sok(Spec("a")))
+    code = ocr.main(
+        args(out),
+        reader=FakeGemini(503).client(),
+        fallback=FakeGemini(priced(1)).client(FLASH),
+        environ={"GEMINI_API_KEY": FAKE_KEY},
+        http=mock_http({}),
+        now=NOW,
+    )
+    assert code == 0
+    printed = capsys.readouterr().out
+    assert f"gemini-4-hydrogen busy (HTTP 503), retrying with {FLASH}" in printed
+    assert f"gemini-4-hydrogen, fallback {FLASH}" in printed
+    assert "sok-a: read" in printed
+
+
 def read_timeout(_body: dict[str, Any]) -> dict[str, Any]:
     raise httpx.ReadTimeout("slow")
 
@@ -981,6 +1169,7 @@ def test_cli_creates_the_client_from_the_environment_only(tmp_path, monkeypatch)
         requests_sent = 0
 
         def __init__(self, key: str, **kwargs: Any) -> None:
+            self.model = kwargs["model"]
             created.append({"key": key, **kwargs})
 
         def read_brochure(self, images, mime_type="image/jpeg", chain="bim"):
@@ -997,6 +1186,9 @@ def test_cli_creates_the_client_from_the_environment_only(tmp_path, monkeypatch)
     assert created[0]["thinking_level"] == "LOW" and created[0]["model"] == "gemini-4-hydrogen"
     # The step does its own retry accounting; the client must not retry behind its back.
     assert created[0]["max_retries"] == 0
+    # The fallback client: same thinking level, no retries of its own.
+    assert len(created) == 2 and created[1]["model"] == "gemini-3.8-flash"
+    assert created[1]["thinking_level"] == "LOW" and created[1]["max_retries"] == 0
     assert brochure_of(out, "sok-a")["ocr_products_url"] == "products_ocr/sok-a.json"
 
 

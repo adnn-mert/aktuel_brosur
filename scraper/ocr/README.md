@@ -34,6 +34,19 @@ records the model it was made with (`reading.model`). The evaluator keys its ans
 model (and thinking level, media resolution, prompt version), and its report files carry the
 model in their name except for `gemini-3.8-flash`, whose earlier reports keep their names.
 
+### Fallback model
+
+`pipeline.FALLBACK_MODEL` (`gemini-3.8-flash`, measured at ~98% with `LOW`) reads with the same
+thinking level and prompt when the main model cannot take requests. When a request to the main
+model ends busy or unreachable (the "stops" rows below other than 504) or with HTTP 429, the
+same request is sent once to the fallback, and every later request of that run goes straight to
+the fallback. The log says so, e.g. `gemini-4-hydrogen busy (HTTP 503), retrying with
+gemini-3.8-flash`. If the fallback is busy or out of quota too, the run stops as below. Both
+requests count against the budget (it counts requests, not models; the free quotas are per
+model). `reading.model` names the model that produced the reading; a brochure split over
+several requests that changed model on the way records both, `gemini-4-hydrogen+gemini-3.8-flash`.
+`FALLBACK_MODEL = None` turns it off; `--no-fallback` does so for one run.
+
 ## What it publishes
 
 - `products_ocr/<brochure_id>.json`: the usual product file (`schema/products.schema.json`);
@@ -75,8 +88,10 @@ valid today before upcoming ones, newest start first; expired brochures are neve
 
 ## Errors: whose fault
 
-Nothing is retried in the same run: a retry would spend a request of the small daily budget,
-and the next scheduled run tries again anyway.
+Nothing is retried with the same model in the same run: a retry would spend a request of the
+small daily budget, and the next scheduled run tries again anyway. The only second request is
+the one to the fallback model ("Fallback model" above); "stops" below means "stops once the
+fallback, if any, has answered the same way".
 
 | answer | counts against the brochure | rest of the run |
 |---|---|---|
