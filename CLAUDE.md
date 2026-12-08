@@ -9,6 +9,9 @@ Python kazıyıcı (GitHub Actions'ta zamanlanmış çalışır). Kararların ve
 - **Ana oturum (yönetici):** kod yazmaz. Görev tanımlar, `worker` alt ajanına verir, çıktıyı
   denetler (farkı okur, testleri yeniden çalıştırır, emülatörde bakar), düzelttirir, kabul edince
   commit atar ve `PLAN.md` ilerleme günlüğünü günceller.
+- **Çaba seçimi (kullanıcı kararı):** alt ajanın çabasını (`effort`) her görevde yönetici seçer ve
+  Agent çağrısında verir. Varsayılan medium. High: nedeni belirsiz teşhis, mimari karar, fiyat/veri
+  doğruluğunu etkileyen ince kurallar, medium'da takılmış iş. Xhigh/max yalnızca high'da da takılan iş.
 - **`worker` (Opus 5.5, medium):** kodu yazar (kazıyıcı, veri katmanı, iş akışları, testler). Tanımı
   `.claude/agents/worker.md` içinde. Dosyaları çakışmayan görevlerde birden fazlası paralel çalışabilir.
 - **`designer` (Fable 5.2, high):** arayüzü ve kullanıcı deneyimini tasarlar ve uygular. Tanımı
