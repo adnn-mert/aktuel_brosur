@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generated_at": "2026-11-13T06:20:41Z",
-  "model": "gemini-3.8-flash",
+  "model": "gemini-4-hydrogen",
   "thinking_level": "LOW",
   "usage": {
     "quota_day": "2026-11-12",
@@ -21,7 +21,7 @@
         "products_url": "products_ocr/sok-2026-11-11-haftanin-firsatlari.json",
         "product_count": 4,
         "read_at": "2026-11-11T09:31:12Z",
-        "model": "gemini-3.8-flash",
+        "model": "gemini-4-hydrogen",
         "thinking_level": "LOW",
         "prompt_version": "pages-b1",
         "requests": 1

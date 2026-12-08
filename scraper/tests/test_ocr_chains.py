@@ -427,8 +427,34 @@ def test_dry_run_counts_requests_from_the_cache_alone(tmp_path: Path, capsys, mo
     assert "tkkoop-small: 1 pages -> 1 request(s), 0 cached" in out
     assert "written list not ready" in out  # its PDF is not on the cached home page
     assert "total: 2 brochures, 4 pages, 2 Gemini request(s) to send (1 already cached)" in out
-    assert "retried up to 1 times" in out
+    assert "retried at most once on HTTP 429/5xx or a network error (at most once after a timeout)" in out
     assert not list(tmp_path.glob("report*"))
+
+
+def test_retry_text_says_no_retries_for_zero() -> None:
+    text = evaluate.retry_text(0, "brochure")
+    assert text.startswith("requests are not retried (--max-retries 0)")
+    assert "at most" not in text
+
+
+def test_retry_text_follows_the_retry_budget() -> None:
+    default = evaluate.retry_text(evaluate.MAX_RETRIES, "brochure")
+    assert f"retried at most {evaluate.MAX_RETRIES} times on HTTP 429/5xx or a network error" in default
+    assert "(at most once after a timeout)" in default
+    assert "after a timeout" not in evaluate.retry_text(3, "poster")
+    assert "retried at most once on" in evaluate.retry_text(1, "poster")
+
+
+def test_dry_run_with_no_retries_says_so(tmp_path: Path, capsys, monkeypatch) -> None:
+    no_network(monkeypatch)
+    entry = tk_entry(pages=1)
+    write_tk_inputs(tmp_path, [entry])
+    code = evaluate.main(["--model", MODEL, "--chain", "tkkoop", "--batch", "brochure", "--thinking-level", "LOW",
+                          "--dry-run", "--max-retries", "0", "--out", str(tmp_path), "--base-url", BASE])
+    assert code == 0
+    out = capsys.readouterr().out
+    assert "requests are not retried (--max-retries 0)" in out
+    assert "after a timeout" not in out
 
 
 def test_answers_of_another_model_are_not_reused(tmp_path: Path, capsys, monkeypatch) -> None:

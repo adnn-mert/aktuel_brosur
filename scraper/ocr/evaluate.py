@@ -36,6 +36,7 @@ from urllib.parse import urljoin, urlsplit
 
 from scraper.core.http import HttpClient
 from scraper.ocr.gemini import (
+    BROCHURE_MAX_TIMEOUT_RETRIES,
     BROCHURE_PROMPT_VERSION,
     DEFAULT_MIN_INTERVAL,
     DEFAULT_MODEL,
@@ -508,6 +509,21 @@ def plan_brochures(
     return planned
 
 
+def _times(n: int) -> str:
+    return "once" if n == 1 else f"{n} times"
+
+
+def retry_text(max_retries: int, mode: str) -> str:
+    """Plan line on retries, mirroring ``GeminiClient._generate`` so the quota estimate is honest."""
+    if max_retries <= 0:
+        return "requests are not retried (--max-retries 0); the free tier counts every attempt"
+    text = f"each request may be retried at most {_times(max_retries)} on HTTP 429/5xx or a network error"
+    if mode == "brochure":
+        # Timeouts count against the same budget but are capped separately for brochure requests.
+        text += f" (at most {_times(min(max_retries, BROCHURE_MAX_TIMEOUT_RETRIES))} after a timeout)"
+    return text + "; the free tier counts every attempt"
+
+
 def render_plan(
     planned: Sequence[PlannedBrochure],
     *,
@@ -534,8 +550,7 @@ def render_plan(
         "",
         f"total: {len(planned)} brochures, {sum(p.pages for p in planned)} pages, "
         f"{to_send} Gemini request(s) to send ({sum(p.cached for p in planned)} already cached)",
-        f"each request may be retried up to {max_retries} times on HTTP 429/5xx (brochure requests at most once "
-        "after a timeout); the free tier counts every attempt",
+        retry_text(max_retries, mode),
     ]
     return "\n".join(lines) + "\n"
 
