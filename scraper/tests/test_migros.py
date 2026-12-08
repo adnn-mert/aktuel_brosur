@@ -449,3 +449,99 @@ def test_retired_brochures_stay_when_the_source_fails(tmp_path) -> None:
     ids = [b["id"] for b in json.loads((out / "catalog.json").read_text(encoding="utf-8"))["brochures"]]
     # A failed run keeps the previous state untouched, 5M included.
     assert "migros-5m-286" in ids and "migros-migroskop-910" in ids
+
+
+# --- issue 912: a campaign cover first, the numbered issue cover further in ------------
+
+DEC_8 = date(2026, 12, 8)
+DEC_3_21 = DateRange(date(2026, 12, 3), date(2026, 12, 21))
+COVER_912 = (
+    "https://migroskop-assets.migros.com.tr/migrosdigitalinsert/912_KAPAK/Cover/"
+    "3ddbeaec-3380-43bf-abe2-f4ce9a46eff2_716x1024.jpg"
+)
+CAMPAIGN_COVER = (
+    "https://migroskop-assets.migros.com.tr/migrosdigitalinsert/SEC%20AL%20KAPAK%20YUKSEK/Cover/"
+    "82ddc30c-c872-498e-8067-b7e5b58d32a2_716x1024.jpg"
+)
+
+
+def _routes_912() -> dict[str, object]:
+    return {
+        MIGROSKOP.listing_url: _page("migroskop-dijital-912.html"),
+        MIGROSKOP.viewer_url: _page("migroskop-912.html"),
+    }
+
+
+def _covers(*folders: str) -> str:
+    imgs = "".join(
+        f'<div class="page"><div class="cover"><img src="https://migroskop-assets.migros.com.tr/'
+        f'migrosdigitalinsert/{f}/Cover/a_716x1024.jpg"></div></div>'
+        for f in folders
+    )
+    return f"<html><body>{imgs}</body></html>"
+
+
+def test_current_issue_912() -> None:
+    issue = parse_current_issue(_page("migroskop-dijital-912.html"))
+    assert (issue.heading, issue.issue, issue.date_text) == ("Güncel Migroskop Dijital", "912", "3 - 21 Aralık 2026")
+
+
+def test_viewer_912_is_read_from_the_numbered_cover_not_the_first() -> None:
+    viewer = parse_viewer_issue(_page("migroskop-912.html"), DEC_8)
+    # The viewer opens with the "Seç Al" campaign cover (no number); 912_KAPAK comes later.
+    assert viewer.cover_folders == ("SEC AL KAPAK YUKSEK", "912_KAPAK")
+    # Ads reused from issue 911 ("911_AB_") do not count: only cover folders give the number.
+    assert (viewer.issue, viewer.cover_url) == ("912", COVER_912)
+
+
+def test_viewer_without_a_numbered_cover_has_no_issue() -> None:
+    # Issue 912 as recorded, with its numbered cover renamed: only the campaign cover is left.
+    viewer = parse_viewer_issue(_page("migroskop-912.html").replace("912_KAPAK", "YILBASI KAPAK"), DEC_8)
+    assert (viewer.issue, viewer.cover_url) == (None, CAMPAIGN_COVER)
+    listing = parse_current_issue(_page("migroskop-dijital-912.html"))
+    # Never guessed: without a number or matching dates the source fails, naming what it saw.
+    with pytest.raises(SourceError, match="cannot confirm.*issue '912'.*'SEC AL KAPAK YUKSEK'"):
+        check_same_issue(listing, DEC_3_21, viewer)
+
+
+def test_covers_of_two_issues_give_no_issue() -> None:
+    viewer = parse_viewer_issue(_covers("912_KAPAK", "911 19 KASIM TERS"), DEC_8)
+    assert viewer.issue is None
+    listing = parse_current_issue(_page("migroskop-dijital-912.html"))
+    with pytest.raises(SourceError, match="cannot confirm"):
+        check_same_issue(listing, DEC_3_21, viewer)
+
+
+def test_build_brochure_912() -> None:
+    listing = parse_current_issue(_page("migroskop-dijital-912.html"))
+    html = _page("migroskop-912.html")
+    brochure, products = build_brochure(
+        MIGROSKOP, listing, parse_viewer_issue(html, DEC_8), parse_products(html), DEC_8, NOW
+    )
+    assert brochure.id == "migros-migroskop-912"
+    assert (brochure.date_label, brochure.valid_from, brochure.valid_to) == (
+        "3 - 21 Aralık 2026",
+        DEC_3_21.valid_from,
+        DEC_3_21.valid_to,
+    )
+    # The cover is the issue's own cover, not the campaign cover in front of it.
+    assert (brochure.cover.url, brochure.cover.w, brochure.cover.h) == (COVER_912, 716, 1024)
+    assert brochure.product_count == len(products.products) == 96
+    validate_products(products.to_dict())
+
+
+def test_viewer_912_against_another_listed_issue_is_a_source_error(tmp_path) -> None:
+    routes = _routes_912()
+    routes[MIGROSKOP.listing_url] = _page("migroskop-dijital-912.html").replace("<b>912</b>", "<b>913</b>")
+    ctx = SourceContext(http=mock_http(routes), today=DEC_8, now=NOW, media=MediaWriter(tmp_path, None))
+    with pytest.raises(SourceError, match="viewer shows issue 912 but money.com.tr lists issue 913"):
+        MigrosSource().collect(ctx)
+
+
+def test_collect_912(tmp_path) -> None:
+    ctx = SourceContext(http=mock_http(_routes_912()), today=DEC_8, now=NOW, media=MediaWriter(tmp_path, None))
+    result = MigrosSource().collect(ctx)
+    (migroskop,) = result.brochures
+    assert (migroskop.id, migroskop.product_count) == ("migros-migroskop-912", 96)
+    assert (migroskop.valid_from, migroskop.valid_to) == (DEC_3_21.valid_from, DEC_3_21.valid_to)
+    assert "Migroskop: 12 products skipped (12 no price, only a discount badge)" in result.warnings

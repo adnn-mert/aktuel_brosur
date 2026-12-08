@@ -2,10 +2,12 @@
 
 Dates and the issue number come from money.com.tr; the products come from the Migroskop
 viewer (server-rendered HTML with one ``div.product`` card per product). The viewer itself
-carries no dates, so its cover image (whose folder name starts with the issue number,
-e.g. ``910MIGROSKOP72YIL_migroskop_kapak1``) is checked against the issue money.com.tr
-lists; when they disagree the source fails rather than publish products under the wrong
-dates.
+carries no dates, so the issue number in its cover images' folder names (e.g.
+``910MIGROSKOP72YIL_migroskop_kapak1``, ``912_KAPAK``) is checked against the issue
+money.com.tr lists; when they disagree the source fails rather than publish products under
+the wrong dates. The viewer may open with a campaign cover that carries no number
+("SEC AL KAPAK YUKSEK", from issue 912 on) and show the numbered issue cover further in,
+so every cover is read, not just the first.
 
 The 5M Migroskop issue is not taken: its product cards are exactly the Migroskop ones, and
 two identical lists would only confuse. Brochures of publications no longer taken are
@@ -95,11 +97,15 @@ MEMBER_NOT_LOWER = "Money price not lower than the shelf price"
 
 @dataclass(frozen=True, slots=True)
 class ViewerIssue:
-    # Leading number of the cover image's folder, e.g. "910"; None when it has none.
+    # The one issue number the cover folders start with, e.g. "910"; None when no cover
+    # has a number or the covers disagree.
     issue: str | None
+    # The cover of that issue, else the first cover.
     cover_url: str | None
     # Date ranges written in asset folder names ("910 5-18 KASIM MIGROSKOP TERS").
     folder_dates: frozenset[DateRange]
+    # Every cover folder name in page order, only to explain a failed check.
+    cover_folders: tuple[str, ...] = ()
 
 
 @dataclass(frozen=True, slots=True)
@@ -117,22 +123,31 @@ class ParsedProducts:
 
 
 def parse_viewer_issue(html: str, today: date) -> ViewerIssue:
-    """Which issue the viewer shows, read from its cover image and asset folder names."""
+    """Which issue the viewer shows, read from its cover images and asset folder names.
+
+    Only cover folders count for the number: ad folders reuse artwork of earlier issues
+    ("911_AB_" inside issue 912) and some start with unrelated numbers ("55PILIC SAYFALARI").
+    """
     tree = LexborHTMLParser(html)
     if not tree.css("div.page"):
         raise SourceError("Migroskop viewer has no pages (page layout may have changed)")
-    cover_node = tree.css_first("div.page div.cover img")
-    cover_url = https_url(first_attr(cover_node, "src", "data-src")) if cover_node else None
-    issue = None
-    if cover_url:
-        m = _LEADING_NUMBER.match(_asset_folder(cover_url))
-        issue = m.group(1) if m else None
+    covers: list[tuple[str, str | None]] = []
+    for img in tree.css("div.page div.cover img"):
+        url = https_url(first_attr(img, "src", "data-src"))
+        if url:
+            m = _LEADING_NUMBER.match(_asset_folder(url))
+            covers.append((url, m.group(1) if m else None))
+    numbers = {number for _, number in covers if number}
+    issue = numbers.pop() if len(numbers) == 1 else None
+    numbered = [url for url, number in covers if issue and number == issue]
+    cover_url = numbered[0] if numbered else (covers[0][0] if covers else None)
     dates: set[DateRange] = set()
     for img in tree.css("div.page div.cover img, div.page div.ad img"):
         url = first_attr(img, "src", "data-src")
         if url and (found := parse_date_label(_asset_folder(url), today)):
             dates.add(found)
-    return ViewerIssue(issue, cover_url, frozenset(dates))
+    folders = tuple(_asset_folder(url) for url, _ in covers)
+    return ViewerIssue(issue, cover_url, frozenset(dates), folders)
 
 
 def check_same_issue(listing: CurrentIssue, listing_dates: DateRange, viewer: ViewerIssue) -> None:
@@ -146,7 +161,11 @@ def check_same_issue(listing: CurrentIssue, listing_dates: DateRange, viewer: Vi
         return
     if listing_dates in viewer.folder_dates:
         return
-    raise SourceError("cannot confirm that the viewer shows the issue money.com.tr dates (no issue number match)")
+    covers = ", ".join(repr(f) for f in viewer.cover_folders) or "none"
+    raise SourceError(
+        "cannot confirm that the viewer shows the issue money.com.tr dates (no issue number match; "
+        f"money.com.tr issue {listing.issue!r}, viewer cover folders: {covers})"
+    )
 
 
 def parse_products(html: str) -> ParsedProducts:
