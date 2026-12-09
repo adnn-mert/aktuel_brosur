@@ -6,17 +6,31 @@ Python kazıyıcı (GitHub Actions'ta zamanlanmış çalışır). Kararların ve
 
 ## Roller
 
-- **Ana oturum (yönetici):** kod yazmaz. Görev tanımlar, `worker` alt ajanına verir, çıktıyı
-  denetler (farkı okur, testleri yeniden çalıştırır, emülatörde bakar), düzelttirir, kabul edince
-  commit atar ve `PLAN.md` ilerleme günlüğünü günceller.
-- **Çaba seçimi (kullanıcı kararı):** alt ajanın çabasını (`effort`) her görevde yönetici seçer ve
-  Agent çağrısında verir. Varsayılan medium. High: nedeni belirsiz teşhis, mimari karar, fiyat/veri
-  doğruluğunu etkileyen ince kurallar, medium'da takılmış iş. Xhigh/max yalnızca high'da da takılan iş.
-- **`worker` (Opus 5.5, medium):** kodu yazar (kazıyıcı, veri katmanı, iş akışları, testler). Tanımı
-  `.claude/agents/worker.md` içinde. Dosyaları çakışmayan görevlerde birden fazlası paralel çalışabilir.
-- **`designer` (Fable 5.2, high):** arayüzü ve kullanıcı deneyimini tasarlar ve uygular. Tanımı
-  `.claude/agents/designer.md` içinde. Tasarım sistemi `app/DESIGN.md` dosyasında yaşar; arayüze
-  dokunan herkes ona uyar.
+- **Ana oturum (yönetici, Claude Opus 5.5):** kullanıcıyla konuşan ve planı yapan tek model; kod
+  yazmaz. Görev tanımlar, uygun modele verir, çıktıyı denetler (farkı okur, testleri yeniden
+  çalıştırır, emülatörde bakar), düzelttirir, kabul edince commit atar ve `PLAN.md` ilerleme
+  günlüğünü günceller.
+- **Model seçimi (kullanıcı kararı):** işi yapacak modeli her görevde yönetici kendisi seçer,
+  kullanıcıya sormaz. Proje T3 Code'da açılır; üç sağlayıcı kullanılır ve yük aralarında dağıtılır ki
+  hiçbirinin limiti dolmasın: Claude (yerel `Agent`), Codex (GPT-6.2 Sol / Astra) ve Antigravity
+  (Gemini 4 Neon / Carbon / Hydrogen), son ikisi `delegate_task` ile. Başlangıç dağılımı:
+  - Kazıyıcı, veri katmanı, iş akışları, testler: GPT-6.2 Sol.
+  - Nedeni belirsiz teşhis, mimari karar: GPT-6.2 Astra (high) ya da `worker`.
+  - Arayüz ve deneyim (`designer` rolü): Gemini 4 Neon (high).
+  - Uzun dosya/log okuma, araştırma: Gemini 4 Carbon. Basit mekanik işler: Gemini 4 Hydrogen.
+  - Kod incelemesi: kodu yazandan farklı bir sağlayıcı.
+  Dağılım, hangi modelin hangi işte iyi çıktığı görüldükçe değişir. Fable ve Mythos kullanılmaz
+  (kullanıcının planında yok).
+- **Çaba seçimi (kullanıcı kararı):** alt ajanın çabasını her görevde yönetici seçer ve çağrıda verir
+  (`effort` / `reasoningEffort` / `thought_level`). Varsayılan medium. High: nedeni belirsiz teşhis,
+  mimari karar, fiyat/veri doğruluğunu etkileyen ince kurallar, medium'da takılmış iş. Xhigh/max
+  yalnızca high'da da takılan iş.
+- **`worker` rolü:** kodu yazar (kazıyıcı, veri katmanı, iş akışları, testler). Rol tanımı
+  `.claude/agents/worker.md` içinde; başka sağlayıcıya verilen görevde de o dosyayı okuması söylenir.
+  Dosyaları çakışmayan görevlerde birden fazlası paralel çalışabilir.
+- **`designer` rolü:** arayüzü ve kullanıcı deneyimini tasarlar ve uygular. Rol tanımı
+  `.claude/agents/designer.md` içinde (yerel yedek: Opus). Tasarım sistemi `app/DESIGN.md`
+  dosyasında yaşar; arayüze dokunan herkes ona uyar.
 
 ## Kurallar
 
