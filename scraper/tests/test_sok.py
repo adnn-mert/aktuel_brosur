@@ -145,3 +145,170 @@ def test_media_from_an_older_width_is_rendered_again(tmp_path, monkeypatch) -> N
     calls.clear()
     run([SokSource()], CHAINS, out, out, TODAY, later, http=http)
     assert calls == [PAGE_URL]
+
+
+# --- December 2026: card date vs. file name ----------------------------------------------
+
+DEC_TODAY = date(2026, 12, 9)
+DEC_NOW = datetime(2026, 12, 9, 8, 30, tzinfo=UTC)
+PDF_DEC_WEEK = "https://kurumsal.sokmarket.com.tr/uploads/pdf/mx35kp5k-2-8aral_k.pdf"
+PDF_LAST_YEAR = "https://kurumsal.sokmarket.com.tr/uploads/pdf/mxft5730-gecenseneninaralikfiyatlari.pdf"
+PDF_NEXT_WEEK = "https://kurumsal.sokmarket.com.tr/uploads/pdf/mxfu3dch-9-15aralik.pdf"
+# The id the brochure was published under while its card said "1 - 31 Aralık".
+ID_DEC_WEEK = "sok-2026-12-01-haftanin-firsatlari-mx35kp5k-2-8aral-k"
+
+
+def _december_page() -> str:
+    return fixture_text("sok", "firsatlar-2026-12-09.html")
+
+
+def _card_html(title: str, date_text: str | None, pdf: str) -> str:
+    date_div = f'<div class="aktual-card-date">{date_text}</div>' if date_text else ""
+    return (
+        f'<div class="flex flex-col gap-sm h-full flex-1"><a href="{pdf}" class="bc-aktual-card">'
+        f'<div class="aktual-card-header"><div><h3 class="aktual-card-title">{title}</h3>{date_div}</div></div>'
+        f'<div class="aktual-card-content"><img src="/uploads/firsatlar/x.webp" alt="{title}"/></div></a></div>'
+    )
+
+
+# What the page showed from 30 November: the weekly card carried the month-long date.
+MISDATED_PAGE = (
+    "<html><body><main>"
+    + _card_html("Haftanın<br/>Fırsatları", "1 - 31 Aralık", "/uploads/pdf/mx35kp5k-2-8aral_k.pdf")
+    + "</main></body></html>"
+)
+
+
+def test_parse_cards_takes_each_field_from_its_own_card() -> None:
+    # The same cards also sit in the Next.js payload (<script> text); they are not counted twice.
+    assert parse_cards(_december_page()) == [
+        SokCard(
+            title="Hoşgeldin 2025 Geçen Senenin Aralık Fiyatları",
+            date_text="1 - 31 Aralık 2026",
+            pdf_url=PDF_LAST_YEAR,
+            image_url="https://kurumsal.sokmarket.com.tr/uploads/firsatlar/mx35jkn8-WhatsApp_Image_2026-11-30_at_10_20_41__1_.webp",
+        ),
+        SokCard(
+            title="Haftanın Fırsatları",
+            date_text="9 - 15 Aralık 2026",
+            pdf_url=PDF_NEXT_WEEK,
+            image_url="https://kurumsal.sokmarket.com.tr/uploads/firsatlar/mxfugpta-9-15aralik.webp",
+        ),
+    ]
+
+
+def test_a_wrapper_around_cards_does_not_mix_their_fields() -> None:
+    # Read as one card, the wrapper would pair the first card's PDF with the second one's date.
+    html = (
+        '<div class="bc-aktual-card">'
+        + _card_html("Haftanın Fırsatları", None, "/uploads/pdf/a-9-15aralik.pdf")
+        + _card_html("Aralık Fiyatları", "1 - 31 Aralık 2026", "/uploads/pdf/b-aralikfiyatlari.pdf")
+        + "</div>"
+    )
+    cards = parse_cards(html)
+    assert [(c.title, c.date_text, pdf_stem(c.pdf_url)) for c in cards] == [
+        ("Haftanın Fırsatları", None, "a-9-15aralik"),
+        ("Aralık Fiyatları", "1 - 31 Aralık 2026", "b-aralikfiyatlari"),
+    ]
+
+
+@pytest.mark.parametrize(
+    ("stem", "expected"),
+    [
+        ("mx35kp5k-2-8aral_k", (date(2026, 12, 2), date(2026, 12, 8))),
+        ("mwajrdpq-18-24kasim", (date(2026, 11, 18), date(2026, 11, 24))),
+        ("mwubt3hf-25kas_m-1aral_k", (date(2026, 11, 25), date(2026, 12, 1))),
+        ("mxfu3dch-9-15aralik", (date(2026, 12, 9), date(2026, 12, 15))),
+        ("abc12-28ekim-03kasim", (date(2026, 10, 28), date(2026, 11, 3))),
+        ("mxft5730-gecenseneninaralikfiyatlari", None),
+        ("mx35kp5k-aral_k-firsatlari", None),
+    ],
+)
+def test_file_name_dates(stem: str, expected: tuple[date, date] | None) -> None:
+    found = sok.file_name_dates(f"https://kurumsal.sokmarket.com.tr/uploads/pdf/{stem}.pdf", DEC_TODAY)
+    assert (tuple(found) if found else None) == expected
+
+
+def test_card_date_that_contradicts_the_file_name_is_overruled() -> None:
+    card = parse_cards(MISDATED_PAGE)[0]
+    dates = sok.card_dates(card, date(2026, 11, 30))
+    assert dates.conflict is not None and "'1 - 31 Aralık'" in dates.conflict and "'2-8 Aralık'" in dates.conflict
+    b = card_brochure(card, date(2026, 11, 30), DEC_NOW)
+    assert (b.valid_from, b.valid_to, b.date_label) == (date(2026, 12, 2), date(2026, 12, 8), "2-8 Aralık")
+    assert (b.title, b.source_url) == ("Haftanın Fırsatları", PDF_DEC_WEEK)
+
+
+def test_card_date_is_kept_when_the_file_name_agrees_or_has_none() -> None:
+    last_year, next_week = (card_brochure(c, DEC_TODAY, DEC_NOW) for c in parse_cards(_december_page()))
+    assert (last_year.valid_from, last_year.valid_to) == (date(2026, 12, 1), date(2026, 12, 31))
+    assert last_year.date_label == "1 - 31 Aralık 2026"
+    assert last_year.title == "Hoşgeldin 2025 Geçen Senenin Aralık Fiyatları"
+    assert (next_week.valid_from, next_week.valid_to) == (date(2026, 12, 9), date(2026, 12, 15))
+    assert next_week.id == "sok-2026-12-09-haftanin-firsatlari-mxfu3dch-9-15aralik"
+    assert sok.card_dates(parse_cards(_december_page())[1], DEC_TODAY).conflict is None
+
+
+def _publish_misdated(out, http, monkeypatch) -> dict:
+    """The output as the scraper wrote it before the file name was cross-checked."""
+    with monkeypatch.context() as m:
+        m.setattr(sok, "file_name_dates", lambda _url, _today: None)
+        then = datetime(2026, 11, 30, 13, 31, tzinfo=UTC)
+        first = run([SokSource()], CHAINS, out, out, then.date(), then, http=http)
+    assert first.exit_code == 0
+    catalog = json.loads((out / "catalog.json").read_text(encoding="utf-8"))
+    [b] = catalog["brochures"]
+    assert (b["id"], b["valid_from"], b["valid_to"]) == (ID_DEC_WEEK, "2026-12-01", "2026-12-31")
+    return b
+
+
+def test_misdated_brochure_gone_from_the_page_is_corrected_under_its_id(tmp_path, monkeypatch) -> None:
+    out = tmp_path / "out"
+    calls: list[str] = []
+    routes: dict[str, object] = {PAGE_URL: MISDATED_PAGE, PDF_DEC_WEEK: make_pdf(3)}
+    routes |= {PDF_LAST_YEAR: make_pdf(2), PDF_NEXT_WEEK: make_pdf(2)}
+    http = mock_http(routes, calls)
+    before = _publish_misdated(out, http, monkeypatch)
+    page_before = (out / f"media/sok/{ID_DEC_WEEK}/p01.webp").read_bytes()
+
+    routes[PAGE_URL] = _december_page()
+    calls.clear()
+    second = run([SokSource()], CHAINS, out, out, DEC_TODAY, DEC_NOW, http=http)
+    assert second.exit_code == 0
+    # The corrected brochure's PDF is not downloaded again.
+    assert calls == [PAGE_URL, PDF_LAST_YEAR, PDF_NEXT_WEEK]
+    catalog = json.loads((out / "catalog.json").read_text(encoding="utf-8"))
+    by_id = {b["id"]: b for b in catalog["brochures"]}
+    fixed = by_id[ID_DEC_WEEK]
+    assert (fixed["valid_from"], fixed["valid_to"]) == ("2026-12-02", "2026-12-08")
+    assert fixed["date_label"] == "2-8 Aralık"
+    assert fixed["pages"] == before["pages"] and fixed["first_seen"] == before["first_seen"]
+    assert (out / f"media/sok/{ID_DEC_WEEK}/p01.webp").read_bytes() == page_before
+    assert any("dates corrected" in w for w in second.sources[0].warnings)
+    assert ID_DEC_WEEK not in second.new_brochure_ids
+    titles = sorted(b["title"] for b in catalog["brochures"])
+    assert titles == ["Haftanın Fırsatları", "Haftanın Fırsatları", "Hoşgeldin 2025 Geçen Senenin Aralık Fiyatları"]
+
+    # Once corrected it is left alone: an ordinary archived brochure.
+    third = run([SokSource()], CHAINS, out, out, DEC_TODAY, DEC_NOW, http=http)
+    assert not any("dates corrected" in w for w in third.sources[0].warnings)
+    again = json.loads((out / "catalog.json").read_text(encoding="utf-8"))
+    assert again["brochures"] == catalog["brochures"]
+
+
+def test_misdated_brochure_still_listed_keeps_its_id(tmp_path, monkeypatch) -> None:
+    out = tmp_path / "out"
+    calls: list[str] = []
+    http = mock_http({PAGE_URL: MISDATED_PAGE, PDF_DEC_WEEK: make_pdf(3)}, calls)
+    _publish_misdated(out, http, monkeypatch)
+
+    calls.clear()
+    second = run([SokSource()], CHAINS, out, out, date(2026, 12, 1), DEC_NOW, http=http)
+    assert calls == [PAGE_URL]
+    [b] = json.loads((out / "catalog.json").read_text(encoding="utf-8"))["brochures"]
+    assert (b["id"], b["valid_from"], b["valid_to"], b["date_label"]) == (
+        ID_DEC_WEEK,
+        "2026-12-02",
+        "2026-12-08",
+        "2-8 Aralık",
+    )
+    assert any("using the file name" in w for w in second.sources[0].warnings)
