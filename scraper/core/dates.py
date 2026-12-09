@@ -48,23 +48,28 @@ _SINGLE_DAY = re.compile(_DAY + r"\s*\.?\s*-?\s*" + _MONTH + _YEAR)
 _MONTH_ONLY = re.compile(_MONTH + _YEAR)
 
 
-def parse_date_label(label: str, today: date) -> DateRange | None:
+def parse_date_label(label: str, today: date, *, range_only: bool = False) -> DateRange | None:
     """Turn a Turkish date label into an inclusive date range.
 
     When the label has no year, the year that puts the range closest to ``today``
     is chosen, so labels around New Year resolve correctly in both directions.
+    With ``range_only``, the whole label must be an explicit two-day range.
     """
     if not label:
         return None
     text = normalize_dashes(fold_turkish(label))
 
-    if m := _CROSS_MONTH.search(text):
+    cross_month = _CROSS_MONTH.fullmatch if range_only else _CROSS_MONTH.search
+    same_month = _SAME_MONTH.fullmatch if range_only else _SAME_MONTH.search
+    if m := cross_month(text):
         d1, m1, y1, d2, m2, y2 = m.groups()
         return _cross_month(int(d1), _MONTHS[m1], _int(y1), int(d2), _MONTHS[m2], _int(y2), today)
-    if m := _SAME_MONTH.search(text):
+    if m := same_month(text):
         d1, d2, mon, year = m.groups()
         month = _MONTHS[mon]
         return _resolve(lambda y: _range(y, month, int(d1), y, month, int(d2)), _int(year), today)
+    if range_only:
+        return None
     if m := _SINGLE_DAY.search(text):
         day, mon, year = m.groups()
         month = _MONTHS[mon]

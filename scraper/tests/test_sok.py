@@ -3,10 +3,12 @@ from __future__ import annotations
 import json
 from datetime import UTC, date, datetime
 
+import pymupdf
 import pytest
 
 from scraper.chains import CHAINS
 from scraper.core.media import MediaWriter
+from scraper.core.models import BrochureDateSource
 from scraper.core.pipeline import run
 from scraper.core.source import SourceContext, SourceError
 from scraper.sources import sok
@@ -231,11 +233,10 @@ def test_file_name_dates(stem: str, expected: tuple[date, date] | None) -> None:
 
 def test_card_date_that_contradicts_the_file_name_is_overruled() -> None:
     card = parse_cards(MISDATED_PAGE)[0]
-    dates = sok.card_dates(card, date(2026, 11, 30))
-    assert dates.conflict is not None and "'1 - 31 Aralık'" in dates.conflict and "'2-8 Aralık'" in dates.conflict
     b = card_brochure(card, date(2026, 11, 30), DEC_NOW)
     assert (b.valid_from, b.valid_to, b.date_label) == (date(2026, 12, 2), date(2026, 12, 8), "2-8 Aralık")
     assert (b.title, b.source_url) == ("Haftanın Fırsatları", PDF_DEC_WEEK)
+    assert b.date_source == BrochureDateSource.FILE_NAME
 
 
 def test_card_date_is_kept_when_the_file_name_agrees_or_has_none() -> None:
@@ -245,7 +246,6 @@ def test_card_date_is_kept_when_the_file_name_agrees_or_has_none() -> None:
     assert last_year.title == "Hoşgeldin 2025 Geçen Senenin Aralık Fiyatları"
     assert (next_week.valid_from, next_week.valid_to) == (date(2026, 12, 9), date(2026, 12, 15))
     assert next_week.id == "sok-2026-12-09-haftanin-firsatlari-mxfu3dch-9-15aralik"
-    assert sok.card_dates(parse_cards(_december_page())[1], DEC_TODAY).conflict is None
 
 
 def _publish_misdated(out, http, monkeypatch) -> dict:
@@ -258,6 +258,8 @@ def _publish_misdated(out, http, monkeypatch) -> dict:
     catalog = json.loads((out / "catalog.json").read_text(encoding="utf-8"))
     [b] = catalog["brochures"]
     assert (b["id"], b["valid_from"], b["valid_to"]) == (ID_DEC_WEEK, "2026-12-01", "2026-12-31")
+    del b["date_source"]
+    (out / "catalog.json").write_text(json.dumps(catalog), encoding="utf-8")
     return b
 
 
@@ -312,3 +314,112 @@ def test_misdated_brochure_still_listed_keeps_its_id(tmp_path, monkeypatch) -> N
         "2-8 Aralık",
     )
     assert any("using the file name" in w for w in second.sources[0].warnings)
+
+
+def _text_pdf(*pages: tuple[str, ...]) -> bytes:
+    with pymupdf.open() as doc:
+        font = pymupdf.Font("cjk")
+        for lines in pages:
+            page = doc.new_page()
+            page.insert_font(fontname="noto", fontbuffer=font.buffer)
+            for i, line in enumerate(lines):
+                page.insert_text((50, 60 + 55 * i), line, fontname="noto", fontsize=13)
+        doc.subset_fonts()
+        return doc.tobytes(deflate=True)
+
+
+def test_pdf_cover_beats_file_name_and_card_and_survives_archiving(tmp_path) -> None:
+    out = tmp_path / "out"
+    calls: list[str] = []
+    pdf = _text_pdf(
+        (
+            "3 – 9 ARALIK 2026 TARİHLERİ ARASINDA GEÇERLİDİR",
+            "Kampanya 3 Aralık 2026 - 3 Şubat 2027 tarihleri arasında geçerlidir.",
+            "Fiyatlar 3 - 9 Aralık 2026 tarihleri arasında geçerlidir. Stoklarla sınırlıdır.",
+        ),
+        ("12 - 15 ARALIK 2026 TARİHLERİ ARASINDA GEÇERLİDİR",),
+    )
+    routes: dict[str, object] = {PAGE_URL: MISDATED_PAGE, PDF_DEC_WEEK: pdf, PDF_NEXT_WEEK: make_pdf(1)}
+    http = mock_http(routes, calls)
+    first = run([SokSource()], CHAINS, out, out, DEC_TODAY, DEC_NOW, http=http)
+    assert first.exit_code == 0
+    assert calls == [PAGE_URL, PDF_DEC_WEEK]
+    [b] = json.loads((out / "catalog.json").read_text(encoding="utf-8"))["brochures"]
+    assert b["id"] == "sok-2026-12-02-haftanin-firsatlari-mx35kp5k-2-8aral-k"
+    assert (b["date_source"], b["date_label"], b["valid_from"], b["valid_to"]) == (
+        "pdf_text", "3-9 Aralık", "2026-12-03", "2026-12-09",
+    )
+    [warning] = first.sources[0].warnings
+    assert "PDF text says '3-9 Aralık'" in warning
+    assert "file name says '2-8 Aralık'" in warning
+    assert "card says '1 - 31 Aralık'" in warning
+    assert "using the PDF text" in warning
+
+    routes[PAGE_URL] = _card_html("Diğer Fırsatlar", "9 - 15 Aralık", PDF_NEXT_WEEK)
+    del routes[PDF_DEC_WEEK]
+    calls.clear()
+    second = run([SokSource()], CHAINS, out, out, DEC_TODAY, DEC_NOW, http=http)
+    assert second.exit_code == 0
+    assert calls == [PAGE_URL, PDF_NEXT_WEEK]
+    archived = json.loads((out / "catalog.json").read_text(encoding="utf-8"))["brochures"]
+    assert b in archived
+
+
+@pytest.mark.parametrize(
+    ("pages", "url", "source", "expected", "warning"),
+    [
+        (
+            (("2 - 8 Aralık 2026", "9 - 15 Aralık 2026"),),
+            PDF_DEC_WEEK, BrochureDateSource.FILE_NAME, (2, 8), "ambiguous validity ranges",
+        ),
+        (
+            (("ŞOK Fırsatları",), ("2 - 8 Aralık 2026",), ("9 - 15 Aralık 2026",)),
+            PDF_DEC_WEEK, BrochureDateSource.FILE_NAME, (2, 8), "ambiguous validity ranges",
+        ),
+        (
+            (("Kampanya 2 - 8 Aralık 2026 tarihleri arasında geçerlidir.", "9 Aralık 2026", "Aralık 2026"),),
+            PDF_DEC_WEEK, BrochureDateSource.FILE_NAME, (2, 8), "no clear validity range",
+        ),
+        (
+            (("Stoklarla sınırlıdır.",),),
+            PDF_LAST_YEAR, BrochureDateSource.CARD, (1, 31), "no clear validity range",
+        ),
+    ],
+)
+def test_pdf_without_a_clear_validity_range_falls_back(tmp_path, pages, url, source, expected, warning) -> None:
+    card = _card_html("Haftanın Fırsatları", "1 - 31 Aralık 2026", url)
+    http = mock_http({PAGE_URL: card, url: _text_pdf(*pages)})
+    ctx = SourceContext(http=http, today=DEC_TODAY, now=DEC_NOW, media=MediaWriter(tmp_path, None))
+    result = SokSource().collect(ctx)
+    [b] = result.brochures
+    assert b.date_source == source
+    assert (b.valid_from, b.valid_to) == tuple(date(2026, 12, day) for day in expected)
+    [message] = result.warnings
+    assert warning in message
+    assert "file name says" in message and "card says" in message
+
+
+def test_reuse_keeps_pdf_dates_and_id_when_card_changes(tmp_path) -> None:
+    out = tmp_path / "out"
+    calls: list[str] = []
+    first_card = _card_html("Haftanın Fırsatları", "1 - 31 Aralık 2026", PDF_LAST_YEAR)
+    pdf = _text_pdf(("ŞOK Fırsatları",), ("28 Kasım - 1 Aralık",))
+    routes: dict[str, object] = {PAGE_URL: first_card, PDF_LAST_YEAR: pdf}
+    http = mock_http(routes, calls)
+    first = run([SokSource()], CHAINS, out, out, DEC_TODAY, DEC_NOW, http=http)
+    assert first.exit_code == 0
+    [b] = json.loads((out / "catalog.json").read_text(encoding="utf-8"))["brochures"]
+    assert (b["date_source"], b["date_label"], b["valid_from"], b["valid_to"]) == (
+        "pdf_text", "28 Kasım-1 Aralık", "2026-11-28", "2026-12-01",
+    )
+
+    routes[PAGE_URL] = _card_html("Yeni Başlık", "2 - 8 Aralık 2026", PDF_LAST_YEAR)
+    del routes[PDF_LAST_YEAR]
+    calls.clear()
+    second = run([SokSource()], CHAINS, out, out, DEC_TODAY, DEC_NOW, http=http)
+    assert second.exit_code == 0
+    assert calls == [PAGE_URL]
+    assert second.new_brochure_ids == []
+    [reused] = json.loads((out / "catalog.json").read_text(encoding="utf-8"))["brochures"]
+    assert reused == b | {"title": "Yeni Başlık"}
+    assert "using the PDF text" in second.sources[0].warnings[-1]

@@ -93,6 +93,10 @@
         "date_label": { "type": ["string", "null"] },
         "valid_from": { "anyOf": [{ "$ref": "#/$defs/date" }, { "type": "null" }] },
         "valid_to": { "anyOf": [{ "$ref": "#/$defs/date" }, { "type": "null" }] },
+        "date_source": {
+          "description": "Source of the validity range, when recorded by the scraper.",
+          "enum": ["pdf_text", "file_name", "card"]
+        },
         "kind": { "enum": ["pages", "products", "both"] },
         "cover": { "anyOf": [{ "$ref": "#/$defs/image" }, { "type": "null" }] },
         "pages": { "type": "array", "items": { "$ref": "#/$defs/image" } },

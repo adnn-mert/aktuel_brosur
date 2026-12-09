@@ -30,6 +30,12 @@ class BrochureKind(StrEnum):
     BOTH = "both"
 
 
+class BrochureDateSource(StrEnum):
+    PDF_TEXT = "pdf_text"
+    FILE_NAME = "file_name"
+    CARD = "card"
+
+
 def format_datetime(value: datetime) -> str:
     _require_utc(value)
     text = value.astimezone(UTC).isoformat()
@@ -138,6 +144,7 @@ class Brochure:
     source_url: str
     first_seen: datetime
     updated_at: datetime
+    date_source: BrochureDateSource | None = None
 
     def __post_init__(self) -> None:
         _require_utc(self.first_seen)
@@ -147,7 +154,7 @@ class Brochure:
             object.__setattr__(self, "pages", tuple(self.pages))
 
     def to_dict(self) -> dict[str, Any]:
-        return {
+        out: dict[str, Any] = {
             "id": self.id,
             "chain_id": self.chain_id,
             "title": self.title,
@@ -163,10 +170,14 @@ class Brochure:
             "first_seen": format_datetime(self.first_seen),
             "updated_at": format_datetime(self.updated_at),
         }
+        if self.date_source is not None:
+            out["date_source"] = self.date_source.value
+        return out
 
     @classmethod
     def from_dict(cls, data: dict[str, Any]) -> Self:
         cover = data["cover"]
+        date_source = data.get("date_source")
         return cls(
             id=data["id"],
             chain_id=data["chain_id"],
@@ -182,6 +193,7 @@ class Brochure:
             source_url=data["source_url"],
             first_seen=parse_datetime(data["first_seen"]),
             updated_at=parse_datetime(data["updated_at"]),
+            date_source=BrochureDateSource(date_source) if date_source is not None else None,
         )
 
 
