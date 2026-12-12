@@ -1,0 +1,907 @@
+{
+  "schema_version": 1,
+  "brochure_id": "bim-aktuel-2026-12-08",
+  "currency": "TRY",
+  "products": [
+    {
+      "name": "AYÇİÇEK YAĞI PET ŞİŞE",
+      "brand": "TURNA",
+      "quantity_text": "5 L",
+      "price_minor": 42900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_3124_gda_0055_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/aycicek-yagi-pet-sise-30-11/aktuel.aspx"
+    },
+    {
+      "name": "TAM YAĞLI TAZE KAŞAR PEYNİRİ",
+      "brand": "YÖRSAN",
+      "quantity_text": "1000 G",
+      "price_minor": 49900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_4176_gda_0054_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/tam-yagli-taze-kasar-peyniri-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Yarım Yağlı Dilimli Tost Peyniri",
+      "brand": "Anka",
+      "quantity_text": "1000 g",
+      "price_minor": 35900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_484_gda_0053_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/yarim-yagli-dilimli-tost-peyniri-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Labne",
+      "brand": "İçim",
+      "quantity_text": "3x180 g",
+      "price_minor": 17900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_3770_gda_0052_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/labne-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Yarım Yağlı Eritme Peyniri",
+      "brand": "Aknaz",
+      "quantity_text": "1000 g",
+      "price_minor": 37900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_5669_aknazeritme.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/yarim-yagli-eritme-peyniri-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Zeytinyağlı Kekikli Hindi Füme",
+      "brand": "Polonez",
+      "quantity_text": "150 g",
+      "price_minor": 6900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_746_gda_0050_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/zeytinyagli-kekikli-hindi-fume-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Açık Büfe Hindi Salam",
+      "brand": "Pınar",
+      "quantity_text": "50 g",
+      "price_minor": 1750,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_5743_gda_0049_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/acik-bufe-hindi-salam-30-11/aktuel.aspx"
+    },
+    {
+      "name": "%3 Yağlı Yoğurt",
+      "brand": "Torku",
+      "quantity_text": "3000 g",
+      "price_minor": 22900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_9530_gda_0048_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/-3-yagli-yogurt-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Ballı&Muzlu Kefirix",
+      "brand": "Altınkılıç",
+      "quantity_text": "250 ml",
+      "price_minor": 4750,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_184_gda_0047_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/balli-muzlu-kefirix-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Kayısı & Keten Tohumlu Kefirix",
+      "brand": "Altınkılıç",
+      "quantity_text": "250 ml",
+      "price_minor": 4750,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_1878_gda_0046_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/kayisi--keten-tohumlu-kefirix-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Şalgamlı Ayran",
+      "brand": "Dost",
+      "quantity_text": "285 ml",
+      "price_minor": 1950,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_6013_gda_0045_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/salgamli-ayran-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Naneli Ayran",
+      "brand": "Dost",
+      "quantity_text": "300 ml",
+      "price_minor": 1850,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_468_gda_0044_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/naneli-ayran-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Laktozsuz Süt",
+      "brand": "Danone",
+      "quantity_text": "1 L",
+      "price_minor": 5250,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_3513_gda_0043_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/laktozsuz-sut-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Ayran",
+      "brand": "İçim",
+      "quantity_text": "1,5 L",
+      "price_minor": 7950,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_8160_gda_0042_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/ayran-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Süzme Yoğurt",
+      "brand": "Yörsan",
+      "quantity_text": "900 g",
+      "price_minor": 15900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_8796_gda_0041_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/suzme-yogurt-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Probiyotikli Yoğurt",
+      "brand": "Activia",
+      "quantity_text": "400 g",
+      "price_minor": 7450,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_7323_gda_0040_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/probiyotikli-yogurt-30-11/aktuel.aspx"
+    },
+    {
+      "name": "%18 Yağlı Krema",
+      "brand": "İçim Şef",
+      "quantity_text": "200 ml",
+      "price_minor": 5450,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_1008_gda_0039_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/-18-yagli-krema-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Mix&Go",
+      "brand": "Activia",
+      "quantity_text": "3x183 g",
+      "price_minor": 17500,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_5492_gda_0038_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/mix-go-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Hindistan Cevizli Yaş Pasta",
+      "brand": "Osmanoğlu Damak Tadı",
+      "quantity_text": "500 g",
+      "price_minor": 17900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_8635_gda_0037_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/hindistan-cevizli-yas-pasta-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Somon Füme",
+      "brand": "Erba",
+      "quantity_text": "100 g",
+      "price_minor": 12500,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_6988_gda_0036_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/somon-fume-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Dana Kasap Köfte",
+      "brand": "Bimera",
+      "quantity_text": "400 g",
+      "price_minor": 29900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_3027_gda_0035_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/dana-kasap-kofte-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Piliç Crispy Tenders/Chickers",
+      "brand": "Aspiliç",
+      "quantity_text": "700 g",
+      "price_minor": 16900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_1668_gda_0034_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/pilic-crispy-tenders-chickers-30-11/aktuel.aspx"
+    },
+    {
+      "name": "ÇEKİRDEK KAHVE",
+      "brand": "VIP",
+      "quantity_text": "250 g",
+      "price_minor": 19900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_1499_gda_0033_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/cekirdek-kahve-30-11/aktuel.aspx"
+    },
+    {
+      "name": "KARIŞIM KAHVE 3 Ü 1 ARADA",
+      "brand": "VIP",
+      "quantity_text": "500 g",
+      "price_minor": 12000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_3682_gda_0032_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/karisim-kahve-3-u-1-arada-30-11/aktuel.aspx"
+    },
+    {
+      "name": "ELMALI VE ELMA AROMALI İÇECEK",
+      "brand": "JUCY",
+      "quantity_text": "1 L",
+      "price_minor": 4500,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_6411_gda_0031_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/elmali-ve-elma-aromali-icecek-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Çekme Helva Çeşitleri",
+      "brand": "Miskos",
+      "quantity_text": "240 g",
+      "price_minor": 9900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_3352_gda_0030_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/cekme-helva-cesitleri-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Sade Çekme Helva",
+      "brand": "Miskos",
+      "quantity_text": "240 g",
+      "price_minor": 8900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_6300_gda_0029_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/sade-cekme-helva-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Kakao Kaplamalı Pişmaniye",
+      "brand": "Miskos",
+      "quantity_text": "200 g",
+      "price_minor": 9900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_9105_gda_0028_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/kakao-kaplamali-pismaniye-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Antep Fıstıklı Rulo Pişmaniye",
+      "brand": "Miskos",
+      "quantity_text": "220 g",
+      "price_minor": 9600,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_8672_gda_0027_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/antep-fistikli-rulo-pismaniye-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Sade ve Kakaolu Pişmaniye",
+      "brand": "Miskos",
+      "quantity_text": "150 g",
+      "price_minor": 5900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_6397_gda_0026_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/sade-ve-kakaolu-pismaniye-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Susamlı Mini Gevrek Kurabiye",
+      "brand": "Süsse",
+      "quantity_text": "150 g",
+      "price_minor": 4900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_8363_gda_0025_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/susamli-mini-gevrek-kurabiye-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Sütlü Çikolata Kaplamalı Fındıklı Kremalı Kek",
+      "brand": "Eti Browni Intense",
+      "quantity_text": "48 g",
+      "price_minor": 2150,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_3932_gda_0024_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/sutlu-cikolata-kaplamali-findikli-kremali-kek-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Çikolata Soslu Hindistan Cevizli Çikolatalı Kek",
+      "brand": "Eti Browni Gold",
+      "quantity_text": "45 g",
+      "price_minor": 1500,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_1820_gda_0023_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/cikolata-soslu-hindistan-cevizli-cikolatali-kek-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Vişneli Brownie Islak Kek",
+      "brand": "Luppo",
+      "quantity_text": "162 g",
+      "price_minor": 4900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_613_gda_0022_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/visneli-brownie-islak-kek-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Kakaolu Fındık Kreması",
+      "brand": "Nutella",
+      "quantity_text": "1000 g",
+      "price_minor": 32900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_9349_gda_0021_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/kakaolu-findik-kremasi-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Mega Paket Sandviç Kek",
+      "brand": "Luppo",
+      "quantity_text": "322 g",
+      "price_minor": 10900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_3008_gda_0020_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/mega-paket-sandvic-kek-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Antep Fıstıklı Sütlü Çikolata",
+      "brand": "Schogetten",
+      "quantity_text": "100 g",
+      "price_minor": 9900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_8159_gda_0019_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/antep-fistikli-sutlu-cikolata-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Çikolata Kaplı Sütlü Kek",
+      "brand": "Kinder Pingui",
+      "quantity_text": "4x30 g",
+      "price_minor": 9300,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_5218_gda_0018_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/cikolata-kapli-sutlu-kek-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Karamelli Gofret F1 Edition",
+      "brand": "Nestle Kitkat",
+      "quantity_text": "40 g",
+      "price_minor": 2750,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_3565_gda_0017_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/karamelli-gofret-f1-edition-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Şekersiz Sakız Çeşitleri",
+      "brand": "Falım",
+      "quantity_text": "5’li",
+      "price_minor": 4250,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_3690_gda_0016_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/sekersiz-sakiz-cesitleri-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Siyah Çay Kırmızı Dem",
+      "brand": "Doğuş",
+      "quantity_text": "5 kg",
+      "price_minor": 145000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_1284_gda_0015_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/siyah-cay-kirmizi-dem-30-11/aktuel.aspx"
+    },
+    {
+      "name": "İçecek Çeşitleri",
+      "brand": "Pepsi-Lipton",
+      "quantity_text": "1 L",
+      "price_minor": 5450,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_3874_gda_0014_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/icecek-cesitleri-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Çözünebilir Hindiba Kahve",
+      "brand": "Harmana",
+      "quantity_text": "150 g",
+      "price_minor": 27500,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_17_gda_0013_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/cozunebilir-hindiba-kahve-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Kakaolu Fındık Kreması",
+      "brand": "Züber",
+      "quantity_text": "315 g",
+      "price_minor": 32900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_3837_gda_0012_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/kakaolu-findik-kremasi-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Fındık Kreması",
+      "brand": "Züber",
+      "quantity_text": "315 g",
+      "price_minor": 32900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_5105_gda_0011_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/findik-kremasi-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Yulaflı Kurabiye",
+      "brand": "Züber",
+      "quantity_text": "80 g",
+      "price_minor": 9900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_4749_gda_0010_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/yulafli-kurabiye-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Kakaolu Yulaflı Kurabiye",
+      "brand": "Züber",
+      "quantity_text": "80 g",
+      "price_minor": 9900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_6965_gda_0009_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/kakaolu-yulafli-kurabiye-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Tarçın ve Zencefil Yulaflı Kurabiye",
+      "brand": "Züber",
+      "quantity_text": "80 g",
+      "price_minor": 9900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_1617_gda_0008_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/tarcin-ve-zencefil-yulafli-kurabiye-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Sütlü Çikolata",
+      "brand": "Züber",
+      "quantity_text": "42 g",
+      "price_minor": 6900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_6014_gda_0007_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/sutlu-cikolata-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Meyve Topu Çeşitleri",
+      "brand": "Züber",
+      "quantity_text": "80 g",
+      "price_minor": 7500,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_6018_gda_0006_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/meyve-topu-cesitleri-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Protein Bar Çeşitleri",
+      "brand": "Züber",
+      "quantity_text": "45 g",
+      "price_minor": 6900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_9306_gda_0005_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/protein-bar-cesitleri-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Kuruyemiş Bar",
+      "brand": "Züber",
+      "quantity_text": "30 g",
+      "price_minor": 3500,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_2572_gda_0004_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/kuruyemis-bar-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Kuruyemiş Bar",
+      "brand": "Züber",
+      "quantity_text": "23 g",
+      "price_minor": 8400,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_3546_gda_0003_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/kuruyemis-bar-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Granola Bar",
+      "brand": "Züber",
+      "quantity_text": "25 g",
+      "price_minor": 3500,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_9101_gda_0002_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/granola-bar-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Mango Aromalı Soğuk Çay",
+      "brand": "Züber",
+      "quantity_text": "250 ml",
+      "price_minor": 4500,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_436_gda_0001_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/mango-aromali-soguk-cay-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Bitter Çikolata",
+      "brand": "Züber",
+      "quantity_text": "42 g",
+      "price_minor": 6900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_4942_gda_0000_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/bitter-cikolata-30-11/aktuel.aspx"
+    },
+    {
+      "name": "ULTRA ÇAMAŞIR SUYU",
+      "brand": "GÜLDAL",
+      "quantity_text": "4,63 L",
+      "price_minor": 14800,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_6966_gdadss_0033_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/ultra-camasir-suyu-30-11/aktuel.aspx"
+    },
+    {
+      "name": "SIVI ÇAMAŞIR DETERJANI",
+      "brand": "ART HIZLI YIKAMA",
+      "quantity_text": "1480 ml",
+      "price_minor": 15900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_3798_gdadss_0032_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/sivi-camasir-deterjani-30-11/aktuel.aspx"
+    },
+    {
+      "name": "MİNİ CEP ISLAK MENDİL",
+      "brand": "IVORY",
+      "quantity_text": "3x8’li",
+      "price_minor": 1500,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_2156_gdadss_0031_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/mini-cep-islak-mendil-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Yüzey Temizlik Havlusu",
+      "brand": "Solo",
+      "quantity_text": null,
+      "price_minor": 8750,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_4298_gdadss_0030_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/yuzey-temizlik-havlusu-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Tuvalet Kağıdı",
+      "brand": "Queen Bambu",
+      "quantity_text": null,
+      "price_minor": 29900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_1106_gdadss_0029_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/tuvalet-kagidi-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Kağıt Havlu",
+      "brand": "Queen Bambu",
+      "quantity_text": null,
+      "price_minor": 19900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_2277_gdadss_0028_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/kagit-havlu-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Bebek Bezi Aylık Paket",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 42900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_514_gdadss_0027_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/bebek-bezi-aylik-paket-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Hijyenik Ped Gece",
+      "brand": "Scarlett",
+      "quantity_text": null,
+      "price_minor": 8900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_1041_gdadss_0026_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/hijyenik-ped-gece-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Külot Ped",
+      "brand": "Giggles",
+      "quantity_text": null,
+      "price_minor": 9900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_6932_gdadss_0025_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/kulot-ped-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Çamaşır Yumuşatıcısı",
+      "brand": "Yumoş",
+      "quantity_text": "5 L",
+      "price_minor": 19900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_5608_gdadss_0024_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/camasir-yumusaticisi-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Sıvı Bulaşık Deterjanı",
+      "brand": "Bingo",
+      "quantity_text": "5 kg",
+      "price_minor": 21900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_7869_gdadss_0023_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/sivi-bulasik-deterjani-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Bulaşık Makinesi Kapsül",
+      "brand": "Sparx Winter",
+      "quantity_text": null,
+      "price_minor": 32500,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_6185_gdadss_0022_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/bulasik-makinesi-kapsul-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Sıvı Sabun",
+      "brand": "Peros",
+      "quantity_text": "2,94 L",
+      "price_minor": 11900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_6745_gdadss_0021_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/sivi-sabun-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Islak Havlu",
+      "brand": "Pofu",
+      "quantity_text": "4x60’lı",
+      "price_minor": 6900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_3554_gdadss_0020_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/islak-havlu-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Wc Blok",
+      "brand": "Bref",
+      "quantity_text": "4x50 g",
+      "price_minor": 15900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_6546_gdadss_0019_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/wc-blok-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Lavabo Fayans Temizleyici",
+      "brand": "Mr. Bee",
+      "quantity_text": "1500 ml",
+      "price_minor": 9500,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_2375_gdadss_0018_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/lavabo-fayans-temizleyici-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Toz Deterjan",
+      "brand": "Bingo Mutlu Yuvam",
+      "quantity_text": "10 kg",
+      "price_minor": 44900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_700_gdadss_0017_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/toz-deterjan-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Bambu Çubuklu Oda Kokusu",
+      "brand": "Greenworld",
+      "quantity_text": "200 ml",
+      "price_minor": 32900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_4050_gdadss_0016_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/bambu-cubuklu-oda-kokusu-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Cepli Sunum Peçete",
+      "brand": "Soft",
+      "quantity_text": null,
+      "price_minor": 4900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_8437_gdadss_0015_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/cepli-sunum-pecete-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Desenli Peçete",
+      "brand": "Queen",
+      "quantity_text": null,
+      "price_minor": 1950,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_884_gdadss_0014_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/desenli-pecete-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Tıraş Bıçağı Flex5 Hybrid",
+      "brand": "Bic",
+      "quantity_text": null,
+      "price_minor": 17950,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_3940_gdadss_0013_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/tiras-bicagi-flex5-hybrid-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Tıraş Bıçağı Flex3 Classic",
+      "brand": "Bic",
+      "quantity_text": null,
+      "price_minor": 8750,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_9886_gdadss_0012_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/tiras-bicagi-flex3-classic-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Parfüm Kadın",
+      "brand": "Mercy",
+      "quantity_text": "50 ml",
+      "price_minor": 19900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_6227_gdadss_0011_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/parfum-kadin-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Parfüm Erkek",
+      "brand": "Mercy",
+      "quantity_text": "50 ml",
+      "price_minor": 19900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_4280_gdadss_0010_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/parfum-erkek-30-11/aktuel.aspx"
+    },
+    {
+      "name": "El ve Vücut Bakım Kremi",
+      "brand": "Nivea",
+      "quantity_text": "400 ml",
+      "price_minor": 16900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_1442_gdadss_0009_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/el-ve-vucut-bakim-kremi-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Dudak Nemlendirici",
+      "brand": "Nivea",
+      "quantity_text": null,
+      "price_minor": 12900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_7911_gdadss_0008_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/dudak-nemlendirici-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Nemlendirici Yüz Bakım Kremi",
+      "brand": "Nivea",
+      "quantity_text": "100 ml",
+      "price_minor": 13900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_6553_gdadss_0007_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/nemlendirici-yuz-bakim-kremi-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Deodorant",
+      "brand": "Nivea",
+      "quantity_text": "200 ml",
+      "price_minor": 16900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_1344_gdadss_0006_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/deodorant-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Diş Macunu Everyday White 75 ml+ Crystal Glow 50 ml",
+      "brand": "Ipana",
+      "quantity_text": null,
+      "price_minor": 14900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_8216_gdadss_0005_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/dis-macunu-everyday-white-75-ml--crystal-glow-50-ml-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Diş Fırçası",
+      "brand": "Powerdent",
+      "quantity_text": null,
+      "price_minor": 4900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_358_gdadss_0004_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/dis-fircasi-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Şampuan",
+      "brand": "Dalan",
+      "quantity_text": "450 ml",
+      "price_minor": 6900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_6295_gdadss_0003_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/sampuan-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Katı Sabun",
+      "brand": "Dalan",
+      "quantity_text": "720 g",
+      "price_minor": 9500,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_305_gdadss_0002_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/kati-sabun-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Duş Jeli",
+      "brand": "Duru",
+      "quantity_text": "650 ml",
+      "price_minor": 9900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_9881_gdadss_0001_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/dus-jeli-30-11/aktuel.aspx"
+    },
+    {
+      "name": "Saç Proteini",
+      "brand": "Laxe",
+      "quantity_text": "100 g",
+      "price_minor": 8900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1724_kucuk_543X467_5785_gdadss_0000_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/sac-proteini-30-11/aktuel.aspx"
+    }
+  ]
+}

@@ -1,0 +1,587 @@
+{
+  "schema_version": 1,
+  "brochure_id": "bim-aktuel-2026-12-13",
+  "currency": "TRY",
+  "products": [
+    {
+      "name": "SENSÖRLÜ AMPUL",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 9900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_1526_elektrnk_0008_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/9w-sensorlu-ampul-6-12/aktuel.aspx"
+    },
+    {
+      "name": "43 İNÇ FRAMELESS FULL HD TIZEN OS SMART QLED TV AX43QFMLN-T08I",
+      "brand": "AXEN",
+      "quantity_text": null,
+      "price_minor": 1345000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_973_elektrnk_0015_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/43-inc-fhd-tizen-os-smart-qled-tv-ax43qfmln-t08i-axen-6-12/aktuel.aspx"
+    },
+    {
+      "name": "65 İNÇ 4K ULTRA HD QLED GOOGLE TV 65DQ40000",
+      "brand": "DİJİTSU",
+      "quantity_text": null,
+      "price_minor": 2890000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_8576_elektrnk_0014_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/65-inc-4k-uhd-qled-google-tv-65dq40000-dijitsu-6-12/aktuel.aspx"
+    },
+    {
+      "name": "MİNİ BLENDER SET",
+      "brand": "HEİFER CHEF'S",
+      "quantity_text": null,
+      "price_minor": 179000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_8695_elektrnk_0013_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/mini-blender-heifer-6-12/aktuel.aspx"
+    },
+    {
+      "name": "ÇAY MAKİNESİ",
+      "brand": "HEİFER CHEF'S",
+      "quantity_text": null,
+      "price_minor": 199000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_4610_elektrnk_0012_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/cay-makinesi-heifer-6-12/aktuel.aspx"
+    },
+    {
+      "name": "11 DİLİM YAĞLI RADYATÖR ISITICI",
+      "brand": "KUMTEL",
+      "quantity_text": null,
+      "price_minor": 319000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_1879_elektrnk_0000_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/11-dilim-radyator-6-12/aktuel.aspx"
+    },
+    {
+      "name": "FANLI ISITICI KUMTEL",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 74900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_5650_elektrnk_0004_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/fanli-isitici-kumtel-6-12/aktuel.aspx"
+    },
+    {
+      "name": "MİNİ QUARTZ ISITICI",
+      "brand": "ZENON",
+      "quantity_text": null,
+      "price_minor": 74900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_911_elektrnk_0002_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/mini-isitici-6-12/aktuel.aspx"
+    },
+    {
+      "name": "DİKEY ISITICI",
+      "brand": "KUMTEL",
+      "quantity_text": null,
+      "price_minor": 219000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_6880_elektrnk_0001_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/orbit-dikey-isitici-kumtel-6-12/aktuel.aspx"
+    },
+    {
+      "name": "ÇİFT YÖNLÜ ŞÖMİNE ISITICI",
+      "brand": "KUMTEL",
+      "quantity_text": null,
+      "price_minor": 159000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_6731_elektrnk_0003_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/somine-cift-yonlu-isitici-kumtel-6-12/aktuel.aspx"
+    },
+    {
+      "name": "POPCORN MAKİNESİ",
+      "brand": "KUMTEL",
+      "quantity_text": null,
+      "price_minor": 129000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_7348_elektrnk_0009_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/popcorn-makinesi-6-12/aktuel.aspx"
+    },
+    {
+      "name": "INOX GRILL TOST MAKİNESİ",
+      "brand": "KUMTEL",
+      "quantity_text": null,
+      "price_minor": 390000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_4736_elektrnk_0010_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/tost-makinesi-6-12/aktuel.aspx"
+    },
+    {
+      "name": "MAŞA AL 7206 M",
+      "brand": "ALTUS",
+      "quantity_text": null,
+      "price_minor": 99000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_8272_elektrnk_0006_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/sac-masasi-altus-6-12/aktuel.aspx"
+    },
+    {
+      "name": "SAÇ DÜZLEŞTİRİCİ",
+      "brand": "ALTUS",
+      "quantity_text": null,
+      "price_minor": 119000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_305_elektrnk_0005_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/sac-duzlestirici-altus-6-12/aktuel.aspx"
+    },
+    {
+      "name": "ÇELİK ÇAY MAKİNESİ",
+      "brand": "FAKİR",
+      "quantity_text": null,
+      "price_minor": 279000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_9163_elektrnk_0011_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/cay-makinesi-fakir-steel-n-more-6-12/aktuel.aspx"
+    },
+    {
+      "name": "DOĞRAYICI PROCHOPP",
+      "brand": "ARZUM",
+      "quantity_text": null,
+      "price_minor": 199000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_9897_elektrnk_0007_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/dograyici-arzum-prochopp-6-12/aktuel.aspx"
+    },
+    {
+      "name": "OYUNCAK SEVİMLİ TAVŞAN VE OYUN EVİ",
+      "brand": "PİCCOLO MONDİ",
+      "quantity_text": null,
+      "price_minor": 34900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_4610_oync_0018_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/oyuncak-sevimli-tavsan-ve-oyun-evi-6-12/aktuel.aspx"
+    },
+    {
+      "name": "LAHANA BEBEK",
+      "brand": "PİCCOLO MONDİ",
+      "quantity_text": null,
+      "price_minor": 49900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_5929_oync_0017_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/lahana-bebek-35-cm-6-12/aktuel.aspx"
+    },
+    {
+      "name": "LİSANSLI METAL ARABALAR",
+      "brand": "WELLY",
+      "quantity_text": null,
+      "price_minor": 24900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_1266_oync_0019_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/karma-lisansli-metal-arabalar-6-12/aktuel.aspx"
+    },
+    {
+      "name": "SANDIKLI MEYVE VE SEBZELER",
+      "brand": "PİLSAN",
+      "quantity_text": null,
+      "price_minor": 25900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_724_oync_0006_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/sandikta-meyve-ve-sebzeler-6-12/aktuel.aspx"
+    },
+    {
+      "name": "PUZZLE",
+      "brand": "KS GAMES",
+      "quantity_text": null,
+      "price_minor": 29900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_5250_oync_0012_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/puzzle-1000-parca-ks-6-12/aktuel.aspx"
+    },
+    {
+      "name": "TOPLU BLOK OYUNCAK",
+      "brand": "THE EBBY KİDS",
+      "quantity_text": null,
+      "price_minor": 54900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_2493_oync_0011_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/75-parca-toplu-blok-oyuncak-6-12/aktuel.aspx"
+    },
+    {
+      "name": "OYUNCAK ARAÇLAR",
+      "brand": "TOYUMİ CHİLDS",
+      "quantity_text": null,
+      "price_minor": 37900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_3108_oync_0015_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/lc-traktor-yolcu-tasitici-tir-karma-6-12/aktuel.aspx"
+    },
+    {
+      "name": "OYUN SETİ",
+      "brand": "MGS",
+      "quantity_text": null,
+      "price_minor": 21900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_1126_oync_0013_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/pet-kuafor-okul-cantasi-karma-setler-6-12/aktuel.aspx"
+    },
+    {
+      "name": "BUHAR ÇIKARTAN ARABA",
+      "brand": "GOKIDY",
+      "quantity_text": null,
+      "price_minor": 35900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_8347_oync_0002_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/isikli-sesli-buhar-cikartan-araba-6-12/aktuel.aspx"
+    },
+    {
+      "name": "HİKAYE KİTAPLARI",
+      "brand": "TÜRKİYE İŞ BANKASI KÜLTÜR YAYINLARI",
+      "quantity_text": null,
+      "price_minor": 5500,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_9472_oync_0001_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/iskultur-karma-hikaye-kitaplari-6-12/aktuel.aspx"
+    },
+    {
+      "name": "ETKİNLİK ÇANTASI AKTİVİTE KİTAPLARI",
+      "brand": "Artenino",
+      "quantity_text": null,
+      "price_minor": 4900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_7972_oync_0000_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/tasimali-canta-seklinde-aktivite-kitaplari-6-12/aktuel.aspx"
+    },
+    {
+      "name": "FOTOĞRAF ÇEVİRİCİ OYUNCAK",
+      "brand": "FISHER PRICE",
+      "quantity_text": null,
+      "price_minor": 57900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_596_oync_0016_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/fisher-price-fotograf-cevirici-oyuncak-6-12/aktuel.aspx"
+    },
+    {
+      "name": "OYUNCAK BEBEK",
+      "brand": "GOKIDY",
+      "quantity_text": null,
+      "price_minor": 19900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_2452_oync_0005_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/2-li-oyuncak-bebek-6-12/aktuel.aspx"
+    },
+    {
+      "name": "OYUN HAMURU ~10x100 G",
+      "brand": "GOKIDY",
+      "quantity_text": null,
+      "price_minor": 19900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_35_oync_0004_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/gokidy-10-lu-oyun-hamuru-10x100-gr-6-12/aktuel.aspx"
+    },
+    {
+      "name": "MANYETİK KÜP BLOK",
+      "brand": "GOKIDY",
+      "quantity_text": null,
+      "price_minor": 99900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_8116_oync_0003_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/manyetik-kup-blok-108-parca-6-12/aktuel.aspx"
+    },
+    {
+      "name": "ARABA SETİ",
+      "brand": "HOT WHEELS",
+      "quantity_text": null,
+      "price_minor": 51900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_9928_oync_0014_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/hot-wheels-besli-araba-seti-6-12/aktuel.aspx"
+    },
+    {
+      "name": "OYUNCAK BEBEK",
+      "brand": "GOKIDY",
+      "quantity_text": null,
+      "price_minor": 59900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_1607_oync_0010_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/gokidy-karma-buyuk-bebekler-6-12/aktuel.aspx"
+    },
+    {
+      "name": "BEBEKLİ OYUNCAKLAR",
+      "brand": "GOKIDY",
+      "quantity_text": null,
+      "price_minor": 19900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_5962_oync_0009_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/gokidy-karma-bebekli-oyuncaklar-6-12/aktuel.aspx"
+    },
+    {
+      "name": "ÇEK BIRAK SPOR METAL ARABALAR",
+      "brand": "GOKİDY",
+      "quantity_text": null,
+      "price_minor": 10900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_9270_oync_0008_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/gokidy-1-43-cek-birak-spor-arabalar-6-12/aktuel.aspx"
+    },
+    {
+      "name": "ÇEK BIRAK SPREYLİ METAL ARABA",
+      "brand": "GOKİDY",
+      "quantity_text": null,
+      "price_minor": 29900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_4159_oync_0007_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/gokidy-cek-birak-spreyli-metal-araba-6-12/aktuel.aspx"
+    },
+    {
+      "name": "SİMLİ MAKAS SETİ 2'Lİ",
+      "brand": "ÖREN BAYAN",
+      "quantity_text": null,
+      "price_minor": 9900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_1824_oynckk_0003_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/simli-makas-seti-2-li-6-12/aktuel.aspx"
+    },
+    {
+      "name": "KIRTASİYE SETİ",
+      "brand": "ARTİCOLO",
+      "quantity_text": null,
+      "price_minor": 39900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_2220_oynckk_0020_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/cicekli-kirtasiye-seti-6-12/aktuel.aspx"
+    },
+    {
+      "name": "SERT KAPAK VE SİLİKON FİGÜRLÜ ŞEKİLLİ DEFTERLER",
+      "brand": "ARTİCOLO",
+      "quantity_text": null,
+      "price_minor": 14900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_63_oynckk_0019_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/karma-sert-kapak-ve-silikon-figurlu-sekilli-defterler-6-12/aktuel.aspx"
+    },
+    {
+      "name": "FİGÜRLÜ ORGANİZER DOSYA",
+      "brand": "MUIKOO",
+      "quantity_text": null,
+      "price_minor": 3900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_7900_oynckk_0010_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/figurlu-sevimli-organizer-dosya-6-12/aktuel.aspx"
+    },
+    {
+      "name": "STİCKER ÇEŞİTLERİ",
+      "brand": "ARTİCOLO",
+      "quantity_text": null,
+      "price_minor": 11900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_9594_oynckk_0018_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/dekoratif-sticker-cesitleri-6-12/aktuel.aspx"
+    },
+    {
+      "name": "KUTULU SİMLİ YAPIŞKANLI EĞLENCELİ NOTLAR",
+      "brand": "ARTİCOLO",
+      "quantity_text": null,
+      "price_minor": 5900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_8996_oynckk_0017_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/kutulu-simli-yapiskanli-eglenceli-notlar-6-12/aktuel.aspx"
+    },
+    {
+      "name": "FOSFORLU KALEM",
+      "brand": "ARTİCOLO",
+      "quantity_text": null,
+      "price_minor": 12900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_4267_oynckk_0016_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/4-lu-fosforlu-kalem-6-12/aktuel.aspx"
+    },
+    {
+      "name": "FİGÜRLÜ SİLGİ",
+      "brand": "ARTİCOLO",
+      "quantity_text": null,
+      "price_minor": 5900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_638_oynckk_0015_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/patili-figurlu-silgi-6-12/aktuel.aspx"
+    },
+    {
+      "name": "YAZI TAHTASI",
+      "brand": "BIC",
+      "quantity_text": null,
+      "price_minor": 12900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_5405_oynckk_0000_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/yazi-tahtasi-bic-6-12/aktuel.aspx"
+    },
+    {
+      "name": "FIX STRONG JAPON YAPIŞTIRICI",
+      "brand": "BIC",
+      "quantity_text": null,
+      "price_minor": 3500,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_4742_oynckk_0001_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/bic-fix-strong-japon-yapistirici-3-gr-6-12/aktuel.aspx"
+    },
+    {
+      "name": "SİMLİ SERT KAPAK DEFTER",
+      "brand": "ARTİCOLO",
+      "quantity_text": null,
+      "price_minor": 19900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_6384_oynckk_0014_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/simli-sert-kapak-defter-6-12/aktuel.aspx"
+    },
+    {
+      "name": "BANT KESİCİ VE RENKLİ BANT SETİ",
+      "brand": "ARTİCOLO",
+      "quantity_text": null,
+      "price_minor": 27900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_5102_oynckk_0013_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/bant-kesici-ve-simli-renkli-bant-seti-6-12/aktuel.aspx"
+    },
+    {
+      "name": "MIKNATIS KAPAKLI YAPIŞKANLI NOT SETİ",
+      "brand": "ARTİCOLO",
+      "quantity_text": null,
+      "price_minor": 16900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_1050_oynckk_0012_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/miknatis-kapakli-yapiskanli-not-seti-6-12/aktuel.aspx"
+    },
+    {
+      "name": "YAPIŞKANLI NOT DEFTERİ",
+      "brand": "STUDİ",
+      "quantity_text": null,
+      "price_minor": 7900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_7502_oynckk_0006_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/studi-yapiskanli-not-defteri-seti-6-12/aktuel.aspx"
+    },
+    {
+      "name": "FOTOKOPİ KAĞIDI",
+      "brand": "AVANSAS",
+      "quantity_text": null,
+      "price_minor": 16500,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_8868_oynckk_0009_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/avansas-fotokopi-kagidi-500-lu-6-12/aktuel.aspx"
+    },
+    {
+      "name": "KOLİ BANDI 45x40 CM",
+      "brand": "AVANSAS",
+      "quantity_text": null,
+      "price_minor": 3000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_7431_oynckk_0007_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/avansas-koli-bandi-45x40-cm-6-12/aktuel.aspx"
+    },
+    {
+      "name": "MIKNATIS KAPAKLI 2027 PLANLAYICI AJANDA",
+      "brand": "ARTİCOLO",
+      "quantity_text": null,
+      "price_minor": 24900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_2988_oynckk_0011_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/miknatisli-sert-kapakli-planlayici-ajanda-6-12/aktuel.aspx"
+    },
+    {
+      "name": "MARMARİS ÇİZGİLİ GÜNLÜK 2027 AJANDA 12x16 CM",
+      "brand": "ECE AJANDASI",
+      "quantity_text": null,
+      "price_minor": 59900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_1915_ajanda2.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/ece-marmaris-cizgili-gunluk-ajanda-12x16-cm-6-12/aktuel.aspx"
+    },
+    {
+      "name": "ALAÇATI ÇİZGİLİ HAFTALIK 2027 AJANDA 18,5x23,50 CM",
+      "brand": "ECE AJANDASI",
+      "quantity_text": null,
+      "price_minor": 79900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_8226_ajanda1.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/ece-alacati-cizgili-haftalik-ajanda-18-5x23-50-cm-6-12/aktuel.aspx"
+    },
+    {
+      "name": "2027 GÜNLÜK AJANDA",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 11900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_4461_oynckk_0002_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/klasik-2027-gunluk-ajanda-6-12/aktuel.aspx"
+    },
+    {
+      "name": "BEYAZ TAHTA KALEMİ",
+      "brand": "MUIKOO",
+      "quantity_text": null,
+      "price_minor": 2900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_4802_oynckk_0005_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/3-lu-beyaz-tahta-kalemi-6-12/aktuel.aspx"
+    },
+    {
+      "name": "JUMBO KEÇELİ KALEM",
+      "brand": "MUIKOO",
+      "quantity_text": null,
+      "price_minor": 9900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1727_kucuk_543X467_8424_oynckk_0004_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/12-li-jumbo-keceli-kalem-6-12/aktuel.aspx"
+    }
+  ]
+}
