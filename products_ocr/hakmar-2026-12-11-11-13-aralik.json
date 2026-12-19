@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "brochure_id": "hakmar-2026-12-11-11-13-aralik",
+  "currency": "TRY",
+  "products": [
+    {
+      "name": "Elma Kırmızı",
+      "brand": null,
+      "quantity_text": "Kg",
+      "price_minor": 4990,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr"
+    },
+    {
+      "name": "Elma Golden",
+      "brand": null,
+      "quantity_text": "Kg",
+      "price_minor": 4990,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr"
+    },
+    {
+      "name": "Tavuk Bütün",
+      "brand": "Gedik",
+      "quantity_text": "Kg",
+      "price_minor": 9990,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr"
+    },
+    {
+      "name": "Fındık Kreması",
+      "brand": "Sarelle",
+      "quantity_text": "700 Gr",
+      "price_minor": 21990,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr"
+    },
+    {
+      "name": "Yumurta",
+      "brand": "Yumtat",
+      "quantity_text": "30'lu M Boy",
+      "price_minor": 14990,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr"
+    },
+    {
+      "name": "Ayçiçek Yağı",
+      "brand": "Biryağ",
+      "quantity_text": "5 Lt Pet",
+      "price_minor": 47900,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr"
+    },
+    {
+      "name": "Rize - Turist Çay",
+      "brand": "Çaykur",
+      "quantity_text": "500 Gr",
+      "price_minor": 17990,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr"
+    },
+    {
+      "name": "Şampuan Cool Sport",
+      "brand": "Clear",
+      "quantity_text": "600 ML",
+      "price_minor": 15990,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr"
+    },
+    {
+      "name": "Toz Deterjan Renkliler&Beyazlar",
+      "brand": "Bingo",
+      "quantity_text": "10 Kg",
+      "price_minor": 39990,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr"
+    }
+  ]
+}

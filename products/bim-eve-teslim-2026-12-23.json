@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "brochure_id": "bim-eve-teslim-2026-12-23",
+  "currency": "TRY",
+  "products": [
+    {
+      "name": "ABRA A5 V22.5.3 OYUN BİLGİSAYARI",
+      "brand": "Monster",
+      "quantity_text": null,
+      "price_minor": 4990000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1738_kucuk_543X467_8371_23_0018_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/abra-a5-v22-5-3-oyun-bilgisayari-14-12/aktuel.aspx"
+    },
+    {
+      "name": "TULPAR TD3 V3.2.2.2 OYUN BİLGİSAYARI SİYAH",
+      "brand": "Monster",
+      "quantity_text": null,
+      "price_minor": 6990000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1738_kucuk_543X467_3646_23_0017_vector-smart-object-copy.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/tulpar-td3-v3-2-2-2-oyun-bilgisayari-siyah-14-12/aktuel.aspx"
+    },
+    {
+      "name": "100 İNÇ 4K UHD QLED GOOGLE TV 100DQ40000",
+      "brand": "Dijitsu",
+      "quantity_text": null,
+      "price_minor": 8450000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1738_kucuk_543X467_7956_23_0015_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/100-inc-4k-uhd-qled-google-tv-100dq40000-14-12/aktuel.aspx"
+    },
+    {
+      "name": "85 İNÇ 4K UHD QLED GOOGLE TV 85DQ40000",
+      "brand": "Dijitsu",
+      "quantity_text": null,
+      "price_minor": 4750000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1738_kucuk_543X467_8352_23_0014_vector-smart-object-copy-2.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/85-inc-4k-uhd-qled-google-tv-85dq40000-14-12/aktuel.aspx"
+    },
+    {
+      "name": "MASAJ KOLTUĞU LXMC-01",
+      "brand": "Kumtel",
+      "quantity_text": null,
+      "price_minor": 4990000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1738_kucuk_543X467_2038_23_0003_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/masaj-koltugu-lxmc-01-14-12/aktuel.aspx"
+    },
+    {
+      "name": "PARTYBOX DPB400",
+      "brand": "dijitech",
+      "quantity_text": null,
+      "price_minor": 490000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1738_kucuk_543X467_2061_23_0002_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/partybox-dpb400-14-12/aktuel.aspx"
+    },
+    {
+      "name": "ANA KUCAĞI",
+      "brand": "BabyBjörn",
+      "quantity_text": null,
+      "price_minor": 1199000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1738_kucuk_543X467_7104_23_0001_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/ana-kucagi-14-12/aktuel.aspx"
+    },
+    {
+      "name": "KANGURU",
+      "brand": "BabyBjörn",
+      "quantity_text": null,
+      "price_minor": 775000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1738_kucuk_543X467_2263_23_0000_vector-smart-object-copy-10.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/kanguru-14-12/aktuel.aspx"
+    },
+    {
+      "name": "HELEN 3’LÜ ZİGON SEHPA",
+      "brand": "Sezeray",
+      "quantity_text": null,
+      "price_minor": 129000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1738_kucuk_543X467_6207_23_0012_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/helen-3-lu-zigon-sehpa-14-12/aktuel.aspx"
+    },
+    {
+      "name": "4 KAPAKLI AYAKLI KONSOL",
+      "brand": "Sezeray",
+      "quantity_text": null,
+      "price_minor": 399000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1738_kucuk_543X467_1553_23_0009_vector-smart-object-copy-6.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/4-kapakli-ayakli-konsol-14-12/aktuel.aspx"
+    },
+    {
+      "name": "MUTFAK ADASI",
+      "brand": "Sezeray",
+      "quantity_text": null,
+      "price_minor": 675000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1738_kucuk_543X467_573_23_0006_vector-smart-object-copy-8.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/mutfak-adasi-14-12/aktuel.aspx"
+    },
+    {
+      "name": "DÜŞER KAPAK AYAKKABILIK",
+      "brand": "Sezeray",
+      "quantity_text": null,
+      "price_minor": 179000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1738_kucuk_543X467_6670_23_0007_vector-smart-object-copy-7.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/duser-kapak-ayakkabilik-14-12/aktuel.aspx"
+    },
+    {
+      "name": "LED IŞIKLI ÇEKMECELİ KAHVE KÖŞESİ",
+      "brand": "Sezeray",
+      "quantity_text": null,
+      "price_minor": 999000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1738_kucuk_543X467_436_23_0008_vector-smart-object-copy-5.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/led-isikli-cekmeceli-kahve-kosesi-14-12/aktuel.aspx"
+    },
+    {
+      "name": "MİSTO ASKILIKLI VESTİYER",
+      "brand": "Sezeray",
+      "quantity_text": null,
+      "price_minor": 179000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1738_kucuk_543X467_7147_23_0010_vector-smart-object-copy-4.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/misto-askilikli-vestiyer-14-12/aktuel.aspx"
+    },
+    {
+      "name": "PLATO 3’LÜ ZİGON SEHPA",
+      "brand": null,
+      "quantity_text": "Sezeray",
+      "price_minor": 279000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1738_kucuk_543X467_7484_23_0011_vector-smart-object-copy-3.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/plato-3-lu-zigon-sehpa-14-12/aktuel.aspx"
+    }
+  ]
+}

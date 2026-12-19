@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "brochure_id": "bim-eve-teslim-2026-12-16",
+  "currency": "TRY",
+  "products": [
+    {
+      "name": "PELET SOBA",
+      "brand": "ZİRVE",
+      "quantity_text": null,
+      "price_minor": 695000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1732_kucuk_543X467_6966_16-aralik-c-ars-amba_0037_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/pelet-soba-7-12/aktuel.aspx"
+    },
+    {
+      "name": "FIRINLI PELET VE ODUN SOBASI",
+      "brand": "ZİRVE",
+      "quantity_text": null,
+      "price_minor": 1395000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1732_kucuk_543X467_7013_16-aralik-c-ars-amba_0036_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/firinli-pelet-ve-odun-sobasi-7-12/aktuel.aspx"
+    },
+    {
+      "name": "MAT EMAYE BORU SETİ",
+      "brand": "ZİRVE",
+      "quantity_text": null,
+      "price_minor": 175000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1732_kucuk_543X467_7211_16-aralik-c-ars-amba_0035_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/mat-emaye-boru-seti-7-12/aktuel.aspx"
+    },
+    {
+      "name": "RELAX 7/24 YÜN YAYLI YATAK",
+      "brand": "PUFFY",
+      "quantity_text": null,
+      "price_minor": 429000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1732_kucuk_543X467_8095_16-aralik-c-ars-amba_0018_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/relax-7-24-yun-yayli-yatak-7-12/aktuel.aspx"
+    },
+    {
+      "name": "ELEGANT PRIME PAKET YAYLI YATAK",
+      "brand": "Puffy",
+      "quantity_text": null,
+      "price_minor": 575000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1732_kucuk_543X467_9151_16-aralik-c-ars-amba_0017_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/elegant-prime-paket-yayli-yatak-7-12/aktuel.aspx"
+    },
+    {
+      "name": "ELEGANT PRIME PAKET YAYLI YATAK",
+      "brand": "Puffy",
+      "quantity_text": null,
+      "price_minor": 829000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1732_kucuk_543X467_2010_16-aralik-c-ars-amba_0016_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/elegant-prime-paket-yayli-yatak-7-12-3/aktuel.aspx"
+    },
+    {
+      "name": "ELEGANT PRIME PAKET YAYLI YATAK",
+      "brand": "Puffy",
+      "quantity_text": null,
+      "price_minor": 899000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1732_kucuk_543X467_7306_16-aralik-c-ars-amba_0015_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/elegant-prime-paket-yayli-yatak-7-12-4/aktuel.aspx"
+    },
+    {
+      "name": "VISCO SUPER COMFORT SÜNGER YATAK",
+      "brand": "Puffy",
+      "quantity_text": null,
+      "price_minor": 999000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1732_kucuk_543X467_8816_16-aralik-c-ars-amba_0014_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/visco-super-comfort-sunger-yatak-7-12/aktuel.aspx"
+    },
+    {
+      "name": "VISCO SUPER COMFORT SÜNGER YATAK",
+      "brand": "Puffy",
+      "quantity_text": null,
+      "price_minor": 979000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1732_kucuk_543X467_9352_16-aralik-c-ars-amba_0013_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/visco-super-comfort-sunger-yatak-7-12-6/aktuel.aspx"
+    },
+    {
+      "name": "RELAX 7/24 KLİMA PAKET YAYLI YATAK",
+      "brand": "Pufffy",
+      "quantity_text": null,
+      "price_minor": 745000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1732_kucuk_543X467_3834_16-aralik-c-ars-amba_0012_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/relax-7-24-klima-paket-yayli-yatak-7-12-5/aktuel.aspx"
+    },
+    {
+      "name": "RELAX 7/24 KLİMA PAKET YAYLI YATAK",
+      "brand": "Puffy",
+      "quantity_text": null,
+      "price_minor": 475000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1732_kucuk_543X467_98_16-aralik-c-ars-amba_0011_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/relax-7-24-klima-paket-yayli-yatak-7-12/aktuel.aspx"
+    },
+    {
+      "name": "TEK KİŞİLİK NANO JEL YORGAN",
+      "brand": "Puffy",
+      "quantity_text": null,
+      "price_minor": 199900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1732_kucuk_543X467_1369_16-aralik-c-ars-amba_0010_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/tek-kisilik-nano-jel-yorgan-7-12/aktuel.aspx"
+    },
+    {
+      "name": "2’Lİ MELLY ANTİ-STRESS YASTIK",
+      "brand": "Puffy",
+      "quantity_text": null,
+      "price_minor": 58900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1732_kucuk_543X467_1096_16-aralik-c-ars-amba_0009_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/2-li-melly-anti-stress-yastik-7-12/aktuel.aspx"
+    },
+    {
+      "name": "ÇİFT KİŞİLİK NANO JEL YORGAN",
+      "brand": "Puffy",
+      "quantity_text": null,
+      "price_minor": 249900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1732_kucuk_543X467_4365_16-aralik-c-ars-amba_0008_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/cift-kisilik-nano-jel-yorgan-7-12/aktuel.aspx"
+    },
+    {
+      "name": "DAVLUMBAZ ENTEGRELİ İNDÜKSİYON OCAK HFLOW-6074",
+      "brand": "Kumtel",
+      "quantity_text": null,
+      "price_minor": 2990000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1732_kucuk_543X467_52_16-aralik-c-ars-amba_0006_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/davlumbaz-entegreli-induksiyon-ocak-hflow-6074-7-12/aktuel.aspx"
+    },
+    {
+      "name": "DİJİTSU DJT 150S CEYHAN SU SEBİLİ",
+      "brand": "Dijitsu",
+      "quantity_text": null,
+      "price_minor": 590000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1732_kucuk_543X467_9727_16-aralik-c-ars-amba_0005_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/dijitsu-djt-150s-ceyhan-su-sebili-7-12/aktuel.aspx"
+    },
+    {
+      "name": "EV TİPİ PORTATİF INFRARED SAUNA",
+      "brand": "Welmi",
+      "quantity_text": null,
+      "price_minor": 9900000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1732_kucuk_543X467_3127_16-aralik-c-ars-amba_0004_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/ev-tipi-portatif-infrared-sauna-7-12/aktuel.aspx"
+    },
+    {
+      "name": "15 PROGRAM BEYAZ CAM ANKASTRE SET",
+      "brand": "Kumtel",
+      "quantity_text": null,
+      "price_minor": 1790000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1732_kucuk_543X467_5745_16-aralik-c-ars-amba_0003_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/15-program-beyaz-cam-ankastre-set-7-12/aktuel.aspx"
+    },
+    {
+      "name": "ELEKTRİKLİ MASAJ KOLTUĞU",
+      "brand": "KUMTEL",
+      "quantity_text": null,
+      "price_minor": 1390000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1732_kucuk_543X467_1097_16-aralik-c-ars-amba_0002_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/elektrikli-masaj-koltugu-7-12/aktuel.aspx"
+    }
+  ]
+}

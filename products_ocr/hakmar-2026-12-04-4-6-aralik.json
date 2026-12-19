@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "brochure_id": "hakmar-2026-12-04-4-6-aralik",
+  "currency": "TRY",
+  "products": [
+    {
+      "name": "Hurma",
+      "brand": null,
+      "quantity_text": "Kg",
+      "price_minor": 5990,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr"
+    },
+    {
+      "name": "Domates Salkım",
+      "brand": null,
+      "quantity_text": "Kg",
+      "price_minor": 7990,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr"
+    },
+    {
+      "name": "Tavuk Baget",
+      "brand": "Gedik",
+      "quantity_text": "Kg",
+      "price_minor": 8990,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr"
+    },
+    {
+      "name": "Tat Domates Salçası",
+      "brand": "Tat",
+      "quantity_text": "830 Gr",
+      "price_minor": 5990,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr"
+    },
+    {
+      "name": "Teksüt Teryağı",
+      "brand": "Teksüt",
+      "quantity_text": "700 Gr",
+      "price_minor": 44990,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr"
+    },
+    {
+      "name": "Ayçiçek Yağı",
+      "brand": "Orkide",
+      "quantity_text": "5 Lt Pet",
+      "price_minor": 46900,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr"
+    },
+    {
+      "name": "Un",
+      "brand": "Tellioğlu",
+      "quantity_text": "2 Kg",
+      "price_minor": 5990,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr"
+    },
+    {
+      "name": "Tiryaki Çay",
+      "brand": "Ofçay",
+      "quantity_text": "1 Kg",
+      "price_minor": 24990,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr"
+    },
+    {
+      "name": "Şampuan Çeşitleri",
+      "brand": "Elidor",
+      "quantity_text": "650 Ml",
+      "price_minor": 14990,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr"
+    }
+  ]
+}

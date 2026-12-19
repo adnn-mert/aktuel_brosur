@@ -1,0 +1,767 @@
+{
+  "schema_version": 1,
+  "brochure_id": "bim-aktuel-2026-12-18",
+  "currency": "TRY",
+  "products": [
+    {
+      "name": "SIMPLICITY WOK TAVA ~28 CM",
+      "brand": "TEFAL",
+      "quantity_text": null,
+      "price_minor": 99900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_5495_18_aralik_cuma_0075_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/simplicity-wok-tava-28-cm-11-12/aktuel.aspx"
+    },
+    {
+      "name": "KARNIYARIK TENCERE ~26 CM",
+      "brand": "TEFAL",
+      "quantity_text": null,
+      "price_minor": 169000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_8074_18_aralik_cuma_0074_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/karniyarik-tencere-26-cm-11-12/aktuel.aspx"
+    },
+    {
+      "name": "SAHAN ~22 CM",
+      "brand": "TEFAL",
+      "quantity_text": null,
+      "price_minor": 99900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_9301_18_aralik_cuma_0073_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/sahan-22-cm-11-12/aktuel.aspx"
+    },
+    {
+      "name": "YILDIZ ŞEKİLLİ KEK KALIBI",
+      "brand": "TEFAL",
+      "quantity_text": null,
+      "price_minor": 49900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_3873_18_aralik_cuma_0072_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/yildiz-sekilli-kek-kalibi-11-12/aktuel.aspx"
+    },
+    {
+      "name": "MANUEL RONDO ~500 ML",
+      "brand": "TEFAL",
+      "quantity_text": null,
+      "price_minor": 79900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_8217_18_aralik_cuma_0071_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/manuel-rondo-500-ml-11-12/aktuel.aspx"
+    },
+    {
+      "name": "RENKLİ BIÇAK SETİ ~500 ML",
+      "brand": "TEFAL",
+      "quantity_text": null,
+      "price_minor": 49900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_337_18_aralik_cuma_0070_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/renkli-bicak-seti-500-ml-11-12/aktuel.aspx"
+    },
+    {
+      "name": "TEK FİYAT SEBZE BIÇAĞI",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 6900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_351_18_aralik_cuma_0069_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/tek-fiyat-sebze-bicagi-11-12/aktuel.aspx"
+    },
+    {
+      "name": "SÜTLÜK ~14 CM",
+      "brand": "CHEFS",
+      "quantity_text": null,
+      "price_minor": 22900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_8861_18_aralik_cuma_0068_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/sutluk-14-cm-11-12/aktuel.aspx"
+    },
+    {
+      "name": "RAF DÜZENLEYİCİ",
+      "brand": "OKYANUS HOME",
+      "quantity_text": null,
+      "price_minor": 5900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_4933_18_aralik_cuma_0067_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/raf-duzenleyici-11-12/aktuel.aspx"
+    },
+    {
+      "name": "BAMBU KESME TAHTASI / SUNUMLUK ÇEŞİTLERİ",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 23900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_8631_18_aralik_cuma_0066_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/bambu-kesme-tahtasi--sunumluk-cesitleri-11-12/aktuel.aspx"
+    },
+    {
+      "name": "BAMBU ÇAY TABAĞI",
+      "brand": "BENANTE",
+      "quantity_text": null,
+      "price_minor": 18900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_7980_18_aralik_cuma_0065_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/bambu-cay-tabagi-11-12/aktuel.aspx"
+    },
+    {
+      "name": "KİLİTLİ SAKLAMA KABI SETİ ~400-800-1400-2300 ML",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 15900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_6411_18_aralik_cuma_0064_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/kilitli-saklama-kabi-seti-400-800-1400-2300-ml-11-12/aktuel.aspx"
+    },
+    {
+      "name": "SAKLAMA KABI SETİ",
+      "brand": "HOBBY LİFE",
+      "quantity_text": null,
+      "price_minor": 13900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_9983_18_aralik_cuma_0063_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/saklama-kabi-seti-11-12/aktuel.aspx"
+    },
+    {
+      "name": "SAKLAMA KABI SETİ",
+      "brand": "HOBBY LİFE",
+      "quantity_text": null,
+      "price_minor": 19900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_2322_18_aralik_cuma_0062_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/saklama-kabi-seti-11-12/aktuel.aspx"
+    },
+    {
+      "name": "BAMBU DİKDÖRTGEN ÇAMAŞIR SEPETİ ~35X35X60 CM ~75 L",
+      "brand": "ENGLISH HOME",
+      "quantity_text": null,
+      "price_minor": 49900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_4746_18_aralik_cuma_0061_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/bambu-dikdortgen-camasir-sepeti-35x35x60-cm-75-l-11-12/aktuel.aspx"
+    },
+    {
+      "name": "DESENLİ ÜTÜ MASASI KILIFI ~50X140 CM",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 10900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_6931_18_aralik_cuma_0060_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/desenli-utu-masasi-kilifi-50x140-cm-11-12/aktuel.aspx"
+    },
+    {
+      "name": "KELEBEK KURUTMALIK ~61X183X123 CM",
+      "brand": "CASİLDA HOME",
+      "quantity_text": null,
+      "price_minor": 84900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_6958_18_aralik_cuma_0059_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/kelebek-kurutmalik-61x183x123-cm-11-12/aktuel.aspx"
+    },
+    {
+      "name": "ÜTÜ MASASI ~38x141x92 cm",
+      "brand": "CASİLDA HOME",
+      "quantity_text": null,
+      "price_minor": 99900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_2066_18_aralik_cuma_0058_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/utu-masasi-38x141x92-cm-11-12/aktuel.aspx"
+    },
+    {
+      "name": "TEFLON ÜTÜ ALTLIĞI",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 10900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_2074_18_aralik_cuma_0057_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/teflon-utu-altligi-11-12/aktuel.aspx"
+    },
+    {
+      "name": "TEK FİYAT CAM KUPA ÇEŞİTLERİ",
+      "brand": "PAŞABAHÇE",
+      "quantity_text": null,
+      "price_minor": 3900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_487_18_aralik_cuma_0056_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/tek-fiyat-cam-kupa-cesitleri-11-12/aktuel.aspx"
+    },
+    {
+      "name": "DESENLİ CAM MEŞRUBAT BARDAĞI ~510 ML",
+      "brand": "RAKLE",
+      "quantity_text": null,
+      "price_minor": 7500,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_2051_18_aralik_cuma_0055_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/desenli-cam-mesrubat-bardagi-510-ml-11-12/aktuel.aspx"
+    },
+    {
+      "name": "BAL KAVANOZU ~300 CC",
+      "brand": "OKYANUSHOME",
+      "quantity_text": null,
+      "price_minor": 8900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_5926_18_aralik_cuma_0054_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/bal-kavanozu-300-cc-11-12/aktuel.aspx"
+    },
+    {
+      "name": "CAM TATLI TABAĞI ~14 cm",
+      "brand": "COLORINA",
+      "quantity_text": null,
+      "price_minor": 10900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_7326_18_aralik_cuma_0053_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/cam-tatli-tabagi-14-cm-11-12/aktuel.aspx"
+    },
+    {
+      "name": "GRAVÜRLÜ CAM DERİN KASE ~21 CM",
+      "brand": "COLORINA",
+      "quantity_text": null,
+      "price_minor": 8900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_3951_18_aralik_cuma_0052_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/gravurlu-cam-derin-kase-21-cm-11-12/aktuel.aspx"
+    },
+    {
+      "name": "DİK KENARLI SALATA/SERVİS KASESİ ~24 CM",
+      "brand": "COLORINA",
+      "quantity_text": null,
+      "price_minor": 9900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_7792_18_aralik_cuma_0051_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/dik-kenarli-salata-servis-kasesi-24-cm-11-12/aktuel.aspx"
+    },
+    {
+      "name": "DİK KENARLI SALATA/SERVİS KASESİ ~28 CM",
+      "brand": "COLORINA",
+      "quantity_text": null,
+      "price_minor": 10900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_7468_18_aralik_cuma_0050_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/dik-kenarli-salata-servis-kasesi-28-cm-11-12/aktuel.aspx"
+    },
+    {
+      "name": "DESENLİ PORSELEN KAHVE FİNCAN TAKIMI ÇEŞİTLERİ ~80 ML",
+      "brand": "ENGLISH HOME",
+      "quantity_text": null,
+      "price_minor": 23900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_7548_18_aralik_cuma_0049_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/desenli-porselen-kahve-fincan-takimi-cesitleri-80-ml-11-12/aktuel.aspx"
+    },
+    {
+      "name": "LAL KAHVE YANI SU BARDAĞI ~95 CC",
+      "brand": "LAV",
+      "quantity_text": null,
+      "price_minor": 7900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_5130_18_aralik_cuma_0048_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/lal-kahve-yani-su-bardagi-95-cc-11-12/aktuel.aspx"
+    },
+    {
+      "name": "LAL SU BARDAĞI ~345 CC",
+      "brand": "LAV",
+      "quantity_text": null,
+      "price_minor": 10900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_9701_18_aralik_cuma_0047_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/lal-su-bardagi-345-cc-11-12/aktuel.aspx"
+    },
+    {
+      "name": "LAL MEŞRUBAT BARDAĞI ~480 CC",
+      "brand": "LAV",
+      "quantity_text": null,
+      "price_minor": 12900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_9388_18_aralik_cuma_0046_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/lal-mesrubat-bardagi-480-cc-11-12/aktuel.aspx"
+    },
+    {
+      "name": "BÖLMELİ KİLİTLİ CAM SAKLAMA KABI ~720 CC",
+      "brand": "LAV",
+      "quantity_text": null,
+      "price_minor": 15900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_9860_18_aralik_cuma_0045_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/bolmeli-kilitli-cam-saklama-kabi-720-cc-11-12/aktuel.aspx"
+    },
+    {
+      "name": "BÖLMELİ KİLİTLİ CAM SAKLAMA KABI ~1120 CC",
+      "brand": "LAV",
+      "quantity_text": null,
+      "price_minor": 19900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_9022_18_aralik_cuma_0044_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/bolmeli-kilitli-cam-saklama-kabi-1120-cc-11-12/aktuel.aspx"
+    },
+    {
+      "name": "GRAVÜRLÜ CAM KAHVE FİNCAN SETİ ~90 ML",
+      "brand": "GLASS IN LOVE",
+      "quantity_text": null,
+      "price_minor": 13900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_5928_18_aralik_cuma_0043_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/gravurlu-cam-kahve-fincan-seti-90-ml-11-12/aktuel.aspx"
+    },
+    {
+      "name": "CAM VAZO ~16x24 CM",
+      "brand": "GLASS IN LOVE",
+      "quantity_text": null,
+      "price_minor": 34900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_3838_18_aralik_cuma_0042_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/cam-vazo-16-x24-cm-11-12/aktuel.aspx"
+    },
+    {
+      "name": "BAMBU KAPAKLI BOROSİLİKAT CAM SÜRAHİ ~1400 ML",
+      "brand": "GLASS IN LOVE",
+      "quantity_text": null,
+      "price_minor": 18900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_1425_18_aralik_cuma_0041_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/bambu-kapakli-borosilikat-cam-surahi-1400-ml-11-12/aktuel.aspx"
+    },
+    {
+      "name": "DESENLİ KUPA + KASE SETİ",
+      "brand": "KERAMİKA",
+      "quantity_text": null,
+      "price_minor": 18900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_5548_18_aralik_cuma_0040_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/desenli-kupa--kase-seti-11-12/aktuel.aspx"
+    },
+    {
+      "name": "7 PARÇA DESENLİ ÇEREZLİK SETİ",
+      "brand": "BENANTE",
+      "quantity_text": null,
+      "price_minor": 34900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_3175_18_aralik_cuma_0039_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/7-parca-desenli-cerezlik-seti-11-12/aktuel.aspx"
+    },
+    {
+      "name": "STAR YUMAK",
+      "brand": "ÖREN BAYAN",
+      "quantity_text": null,
+      "price_minor": 13500,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_8839_18_aralik_cuma_0038_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/star-yumak-11-12/aktuel.aspx"
+    },
+    {
+      "name": "YARIM FERMUARLI POLAR ERKEK",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 29900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_7862_18_aralik_cuma_0037_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/yarim-fermuarli-polar-erkek-11-12/aktuel.aspx"
+    },
+    {
+      "name": "YARIM FERMUARLI POLAR KADIN",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 29900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_1498_18_aralik_cuma_0036_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/yarim-fermuarli-polar-kadin-11-12/aktuel.aspx"
+    },
+    {
+      "name": "TAM FERMUARLI WELSOFT MONT",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 54900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_6341_18_aralik_cuma_0035_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/tam-fermuarli-welsoft-mont-11-12/aktuel.aspx"
+    },
+    {
+      "name": "KAŞKORSE EV GİYİM TAKIMI KADIN",
+      "brand": "DAGİ",
+      "quantity_text": null,
+      "price_minor": 76900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_2408_18_aralik_cuma_0034_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/kaskorse-ev-giyim-takimi-kadin-11-12/aktuel.aspx"
+    },
+    {
+      "name": "PİJAMA TAKIMI ERKEK",
+      "brand": "DAGİ",
+      "quantity_text": null,
+      "price_minor": 79900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_2794_18_aralik_cuma_0033_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/pijama-takimi-erkek-11-12/aktuel.aspx"
+    },
+    {
+      "name": "TERMAL ÇORAP ÇEŞİTLERİ KADIN / ERKEK",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 7900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_6234_18_aralik_cuma_0032_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/termal-corap-cesitleri-kadin--erkek-11-12/aktuel.aspx"
+    },
+    {
+      "name": "TERMAL ÇORAP ÇEŞİTLERİ KIZ / ERKEK ÇOCUK",
+      "brand": "COMFORT FAMILY",
+      "quantity_text": null,
+      "price_minor": 4900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_6127_18_aralik_cuma_0031_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/termal-corap-cesitleri-kiz--erkek-cocuk-11-12/aktuel.aspx"
+    },
+    {
+      "name": "NAKIŞLI ÇORAP ÇEŞİTLERİ KADIN / ERKEK",
+      "brand": "REFLECT STUDIO",
+      "quantity_text": null,
+      "price_minor": 11900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_6969_18_aralik_cuma_0030_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/nakisli-corap-cesitleri-kadin--erkek-11-12/aktuel.aspx"
+    },
+    {
+      "name": "DESENLİ ÇORAP ÇEŞİTLERİ KADIN /ERKEK",
+      "brand": "KİĞILI DYNAMİC",
+      "quantity_text": null,
+      "price_minor": 14900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_1095_18_aralik_cuma_0029_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/desenli-corap-cesitleri-kadin-erkek-11-12/aktuel.aspx"
+    },
+    {
+      "name": "TERMAL FANİLA ERKEK",
+      "brand": "BLACKSPADE",
+      "quantity_text": null,
+      "price_minor": 55900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_412_18_aralik_cuma_0028_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/termal-fanila-erkek-11-12/aktuel.aspx"
+    },
+    {
+      "name": "TERMAL FANİLA ÇOCUK",
+      "brand": "BLACKSPADE",
+      "quantity_text": null,
+      "price_minor": 37900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_5041_18_aralik_cuma_0027_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/termal-fanila-cocuk-11-12/aktuel.aspx"
+    },
+    {
+      "name": "KÜLOTLU ÇORAP KADIN",
+      "brand": "PENTİ",
+      "quantity_text": null,
+      "price_minor": 8900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_2326_18_aralik_cuma_0026_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/kulotlu-corap-kadin-11-12/aktuel.aspx"
+    },
+    {
+      "name": "PANTOLON ÇORABI",
+      "brand": "PENTİ",
+      "quantity_text": null,
+      "price_minor": 3900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_1644_18_aralik_cuma_0025_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/pantolon-corabi-11-12/aktuel.aspx"
+    },
+    {
+      "name": "NAKIŞLI BOXER ÇEŞİTLERİ ERKEK",
+      "brand": "REFLECT STUDIO",
+      "quantity_text": null,
+      "price_minor": 16900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_4438_18_aralik_cuma_0024_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/nakisli-boxer-cesitleri-erkek-11-12/aktuel.aspx"
+    },
+    {
+      "name": "İÇİ POLARLI KÜLOTLU ÇORAP KADIN",
+      "brand": "CASILLI",
+      "quantity_text": null,
+      "price_minor": 42900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_123_18_aralik_cuma_0023_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/ici-polarli-kulotlu-corap-kadin-11-12/aktuel.aspx"
+    },
+    {
+      "name": "ŞARDONLU TERMAL TAYT",
+      "brand": "CASILLI",
+      "quantity_text": null,
+      "price_minor": 44900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_5937_18_aralik_cuma_0022_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/sardonlu-termal-tayt-11-12/aktuel.aspx"
+    },
+    {
+      "name": "ŞARDONLU PİKE EŞOFMAN KADIN",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 35900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_9624_18_aralik_cuma_0021_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/sardonlu-pike-esofman-kadin-11-12/aktuel.aspx"
+    },
+    {
+      "name": "KAŞE PANTOLON ERKEK",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 42900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_961_18_aralik_cuma_0020_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/kase-pantolon-erkek-11-12/aktuel.aspx"
+    },
+    {
+      "name": "ŞEMSİYE",
+      "brand": "RAINWALKER",
+      "quantity_text": null,
+      "price_minor": 17900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_775_18_aralik_cuma_0019_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/semsiye-11-12/aktuel.aspx"
+    },
+    {
+      "name": "TREKKING BOT ERKEK",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 89900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_8300_18_aralik_cuma_0018_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/trekking-bot-erkek-11-12/aktuel.aspx"
+    },
+    {
+      "name": "TEK KİŞİLİK FLANEL NEVRESİM SETİ",
+      "brand": "COTTON COLLECTION",
+      "quantity_text": null,
+      "price_minor": 84900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_2789_18_aralik_cuma_0017_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/tek-kisilik-flanel-nevresim-seti-11-12/aktuel.aspx"
+    },
+    {
+      "name": "ÇİFT KİŞİLİK FLANEL NEVRESİM SETİ",
+      "brand": "COTTON COLLECTION",
+      "quantity_text": null,
+      "price_minor": 99900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_2868_18_aralik_cuma_0016_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/cift-kisilik-flanel-nevresim-seti-11-12/aktuel.aspx"
+    },
+    {
+      "name": "FLANEL YASTIK KILIFI ~50X70 CM",
+      "brand": "COTTON COLLECTION",
+      "quantity_text": null,
+      "price_minor": 16900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_7744_18_aralik_cuma_0015_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/flanel-yastik-kilifi-50x70-cm-11-12/aktuel.aspx"
+    },
+    {
+      "name": "TEK KİŞİLİK LASTİKLİ ÇARŞAF ~100X200 CM+25 CM",
+      "brand": "MOLİNELLA",
+      "quantity_text": null,
+      "price_minor": 19900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_3952_18_aralik_cuma_0014_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/tek-kisilik-lastikli-carsaf-100x200-cm-25-cm-11-12/aktuel.aspx"
+    },
+    {
+      "name": "ÇİFT KİŞİLİK LASTİKLİ ÇARŞAF ~160X200 CM+25 CM",
+      "brand": "MOLİNELLA",
+      "quantity_text": null,
+      "price_minor": 28900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_6354_18_aralik_cuma_0013_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/cift-kisilik-lastikli-carsaf-160x200-cm-25-cm-11-12/aktuel.aspx"
+    },
+    {
+      "name": "TEK KİŞİLİK BATTANİYE ~150X200 CM",
+      "brand": "SARAR",
+      "quantity_text": null,
+      "price_minor": 26900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_4460_18_aralik_cuma_0012_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/tek-kisilik-battaniye-150x200-cm-11-12/aktuel.aspx"
+    },
+    {
+      "name": "ÇİFT KİŞİLİK BATTANİYE ~180X220 CM",
+      "brand": "SARAR",
+      "quantity_text": null,
+      "price_minor": 29900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_47_18_aralik_cuma_0011_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/cift-kisilik-battaniye-180x220-cm-11-12/aktuel.aspx"
+    },
+    {
+      "name": "TÜYLÜ HALI ~80x150 cm",
+      "brand": "PADİŞAH",
+      "quantity_text": null,
+      "price_minor": 69900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_2547_18_aralik_cuma_0010_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/tuylu-hali-80x150-cm-11-12/aktuel.aspx"
+    },
+    {
+      "name": "KAPI ÖNÜ PASPASI ~40X60 CM",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 9900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_3487_18_aralik_cuma_0009_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/kapi-onu-paspasi-40x60-cm-11-12/aktuel.aspx"
+    },
+    {
+      "name": "DESENLİ MEZURA",
+      "brand": "ARTİCOLO",
+      "quantity_text": null,
+      "price_minor": 6900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_6063_18_aralik_cuma_0008_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/desenli-mezura-11-12/aktuel.aspx"
+    },
+    {
+      "name": "ÇOCUK ŞEMSİYE",
+      "brand": "RAINWALKER",
+      "quantity_text": null,
+      "price_minor": 23500,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_49_18_aralik_cuma_0007_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/cocuk-semsiye-11-12/aktuel.aspx"
+    },
+    {
+      "name": "PELÜŞ SIRT ÇANTASI",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 44900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_2352_18_aralik_cuma_0006_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/pelus-sirt-cantasi-11-12/aktuel.aspx"
+    },
+    {
+      "name": "PELÜŞ SIRT ÇANTASI",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 49900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_7009_18_aralik_cuma_0005_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/pelus-sirt-cantasi-11-12/aktuel.aspx"
+    },
+    {
+      "name": "ŞAL",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 14900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_2127_18_aralik_cuma_0004_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/sal-11-12/aktuel.aspx"
+    },
+    {
+      "name": "PELUŞ ŞAPKA",
+      "brand": "M.BOTTI",
+      "quantity_text": null,
+      "price_minor": 16900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_9193_18_aralik_cuma_0003_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/pelus-sapka-11-12/aktuel.aspx"
+    },
+    {
+      "name": "NAKIŞLI GONDOL TERLİK KADIN",
+      "brand": "PULPY",
+      "quantity_text": null,
+      "price_minor": 22900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_4934_18_aralik_cuma_0002_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/nakisli-gondol-terlik-kadin-11-12/aktuel.aspx"
+    },
+    {
+      "name": "NAKIŞLI GONDOL TERLİK ERKEK",
+      "brand": "PULPY",
+      "quantity_text": null,
+      "price_minor": 22900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_9650_18_aralik_cuma_0001_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/nakisli-gondol-terlik-erkek-11-12/aktuel.aspx"
+    },
+    {
+      "name": "MANDAL TOKA ÇEŞİTLERİ",
+      "brand": "NATURA LOVE",
+      "quantity_text": null,
+      "price_minor": 5900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_8182_18_aralik_cuma_0000_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/mandal-toka-cesitleri-11-12/aktuel.aspx"
+    }
+  ]
+}

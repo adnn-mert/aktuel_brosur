@@ -1,0 +1,657 @@
+{
+  "schema_version": 1,
+  "brochure_id": "tkkoop-2026-12-15-15-21-aralik-pastacilik-gunleri-1797316165",
+  "currency": "TRY",
+  "products": [
+    {
+      "name": "PAREX HAZIR KESİLMİŞ PİŞİRME KAĞIDI 10'LU ORT",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 3990,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base2/121929.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/parex-hazir-kesilmis-pisirme-kagidi-ort-10-ad"
+    },
+    {
+      "name": "BARONESS SİLİKON YUVARLAK NİHALE",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 3990,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base20/4227.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/baroness-silikon-yuvarlak-nihale"
+    },
+    {
+      "name": "BARONESS SİLİKON FIRIN ELDİVENİ",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 3990,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base20/4228.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/baroness-silikon-firin-eldiveni"
+    },
+    {
+      "name": "BARONESS SİLİKON SPATULA",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 3990,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base20/4230.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/baroness-silikon-spatula"
+    },
+    {
+      "name": "BARONESS SİLİKON PAVİA SPATULA",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 3990,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base20/4231.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/baroness-silikon-pavia-spatula"
+    },
+    {
+      "name": "BARONESS SİLİKON KAŞIK",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 3990,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base20/4234.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/baroness-silikon-kasik"
+    },
+    {
+      "name": "BARONESS SİLİKON FIRÇA",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 3990,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base20/4235.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/baroness-silikon-firca"
+    },
+    {
+      "name": "PAPİLLA RAGNAR 25 CM KREP TAVA",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 32990,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/papilla-ragnar-25-cm-krep-tava_1776685683.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/papilla-ragnar-krep-tava-25-cm"
+    },
+    {
+      "name": "ALLVEX KARTON TABAK 10 AD",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 1990,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/allvex-karton-tabak-10-ad"
+    },
+    {
+      "name": "DECOBELLA UN VE ŞEKER KABI ÖLÇÜ KAŞIKLI",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 17990,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/decobella-un-ve-seker-kabi-olcu-kasikli"
+    },
+    {
+      "name": "KAVSAN OYA TEPSİ ORTA BOY 41 X 31 CM",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 12990,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/kavsan-oya-tepsi-orta-boy-41-x-31-cm"
+    },
+    {
+      "name": "PAPİLLA BRAVO 12 DİLİM KEK KALIBI",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 25990,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/papilla-bravo-12-dilim-kek-kalibi"
+    },
+    {
+      "name": "PAPİLLA REDİO 24 CM EMOJİ TAVA",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 39990,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/papilla-redio-24-cm-emoji-tava"
+    },
+    {
+      "name": "PAPİLLA BRAVO TURTA KALIBI 28 CM",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 24990,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/papilla-bravo-turta-kalibi-28-cm"
+    },
+    {
+      "name": "KAVSAN LALEZAR TEPSİ 50 X 38 CM",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 12990,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/kavsan-lalezar-tepsi-50-x-38-cm"
+    },
+    {
+      "name": "CKC CAM FRENCH COFFEE CAM DEMLİK ÖLÇÜ KABI 700ML",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 21990,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/ckc-cam-french-coffee-cam-demlik-olcu-kabi-700ml"
+    },
+    {
+      "name": "KAVSAN TOYA DİKDÖRTGEN TEPSİ 42 X 30 CM",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 12990,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/kavsan-toya-dikdortgen-tepsi-42-x-30-cm"
+    },
+    {
+      "name": "PAPİLLA BRAVO PAŞA KEK KALIBI 21 CM",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 21990,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/papilla-bravo-pasa-kek-kalibi-21-cm"
+    },
+    {
+      "name": "ETİ ETİMEK KLASİK",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 4990,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base7/1100.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/eti-etimek-klasik-143-g"
+    },
+    {
+      "name": "ETİ BURÇAK 3LÜ",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 5990,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base7/1188.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/eti-burcak-3-x-131-g"
+    },
+    {
+      "name": "TK UN",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 6400,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base22/101815.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/tk-un-2-kg"
+    },
+    {
+      "name": "SÜTAŞ KREMA %30 YAĞLI",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 6990,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base2/102870.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/sutas-sut-kremasi-30-yagli-200-ml"
+    },
+    {
+      "name": "TK PAKETLİ İÇ ÇİĞ BADEM NATUREL",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 12500,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base22/103192.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/tk-ic-cig-badem-naturel-doypack-170-g"
+    },
+    {
+      "name": "ÜLKER PÖTİBÖR BİSKÜVİ 4x",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 10250,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/ulker-potibor-biskuvi-4x_1776249233.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/ulker-potibor-biskuvi-4-x-200-g"
+    },
+    {
+      "name": "MUZ YERLİ",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 7990,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/muz-yerli-kg_1750922067.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/muz-yerli-kg"
+    },
+    {
+      "name": "TK BARDAK POŞET ÇAY 25*",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 3450,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base22/104686.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/tk-poset-cay-bardak-25-x-2-g"
+    },
+    {
+      "name": "ETİ CİCİBEBE EKO",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 6990,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base20/1782.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/eti-cicibebe-eko-400-g"
+    },
+    {
+      "name": "PAKMAYA PİRİNÇ UNU",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 3750,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base20/2031.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/pakmaya-pirinc-unu-200-g"
+    },
+    {
+      "name": "ETİ BROWNİ KAKAOLU MİNİ",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 5490,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base20/2048.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/eti-browni-kakaolu-mini-180-g"
+    },
+    {
+      "name": "PAKMAYA INSTANT MAYA 9 LU",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 6950,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base20/2097.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/pakmaya-instant-maya-9-x-10-g"
+    },
+    {
+      "name": "PAKMAYA KAKAO 2X",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 8650,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base20/2102.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/pakmaya-kakao-2-x-50-g"
+    },
+    {
+      "name": "PAKMAYA BUĞDAY NİŞASTASI",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 3750,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base20/2108.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/pakmaya-bugday-nisastasi-200-g"
+    },
+    {
+      "name": "PAKMAYA MISIR NİŞASTASI",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 2650,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base20/2109.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/pakmaya-misir-nisastasi-200-g"
+    },
+    {
+      "name": "TK ÇEKİRDEKSİZ KURU ÜZÜM",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 9900,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base25/108139.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/tk-cekirdeksiz-kuru-uzum-500-g"
+    },
+    {
+      "name": "TK ANADOLU AYÇİÇEK YAĞI",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 21450,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base22/108706.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/tk-anadolu-aycicek-yagi-2-l"
+    },
+    {
+      "name": "TK KARE ÇİKOLATA BİTTER",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 5090,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base24/109484.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/tk-kare-cikolata-bitter-70-g"
+    },
+    {
+      "name": "TK KARE ÇİKOLATA SÜTLÜ",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 5090,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base24/109488.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/tk-kare-cikolata-sutlu-70-g"
+    },
+    {
+      "name": "TK NATUREL İÇ FINDIK DOYPACK",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 13900,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base22/116365.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/tk-naturel-ic-findik-doypack-180-g"
+    },
+    {
+      "name": "TK KAVRULMUŞ FINDIK DOYPACK",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 19900,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base22/116366.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/tk-kavrulmus-findik-doypack-180-g"
+    },
+    {
+      "name": "SARIYER KOLA",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 3250,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base13/3864.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/sariyer-kola-1-l"
+    },
+    {
+      "name": "SARIYER PORTAKALLI",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 3250,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base13/3865.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/sariyer-portakalli-1-l"
+    },
+    {
+      "name": "TKBF CEVİZ İÇİ",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 9900,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base22/124786.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/tk-ceviz-ici-150-g"
+    },
+    {
+      "name": "UNO PASTABAN KAKAOLU 3 KAT",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 14950,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base12/4555.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/uno-pastaban-kakaolu-3-kat-320-g"
+    },
+    {
+      "name": "DR. OETKER TATLI SOS ÇİKOLATALI",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 4800,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base2/126095.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/dr-oetker-tatli-sos-cikolatali-123-g"
+    },
+    {
+      "name": "BİRYE SÜTLÜ MAHLEPLİ KURABİYE 500 G",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 7990,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base28/129666.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/birye-sutlu-mahlepli-ve-tahinli-susam-kura-500-g"
+    },
+    {
+      "name": "BİRYE SÜT KAYMAKLI KURABİYE 400 G",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 7990,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/birye-sut-kaymakli-kurabiye-400-g_1769777264.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/birye-kurabiye-sut-kaymak-portakal-400-g"
+    },
+    {
+      "name": "KIZILAY ŞEFTALİAROMALI SOĞUK ÇAY 1 L",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 3990,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base28/128764.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/kizilay-soguk-cay-seftali-aromali-1-l"
+    },
+    {
+      "name": "DR. OETKER PİŞMELİ PASTACI KREM. SADE 156 G",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 2950,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/dr-oetker-pismeli-pastaci-krem-sade-156-g"
+    },
+    {
+      "name": "SUPERFRESH ORMAN MEYVELERİ 300 G",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 18900,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/superfresh-orman-meyveleri-300-g"
+    },
+    {
+      "name": "PAKMAYA MAGNOLİA PUDİNG 125 G",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 3390,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/pakmaya-magnolia-puding-125-g"
+    },
+    {
+      "name": "BİRYE YAĞLI GEVREK 500 G",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 7990,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/birye-yagli-gevrek-500-g"
+    },
+    {
+      "name": "SHAZEL CLASSIC 100 G",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 8900,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/shazel-classic-100-g"
+    },
+    {
+      "name": "POL'S FREEZE FRESH ÇİLEK 15 G",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 9350,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/pols-freeze-fresh-cilek-15-g"
+    },
+    {
+      "name": "PESSOTTİ İSTANBUL KEDİ DİLİ BİSKÜVİ 200 G",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 5250,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/pessotti-istanbul-kedi-dili-biskuvi-200-g"
+    },
+    {
+      "name": "FEAST DONDURULMUS YABAN MERSINI 250 G",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 11990,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/feast-dondurulmus-yaban-mersini-250-g"
+    },
+    {
+      "name": "PAKMAYA P.SÜSÜ SEDEF BONCUK 15 G",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 2490,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/pakmaya-psusu-sedef-boncuk-15-g"
+    },
+    {
+      "name": "PAKMAYA P.SÜSÜ BİTTER BONCUK 15 G",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 2490,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/pakmaya-psusu-bitter-boncuk-15-g"
+    },
+    {
+      "name": "PAKMAYA P.SÜSÜ YALDIZ BONCUK 15 G",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 2490,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/pakmaya-psusu-yaldiz-boncuk-15-g"
+    },
+    {
+      "name": "PAKMAYA P.SÜSÜ SÜTLÜ BONCUK 15 G",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 2490,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/pakmaya-psusu-sutlu-boncuk-15-g"
+    },
+    {
+      "name": "BEK ÇİKOLATALI PASTA 600 G",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 29990,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/bek-cikolatali-pasta-600-g"
+    },
+    {
+      "name": "DR. OETKER KREM ŞANTİ + PUDRA ŞEKERİ HED. 144 G",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 7450,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/dr-oetker-krem-santi-pudra-sekeri-hed-144-g"
+    },
+    {
+      "name": "PAKMAYA P.SÜSÜ PEMBE BONCUK 15 G",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 2490,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/pakmaya-psusu-pembe-boncuk-15-g"
+    },
+    {
+      "name": "PAKMAYA P.SÜSÜ BRONZ BONCUK 15 G",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 2490,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/pakmaya-psusu-bronz-boncuk-15-g"
+    },
+    {
+      "name": "SÜTAŞ LABNE 700 G",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 17900,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/sutas-labne-700-g"
+    },
+    {
+      "name": "GURMEDEN MASCARPONE PEYNİRİ 350 G",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 19900,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/gurmeden-mascarpone-peyniri-350-g"
+    }
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "brochure_id": "tkkoop-2026-12-19-19-20-aralik-haftasonu-1797630480",
+  "currency": "TRY",
+  "products": [
+    {
+      "name": "CLEAR MEN COOL SPORT ŞAMPUAN",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 17900,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base24/117387.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/clear-men-cool-sport-sampuan-600-ml"
+    },
+    {
+      "name": "CLEAR FM YUMUŞAK PARLAK KİRAZ ŞAM",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 17900,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base13/3169.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/clear-sampuan-yumusak-parlak-kiraz-600-ml"
+    },
+    {
+      "name": "ACTIVEX SIVI SABUN HASSAS",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 9900,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base13/3881.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/activex-sivi-sabun-hassas-500-ml"
+    },
+    {
+      "name": "AQUA BAMBULU TUVALET KAĞIDI 3 KATLI 40 LI",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 28900,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base2/124829.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/aqua-tuvalet-kagidi-bambulu-3-kat-40-ad"
+    },
+    {
+      "name": "AQUA BAMBULU KAĞIT HAVLU 3 KATLI 12 LI",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 15900,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base2/124849.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/aqua-kagit-havlu-bambulu-3-kat-12-ad"
+    },
+    {
+      "name": "REXONA DEO ÇEŞİTLERİ",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 15990,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base14/4861.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/rexona-deo-cesitleri-150-ml"
+    },
+    {
+      "name": "AXE DEO ÇEŞİTLERİ",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 17990,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base14/4862.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/axe-deo-cesitleri-150-ml"
+    },
+    {
+      "name": "SELİN LİMON KOLONYA 400 ML",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 8900,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base28/129243.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/selin-limon-kol-pet-400-ml"
+    },
+    {
+      "name": "BLENDAX ŞAMPUAN ÇEŞİTLERİ 500ML",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 9900,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base28/129625.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/blendax-sampuan-cesitleri-500-ml"
+    },
+    {
+      "name": "DOVE CR. BAR ÇEŞİTLERİ 90 G",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 3990,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/dove-cr-bar-cesitleri-90-g"
+    },
+    {
+      "name": "EMOTİON DEO ÇEŞİTLERİ 150 ML",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 11990,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/emotion-deo-cesitleri-150-ml"
+    },
+    {
+      "name": "BLADE DEO ÇEŞİTLERİ 150 ML",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 11990,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/blade-deo-cesitleri-150-ml"
+    },
+    {
+      "name": "MR.OXY ARAP SABUNU+SODA TOZ DETERJAN 7,5 KG",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 27900,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/mroxy-arap-sabunusoda-toz-deterjan-75-kg_1791486819.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/mroxy-arap-sabunu-ve-soda-toz-deterjan-75-kg"
+    },
+    {
+      "name": "TARIM KREDİ KÜP ŞEKER (405 AD)",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 6250,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base22/100922.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/tk-kup-seker-405-ad-1-kg"
+    },
+    {
+      "name": "TORKU SADE KREMALI BİSKÜVİ 4X",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 4890,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base7/1393.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/torku-sade-kremali-biskuvi-4-x-61-g"
+    },
+    {
+      "name": "TORKU FINDIK KREMALI BİSKÜVİ 4X",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 4890,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base7/1394.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/torku-findik-kremali-biskuvi-4-x-61-g"
+    },
+    {
+      "name": "TORKU FAVORİMO ÇİK KREMALI BİS 4X",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 4890,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base12/1766.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/torku-favorimo-cikolatali-biskuvi-4-x-61-g"
+    },
+    {
+      "name": "ÜLKER ONEO SLIMS KARPUZ",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 3000,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base20/1850.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/ulker-oneo-slims-karpuz-14-g"
+    },
+    {
+      "name": "ÜLKER ONEO SLIMS NANE",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 3000,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base20/1851.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/ulker-oneo-slims-nane-14-g"
+    },
+    {
+      "name": "TK OSMANCIK PİRİNÇ",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 19990,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base25/107036.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/tk-osmancik-pirinc-25-kg"
+    },
+    {
+      "name": "YEDİGÜN PORTAKAL",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 5950,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base3/108258.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/yedigun-portakal-25-l"
+    },
+    {
+      "name": "PEPSİ PET (NORMAL)",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 5950,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base3/108278.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/pepsi-normal-pet-25-l"
+    },
+    {
+      "name": "ÜLKER ONEO ÇİLEK ARO.BOTTLE DRAJESAK.",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 8250,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base6/2362.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/ulker-oneo-cilek-aro-bottle-draje-sak-60-g"
+    },
+    {
+      "name": "ÜLKER ONEO NANE ARO.BOTTLE DRAJE SAK.",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 8250,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/base6/2368.jpg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/ulker-oneo-draje-sise-nane-arsak-60-g"
+    },
+    {
+      "name": "TK HARMAN SİYAH ÇAY",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 23500,
+      "old_price_minor": null,
+      "image": "https://www.tkkoop.com.tr/assets/images/urun/tk-harman-siyah-cay_1769677154.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/tk-harman-siyah-cay-1-kg"
+    },
+    {
+      "name": "ÜLKER ONEO BUBBLE MİNİ DRAJE 60G",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 4790,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/ulker-oneo-bubble-mini-draje-60-g"
+    },
+    {
+      "name": "DARDANEL EKONOMİK TON BALIĞI 3X140 G",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 18490,
+      "old_price_minor": null,
+      "image": null,
+      "page_index": null,
+      "source_url": "https://www.tkkoop.com.tr/urun/dardanel-ekonomik-ton-baligi-3-x-140-g"
+    }
+  ]
+}

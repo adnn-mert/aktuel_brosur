@@ -1,0 +1,347 @@
+{
+  "schema_version": 1,
+  "brochure_id": "bim-aktuel-2026-12-27",
+  "currency": "TRY",
+  "products": [
+    {
+      "name": "55 İNÇ FRAMELESS ULTRA HD QLED GOOGLE TV 55UQ9500F",
+      "brand": "Senna",
+      "quantity_text": null,
+      "price_minor": 2290000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1740_kucuk_543X467_4715_27_0033_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/55-inc-frameless-ultra-hd-qled-google-tv-55uq9500f-18-12/aktuel.aspx"
+    },
+    {
+      "name": "43 İNÇ FRAMELESS FHD WHALE OS 10 ANDROID QLED TV 43WF7500FQ",
+      "brand": "Senna",
+      "quantity_text": null,
+      "price_minor": 1249000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1740_kucuk_543X467_6246_27_0032_vector-smart-object-copy.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/43-inc-frameless-fhd-whale-os-10-android-qled-tv-43wf7500fq-18-12/aktuel.aspx"
+    },
+    {
+      "name": "32 İnç Full HD Android TV 32S5K",
+      "brand": "Tcl",
+      "quantity_text": null,
+      "price_minor": 1150000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1740_kucuk_543X467_8487_27_0030_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/32-inc-full-hd-android-tv-32s5k-18-12/aktuel.aspx"
+    },
+    {
+      "name": "Miva Közde Türk Kahve Makinesi",
+      "brand": "Fakir",
+      "quantity_text": null,
+      "price_minor": 179000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1740_kucuk_543X467_4471_27_0031_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/miva-kozde-turk-kahve-makinesi-18-12/aktuel.aspx"
+    },
+    {
+      "name": "Akıllı Bileklik PSSW26",
+      "brand": "Polosmart",
+      "quantity_text": null,
+      "price_minor": 29900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1740_kucuk_543X467_6486_27_0027_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/akilli-bileklik-pssw26-18-12/aktuel.aspx"
+    },
+    {
+      "name": "Saç Düzleştirici Seramik PSC114",
+      "brand": "Polosmart",
+      "quantity_text": null,
+      "price_minor": 89000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1740_kucuk_543X467_8398_27_0028_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/sac-duzlestirici-seramik-psc114-18-12/aktuel.aspx"
+    },
+    {
+      "name": "Dijital Baskül Siyah",
+      "brand": "Kumtel",
+      "quantity_text": null,
+      "price_minor": 39900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1740_kucuk_543X467_7207_27_0029_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/dijital-baskul-siyah-18-12/aktuel.aspx"
+    },
+    {
+      "name": "Pil Çeşitleri",
+      "brand": "Energizer",
+      "quantity_text": null,
+      "price_minor": 14900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1740_kucuk_543X467_1120_27_0026_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/pil-cesitleri-18-12/aktuel.aspx"
+    },
+    {
+      "name": "Pense 160mm",
+      "brand": "Kinetex",
+      "quantity_text": null,
+      "price_minor": 24900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1740_kucuk_543X467_4428_27_0022_vector-smart-object-copy-4.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/pense-160mm-18-12/aktuel.aspx"
+    },
+    {
+      "name": "Mini Pense Seti 115mm 3 Parça",
+      "brand": "Kinetex",
+      "quantity_text": null,
+      "price_minor": 39900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1740_kucuk_543X467_5925_27_0023_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/mini-pense-seti-115mm-3-parca-18-12/aktuel.aspx"
+    },
+    {
+      "name": "Düz Alyan Seti 9'lu",
+      "brand": "Kinetex",
+      "quantity_text": null,
+      "price_minor": 19900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1740_kucuk_543X467_1917_27_0024_vector-smart-object-copy-2.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/duz-alyan-seti-9-lu-18-12/aktuel.aspx"
+    },
+    {
+      "name": "Kurbağacık 10\" 250mm",
+      "brand": "Kinetex",
+      "quantity_text": null,
+      "price_minor": 39900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1740_kucuk_543X467_8626_27_0025_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/kurbagacik-10-250mm-18-12/aktuel.aspx"
+    },
+    {
+      "name": "LİSANSLI METAL ARABALAR",
+      "brand": "Welly",
+      "quantity_text": null,
+      "price_minor": 12900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1740_kucuk_543X467_1820_27_0021_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/lisansli-metal-arabalar-18-12/aktuel.aspx"
+    },
+    {
+      "name": "PELÜŞ OYUNCAK ÇEŞİTLERİ ~25 cm",
+      "brand": "Elena",
+      "quantity_text": null,
+      "price_minor": 39900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1740_kucuk_543X467_6121_27_0020_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/pelus-oyuncak-cesitleri-25-cm-18-12/aktuel.aspx"
+    },
+    {
+      "name": "Ahşap Araba Rafı",
+      "brand": "Piccolo Mondi",
+      "quantity_text": null,
+      "price_minor": 25900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1740_kucuk_543X467_2535_27_0018_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/ahsap-araba-rafi-18-12/aktuel.aspx"
+    },
+    {
+      "name": "Helikoptere Dönüşen Robot",
+      "brand": "Piccolo Mondi",
+      "quantity_text": null,
+      "price_minor": 31900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1740_kucuk_543X467_9450_27_0017_vector-smart-object-copy-3.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/helikoptere-donusen-robot-18-12/aktuel.aspx"
+    },
+    {
+      "name": "Metal Taşıyıcı Araçlar",
+      "brand": "Piccolo Mondi",
+      "quantity_text": null,
+      "price_minor": 25900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1740_kucuk_543X467_4265_27_0016_vector-smart-object-copy-5.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/metal-tasiyici-araclar-18-12/aktuel.aspx"
+    },
+    {
+      "name": "Oyuncak Yarış Arabası",
+      "brand": "Piccolo Mondi",
+      "quantity_text": null,
+      "price_minor": 25900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1740_kucuk_543X467_3330_27_0015_vector-smart-object-copy-6.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/oyuncak-yaris-arabasi-18-12/aktuel.aspx"
+    },
+    {
+      "name": "Şekilli Balık Tutma Oyunu",
+      "brand": "Aya Toys",
+      "quantity_text": null,
+      "price_minor": 42900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1740_kucuk_543X467_2653_27_0019_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/sekilli-balik-tutma-oyunu-18-12/aktuel.aspx"
+    },
+    {
+      "name": "Kafesli Dinozor Çekici",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 26900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1740_kucuk_543X467_6943_27_0008_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/kafesli-dinozor-cekici-18-12/aktuel.aspx"
+    },
+    {
+      "name": "Blenderli Tepsi ve Masaüstü Mutfak",
+      "brand": "Mgs",
+      "quantity_text": null,
+      "price_minor": 44900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1740_kucuk_543X467_8703_27_0014_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/blenderli-tepsi-ve-masaustu-mutfak-18-12/aktuel.aspx"
+    },
+    {
+      "name": "Oyuncak Oyun Evi",
+      "brand": "Mgs",
+      "quantity_text": null,
+      "price_minor": 44900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1740_kucuk_543X467_1227_27_0013_vector-smart-object-copy-7.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/oyuncak-oyun-evi-18-12/aktuel.aspx"
+    },
+    {
+      "name": "Dönen Yol Seti",
+      "brand": "Mgs",
+      "quantity_text": null,
+      "price_minor": 59900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1740_kucuk_543X467_7196_27_0012_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/donen-yol-seti-18-12/aktuel.aspx"
+    },
+    {
+      "name": "Dinozor Pistleri Orta Boy",
+      "brand": "Mgs",
+      "quantity_text": null,
+      "price_minor": 59900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1740_kucuk_543X467_4575_27_0011_vector-smart-object-copy-9.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/dinozor-pistleri-orta-boy-18-12/aktuel.aspx"
+    },
+    {
+      "name": "El Arabalı Bloklar",
+      "brand": "Mgs",
+      "quantity_text": null,
+      "price_minor": 41900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1740_kucuk_543X467_6236_27_0010_vector-smart-object-copy-10.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/el-arabali-bloklar-18-12/aktuel.aspx"
+    },
+    {
+      "name": "Arazi Araçları",
+      "brand": "Mgs",
+      "quantity_text": null,
+      "price_minor": 32900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1740_kucuk_543X467_3046_27_0009_vector-smart-object-copy-11.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/arazi-araclari-18-12/aktuel.aspx"
+    },
+    {
+      "name": "Bloklu Şato",
+      "brand": "Uçar Oyuncak",
+      "quantity_text": null,
+      "price_minor": 37900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1740_kucuk_543X467_4687_27_0007_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/bloklu-sato-18-12/aktuel.aspx"
+    },
+    {
+      "name": "Bölmeli Araba Raflık",
+      "brand": "Hot Wheels",
+      "quantity_text": null,
+      "price_minor": 119000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1740_kucuk_543X467_7103_27_0006_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/bolmeli-araba-raflik-18-12/aktuel.aspx"
+    },
+    {
+      "name": "Hikaye Kitapları",
+      "brand": "Türkiye İş Bankası",
+      "quantity_text": null,
+      "price_minor": 6900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1740_kucuk_543X467_9955_27_0005_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/hikaye-kitaplari-18-12/aktuel.aspx"
+    },
+    {
+      "name": "Kırpıntı-İlk Makaslı Kitabım",
+      "brand": "Yükselen Zeka",
+      "quantity_text": null,
+      "price_minor": 26900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1740_kucuk_543X467_411_27_0004_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/kirpinti-ilk-makasli-kitabim-18-12/aktuel.aspx"
+    },
+    {
+      "name": "Çıkartma Seti Kitabı",
+      "brand": "Articolo",
+      "quantity_text": null,
+      "price_minor": 19900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1740_kucuk_543X467_2181_27_0003_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/cikartma-seti-kitabi-18-12/aktuel.aspx"
+    },
+    {
+      "name": "Manken Bebek Kışlık Elbiseli",
+      "brand": "Gokidy",
+      "quantity_text": null,
+      "price_minor": 26900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1740_kucuk_543X467_3356_27_0000_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/manken-bebek-kislik-elbiseli-18-12/aktuel.aspx"
+    },
+    {
+      "name": "Sök Tak Uzay Seti",
+      "brand": "Gokidy",
+      "quantity_text": null,
+      "price_minor": 37900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1740_kucuk_543X467_3556_27_0001_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/sok-tak-uzay-seti-18-12/aktuel.aspx"
+    },
+    {
+      "name": "Duyusal Oyuncak Tırtıl",
+      "brand": "Gokidy",
+      "quantity_text": null,
+      "price_minor": 9900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1740_kucuk_543X467_9677_27_0002_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/duyusal-oyuncak-tirtil-18-12/aktuel.aspx"
+    }
+  ]
+}
