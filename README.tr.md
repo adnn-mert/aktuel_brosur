@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="images/hero.png" alt="Çarşı Pazar: dört telefonda ana ekran, broşürler, ürün arama ve alışveriş listesi">
+<img src="images/hero.png" alt="Çarşı Pazar: dört telefonda ana ekran, broşürdeki ürünler, alışveriş listesi ve broşür sayfası">
 
 # Çarşı Pazar
 
-**14 market zincirinin bu haftaki indirimleri, büyüklerimizin de rahatça kullanabileceği tek uygulamada.**
+**36 market ve mağaza zincirinin bu haftaki indirimleri, büyüklerimizin de rahatça kullanabileceği tek uygulamada.**
 
 [English](README.md) · [Android için indir](https://github.com/adnn-mert/aktuel_brosur/releases/latest) · [Ekran görüntüleri](#ekran-görüntüleri)
 
@@ -15,17 +15,29 @@ getirir, içindeki ürünlerde arama yaptırır ve hepsini büyük, okunaklı ya
 
 ## Neler yapabilirsiniz?
 
-- **14 marketin broşürüne bakın:** bu hafta, gelecek hafta ve son dört hafta. Büyük yakınlaştırma ve
-  sayfa düğmeleri her zaman ekranda.
-- **Ürün arayın:** "süt" yazın, hangi markette kaç lira olduğunu ucuzdan pahalıya görün.
+- **36 zincire tek yerden bakın:** market, kozmetik, ev ve elektronik. 27'sinin broşürleri uygulamada,
+  dördünün internet mağazasındaki indirimli ürünleri var. Beşi (ebebek, Koçtaş, Madame Coco, Teknosa,
+  Vatan Bilgisayar) uygulama içinde kendi sitesinde açılır.
+- **Broşürleri okuyun:** bu hafta, gelecek hafta ve son dört hafta. Büyük yakınlaştırma ve sayfa
+  düğmeleri her zaman ekranda. Ürünlere liste ya da ızgara olarak da bakabilirsiniz.
+- **Yerel marketleri görün:** şehrinizi seçin, oradaki bölgesel marketler gelsin.
+- **Ürün arayın:** "süt" yazın, hangi markette kaç lira olduğunu ucuzdan pahalıya görün. Makarna gibi
+  temel ürünlerde "Hangi markette ucuz?" bölümü kilo ya da litre fiyatını karşılaştırır.
 - **Fiyatın koşulunu bilin:** kart fiyatı, alışveriş alt sınırı, çoklu alım ve KDV hariç fiyatlar
   açıkça yazılır, raf fiyatıyla karışmaz.
 - **Alışveriş listesi yapın:** broşürden ekleyin ya da kendiniz yazın. Liste markete göre ayrılır,
-  indirimleri hesaba katarak toplamı gösterir.\*
+  indirimleri hesaba katarak toplamı gösterir.
+- **Geçmiş alışverişlerinize bakın:** biten alışverişler telefonunuzda saklanır. Daha önce aldığınız ürün
+  yeniden listenizdeyse uygulama zam mı indirim mi geldiğini söyleyebilir.
 - **Haberdar olun:** seçtiğiniz markete yeni broşür gelince telefonunuza bildirim gelir.
 - **İnternetsiz kullanın:** bir kez açtığınız broşürler ve listeniz markette de açılır.
 
-\* Sonraki sürümde geliyor, v1.6.0'da yok.
+## Büyüklerimiz için tasarlandı
+
+- Düğmeler en az 56 dp, yazılar en az 18 sp. Telefonun yazı boyu %200 olunca da düzen bozulmaz.
+- Arayüz yazılarının kontrastı açık ve koyu temada WCAG AAA (7:1) düzeyindedir.
+- Her hareketin görünen bir düğmesi vardır; hiçbir şey kaydırmanın ya da uzun basmanın arkasına saklanmaz.
+- TalkBack ekran okuyucusuyla kullanılabilir. Dili gündelik Türkçedir.
 
 ## Kurulum
 
@@ -37,24 +49,30 @@ getirir, içindeki ürünlerde arama yaptırır ve hepsini büyük, okunaklı ya
 
 <table>
   <tr>
-    <td align="center"><img src="images/home.png" width="200" alt="Ana ekran"><br>Ana ekran</td>
+    <td align="center"><img src="images/home.png" width="200" alt="Arama, liste, kategoriler ve market logolarıyla ana ekran"><br>Ana ekran</td>
+    <td align="center"><img src="images/regional.png" width="200" alt="Seçilen şehirdeki bölgesel marketler"><br>Yerel marketler</td>
     <td align="center"><img src="images/chain.png" width="200" alt="Marketin broşürleri"><br>Broşürler</td>
-    <td align="center"><img src="images/viewer.png" width="200" alt="Broşür sayfası"><br>Broşür</td>
-    <td align="center"><img src="images/products.png" width="200" alt="Ürün listesi"><br>Ürünler</td>
+    <td align="center"><img src="images/viewer.png" width="200" alt="Yakınlaştırma ve sayfa düğmeleriyle broşür sayfası"><br>Broşür</td>
   </tr>
   <tr>
-    <td align="center"><img src="images/search.png" width="200" alt="Arama sonuçları"><br>Arama</td>
-    <td align="center"><img src="images/list.png" width="200" alt="Alışveriş listesi"><br>Alışveriş listesi</td>
-    <td align="center"><img src="images/home_dark.png" width="200" alt="Koyu tema"><br>Koyu tema</td>
-    <td align="center"><img src="images/home_large.png" width="200" alt="Büyük yazı"><br>Büyük yazı</td>
+    <td align="center"><img src="images/products.png" width="200" alt="Broşürdeki ürünler, liste görünümü"><br>Ürünler</td>
+    <td align="center"><img src="images/products_grid.png" width="200" alt="Aynı ürünler, ızgara görünümü"><br>Izgara</td>
+    <td align="center"><img src="images/compare.png" width="200" alt="Makarnanın kilo fiyatı marketlere göre"><br>Hangi markette ucuz?</td>
+    <td align="center"><img src="images/search.png" width="200" alt="Birkaç marketten arama sonuçları"><br>Arama</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="images/list.png" width="200" alt="Markete göre ayrılmış, zam ve indirim notlu alışveriş listesi"><br>Alışveriş listesi</td>
+    <td align="center"><img src="images/history.png" width="200" alt="Tarihe göre geçmiş alışverişler"><br>Geçmiş alışverişler</td>
+    <td align="center"><img src="images/home_dark.png" width="200" alt="Koyu temada ana ekran"><br>Koyu tema</td>
+    <td align="center"><img src="images/home_large.png" width="200" alt="Yazı boyu %200 iken ana ekran"><br>Büyük yazı</td>
   </tr>
 </table>
 
 ## Bilmeniz gerekenler
 
 - Bazı marketler fiyatları yalnızca resim olarak yayınlar. Bu fiyatlar yapay zekâyla okunur ve
-  "Broşürden okundu" etiketi taşır. Emin olmak için etiketteki bağlantıyla asıl sayfaya bakabilirsiniz.
-- A101, CarrefourSA ve Gratis uygulama içinde kendi sitelerinde açılır, ürün aramasına dahil değildir.
+  aramada "Broşürden okundu" etiketi taşır. Emin olmak için ürüne dokunup okunduğu sayfaya bakabilirsiniz.
+- Kendi sitesinde açılan beş zincir ürün aramasına dahil değildir.
 - Çarşı Pazar bağımsız bir projedir, marketlerle bağlantısı yoktur. Broşür görselleri, ürün adları,
   fiyatlar ve logolar sahiplerine aittir. Bir marketi temsil ediyorsanız ve içeriğinizin kaldırılmasını
   istiyorsanız [buradan yazın](https://github.com/adnn-mert/aktuel_brosur/issues).
