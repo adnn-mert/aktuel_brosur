@@ -21,8 +21,8 @@ getirir, içindeki ürünlerde arama yaptırır ve hepsini büyük, okunaklı ya
 - **Broşürleri okuyun:** bu hafta, gelecek hafta ve son dört hafta. Büyük yakınlaştırma ve sayfa
   düğmeleri her zaman ekranda. Ürünlere liste ya da ızgara olarak da bakabilirsiniz.
 - **Yerel marketleri görün:** şehrinizi seçin, oradaki bölgesel marketler gelsin.
-- **Ürün arayın:** "süt" yazın, hangi markette kaç lira olduğunu ucuzdan pahalıya görün. Makarna gibi
-  temel ürünlerde "Hangi markette ucuz?" bölümü kilo ya da litre fiyatını karşılaştırır.
+- **Ürün arayın:** "süt" yazın, hangi markette kaç lira olduğunu ucuzdan pahalıya görün. Yiyecek,
+  içecek ve birçok ev ürünü kilo, litre, rulo ya da tane fiyatına göre sıralanır; farklı boylar da kıyaslanır.
 - **Fiyatın koşulunu bilin:** kart fiyatı, alışveriş alt sınırı, çoklu alım ve KDV hariç fiyatlar
   açıkça yazılır, raf fiyatıyla karışmaz.
 - **Alışveriş listesi yapın:** broşürden ekleyin ya da kendiniz yazın. Liste markete göre ayrılır,
@@ -57,8 +57,8 @@ getirir, içindeki ürünlerde arama yaptırır ve hepsini büyük, okunaklı ya
   <tr>
     <td align="center"><img src="images/products.png" width="200" alt="Broşürdeki ürünler, liste görünümü"><br>Ürünler</td>
     <td align="center"><img src="images/products_grid.png" width="200" alt="Aynı ürünler, ızgara görünümü"><br>Izgara</td>
-    <td align="center"><img src="images/compare.png" width="200" alt="Makarnanın kilo fiyatı marketlere göre"><br>Hangi markette ucuz?</td>
-    <td align="center"><img src="images/search.png" width="200" alt="Birkaç marketten arama sonuçları"><br>Arama</td>
+    <td align="center"><img src="images/compare.png" width="200" alt="Boyuna göre ayrılmış su, litresi en ucuz olan üstte"><br>Litre fiyatı</td>
+    <td align="center"><img src="images/search.png" width="200" alt="Birkaç marketten yumurta, tanesi en ucuz olan üstte"><br>Arama</td>
   </tr>
   <tr>
     <td align="center"><img src="images/list.png" width="200" alt="Markete göre ayrılmış, zam ve indirim notlu alışveriş listesi"><br>Alışveriş listesi</td>

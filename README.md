@@ -23,8 +23,8 @@ searchable, and shows everything in large, high-contrast type.
   to the usual pinch and double tap. Products can be browsed as a list or a grid.
 - **Local markets:** pick your city and see the regional chains there.
 - **Product search across chains:** type "süt" and see which market sells it and for how much,
-  cheapest first. For staples such as pasta, "Hangi markette ucuz?" (which market is cheaper?) compares
-  the price per kilo or litre.
+  cheapest first. Food, drinks and many household goods are ordered by the price of one kilo,
+  litre, roll, egg or piece, so packs of different sizes compare fairly.
 - **Prices you can trust:** loyalty-card prices, minimum-spend conditions, multi-buy deals and
   VAT-exclusive prices are labelled, never mixed with the shelf price.
 - **Shopping list:** add products from any brochure or type your own, grouped by market, with a
@@ -55,8 +55,8 @@ The primary user is someone who finds most apps too small and too clever. That s
   <tr>
     <td align="center"><img src="images/products.png" width="200" alt="Products of a brochure as a list"><br>Products</td>
     <td align="center"><img src="images/products_grid.png" width="200" alt="The same products as a grid"><br>Grid view</td>
-    <td align="center"><img src="images/compare.png" width="200" alt="Price per kilo of pasta compared across markets"><br>Which is cheaper?</td>
-    <td align="center"><img src="images/search.png" width="200" alt="Search results from several chains"><br>Search</td>
+    <td align="center"><img src="images/compare.png" width="200" alt="Water grouped by bottle size, the cheapest litre first"><br>Price per litre</td>
+    <td align="center"><img src="images/search.png" width="200" alt="Eggs from several chains, the cheapest egg first"><br>Search</td>
   </tr>
   <tr>
     <td align="center"><img src="images/list.png" width="200" alt="Shopping list grouped by market, with price change notes"><br>Shopping list</td>
