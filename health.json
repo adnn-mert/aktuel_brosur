@@ -1,0 +1,284 @@
+{
+  "generated_at": "2026-12-26T13:33:53Z",
+  "sources": [
+    {
+      "chain_id": "bim",
+      "ok": true,
+      "last_ok_at": "2026-12-26T13:33:53Z",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "brochure_count": 17,
+      "duration_ms": 12112
+    },
+    {
+      "chain_id": "a101",
+      "ok": true,
+      "last_ok_at": "2026-12-26T13:33:53Z",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "brochure_count": 5,
+      "duration_ms": 7
+    },
+    {
+      "chain_id": "sok",
+      "ok": true,
+      "last_ok_at": "2026-12-26T13:33:53Z",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "brochure_count": 2,
+      "duration_ms": 1330
+    },
+    {
+      "chain_id": "migros",
+      "ok": true,
+      "last_ok_at": "2026-12-26T13:33:53Z",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "brochure_count": 1,
+      "duration_ms": 3937
+    },
+    {
+      "chain_id": "carrefoursa",
+      "ok": true,
+      "last_ok_at": "2026-12-26T13:33:53Z",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "brochure_count": 3,
+      "duration_ms": 22
+    },
+    {
+      "chain_id": "hakmarexpress",
+      "ok": true,
+      "last_ok_at": "2026-12-26T13:33:53Z",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "brochure_count": 7,
+      "duration_ms": 8689
+    },
+    {
+      "chain_id": "hakmar",
+      "ok": true,
+      "last_ok_at": "2026-12-26T13:33:53Z",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "brochure_count": 3,
+      "duration_ms": 1669
+    },
+    {
+      "chain_id": "tkkoop",
+      "ok": true,
+      "last_ok_at": "2026-12-26T13:33:53Z",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "brochure_count": 1,
+      "duration_ms": 2755
+    },
+    {
+      "chain_id": "onur",
+      "ok": true,
+      "last_ok_at": "2026-12-26T13:33:53Z",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "brochure_count": 6,
+      "duration_ms": 29163
+    },
+    {
+      "chain_id": "mopas",
+      "ok": true,
+      "last_ok_at": "2026-12-26T13:33:53Z",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "brochure_count": 1,
+      "duration_ms": 3379
+    },
+    {
+      "chain_id": "cagri",
+      "ok": true,
+      "last_ok_at": "2026-12-26T13:33:53Z",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "brochure_count": 3,
+      "duration_ms": 6320
+    },
+    {
+      "chain_id": "happycenter",
+      "ok": true,
+      "last_ok_at": "2026-12-26T13:33:53Z",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "brochure_count": 1,
+      "duration_ms": 9379
+    },
+    {
+      "chain_id": "kim",
+      "ok": true,
+      "last_ok_at": "2026-12-26T13:33:53Z",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "brochure_count": 5,
+      "duration_ms": 11342
+    },
+    {
+      "chain_id": "cagdas",
+      "ok": true,
+      "last_ok_at": "2026-12-26T13:33:53Z",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "brochure_count": 1,
+      "duration_ms": 2443
+    },
+    {
+      "chain_id": "tahtakale",
+      "ok": true,
+      "last_ok_at": "2026-12-26T13:33:53Z",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "brochure_count": 3,
+      "duration_ms": 4672
+    },
+    {
+      "chain_id": "gurmar",
+      "ok": true,
+      "last_ok_at": "2026-12-26T13:33:53Z",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "brochure_count": 1,
+      "duration_ms": 3030
+    },
+    {
+      "chain_id": "bonveno",
+      "ok": true,
+      "last_ok_at": "2026-12-26T13:33:53Z",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "brochure_count": 1,
+      "duration_ms": 1326
+    },
+    {
+      "chain_id": "bizim",
+      "ok": true,
+      "last_ok_at": "2026-12-26T13:33:53Z",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "brochure_count": 1,
+      "duration_ms": 1172
+    },
+    {
+      "chain_id": "metro",
+      "ok": true,
+      "last_ok_at": "2026-12-26T13:33:53Z",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "brochure_count": 11,
+      "duration_ms": 35140
+    },
+    {
+      "chain_id": "macrocenter",
+      "ok": true,
+      "last_ok_at": "2026-12-26T13:33:53Z",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "brochure_count": 1,
+      "duration_ms": 1240
+    },
+    {
+      "chain_id": "gratis",
+      "ok": true,
+      "last_ok_at": "2026-12-26T13:33:53Z",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "brochure_count": 1,
+      "duration_ms": 10
+    },
+    {
+      "chain_id": "watsons",
+      "ok": true,
+      "last_ok_at": "2026-12-26T13:33:53Z",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "brochure_count": 1,
+      "duration_ms": 3925
+    },
+    {
+      "chain_id": "rossmann",
+      "ok": true,
+      "last_ok_at": "2026-12-26T13:33:53Z",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "brochure_count": 9,
+      "duration_ms": 10973
+    },
+    {
+      "chain_id": "eveshop",
+      "ok": true,
+      "last_ok_at": "2026-12-26T13:33:53Z",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "brochure_count": 1,
+      "duration_ms": 10
+    },
+    {
+      "chain_id": "ozdilek",
+      "ok": true,
+      "last_ok_at": "2026-12-26T13:33:53Z",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "brochure_count": 2,
+      "duration_ms": 3368
+    },
+    {
+      "chain_id": "tedi",
+      "ok": true,
+      "last_ok_at": "2026-12-26T13:33:53Z",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "brochure_count": 2,
+      "duration_ms": 7500
+    },
+    {
+      "chain_id": "bauhaus",
+      "ok": true,
+      "last_ok_at": "2026-12-26T13:33:53Z",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "brochure_count": 1,
+      "duration_ms": 7
+    },
+    {
+      "chain_id": "karaca",
+      "ok": true,
+      "last_ok_at": "2026-12-26T13:33:53Z",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "brochure_count": 1,
+      "duration_ms": 19374
+    },
+    {
+      "chain_id": "tchibo",
+      "ok": true,
+      "last_ok_at": "2026-12-26T13:33:53Z",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "brochure_count": 1,
+      "duration_ms": 2726
+    },
+    {
+      "chain_id": "englishhome",
+      "ok": true,
+      "last_ok_at": "2026-12-26T13:33:53Z",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "brochure_count": 1,
+      "duration_ms": 1140
+    },
+    {
+      "chain_id": "mediamarkt",
+      "ok": true,
+      "last_ok_at": "2026-12-26T13:33:53Z",
+      "last_error": null,
+      "consecutive_failures": 0,
+      "brochure_count": 1,
+      "duration_ms": 12960
+    }
+  ]
+}

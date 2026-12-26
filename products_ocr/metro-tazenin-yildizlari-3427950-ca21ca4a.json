@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "brochure_id": "metro-tazenin-yildizlari-3427950-ca21ca4a",
+  "currency": "TRY",
+  "products": [
+    {
+      "name": "Tost Peyniri",
+      "brand": "aro",
+      "quantity_text": "1 kg",
+      "price_minor": 31990,
+      "old_price_minor": null,
+      "image": "media/ocr/864e188b9058ce662671b291949c2f79.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "Salep",
+      "brand": "SÜTAŞ",
+      "quantity_text": "1 L",
+      "price_minor": 9990,
+      "old_price_minor": null,
+      "image": "media/ocr/1d04d5282f686bcfc88c3d6f049a7f4f.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "Dilim Tost Peyniri",
+      "brand": "BAHÇIVAN",
+      "quantity_text": "500 g",
+      "price_minor": 26990,
+      "old_price_minor": null,
+      "image": "media/ocr/c9a080777e1cda73759b442f794bb123.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "Süzme Yoğurt",
+      "brand": "SÜTAŞ",
+      "quantity_text": "750 g",
+      "price_minor": 12950,
+      "old_price_minor": null,
+      "image": "media/ocr/85a6be9a431689b8df56af1e73b83bd1.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "Fermente Dana Kangal & Parmak Sucuk Çeşitleri",
+      "brand": "POLONEZ",
+      "quantity_text": "kg",
+      "price_minor": 99990,
+      "old_price_minor": null,
+      "image": "media/ocr/ede6fb79652489161571eecc480b7019.webp",
+      "page_index": 1,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "weight"
+    },
+    {
+      "name": "Dilimli Füme Dil",
+      "brand": "KAYTÜRK",
+      "quantity_text": "100 g",
+      "price_minor": 29990,
+      "old_price_minor": null,
+      "image": "media/ocr/7fd6d13c4af15161eee01992b2efc546.webp",
+      "page_index": 1,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "PİZZA TABANI",
+      "brand": "METRO Chef",
+      "quantity_text": "27 cm",
+      "price_minor": 20490,
+      "old_price_minor": null,
+      "image": "media/ocr/96d5b3e1e87a7e8a2d66d9f319b1fce1.webp",
+      "page_index": 1,
+      "source_url": null,
+      "source": "ocr"
+    },
+    {
+      "name": "MAKARON",
+      "brand": "RIOBA",
+      "quantity_text": "24'lü",
+      "price_minor": 52489,
+      "old_price_minor": null,
+      "image": "media/ocr/2a691cdc4c564e3b77892bc9135c2268.webp",
+      "page_index": 1,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "brochure_id": "a101-2026-12-24-tazenin-yildizlari",
+  "currency": "TRY",
+  "products": [
+    {
+      "name": "Mudurnu 15'li Yumurta",
+      "brand": "Mudurnu",
+      "quantity_text": "15'li",
+      "price_minor": 8500,
+      "old_price_minor": 10900,
+      "image": "media/ocr/48051aa91142ffc49f0afdc4c3ee96b2.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "Mudurnu Poşetli Bütün Piliç",
+      "brand": "Mudurnu",
+      "quantity_text": null,
+      "price_minor": 10900,
+      "old_price_minor": 13500,
+      "image": "media/ocr/cd09f1b792d4b59fbd933d353a94202f.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "weight"
+    },
+    {
+      "name": "Mudurnu Piliç Baget",
+      "brand": "Mudurnu",
+      "quantity_text": null,
+      "price_minor": 13500,
+      "old_price_minor": 16000,
+      "image": "media/ocr/b5efc24417eacb6ff547da5f50723fc0.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "weight"
+    },
+    {
+      "name": "Kombinet Dana Kıyma 400 g",
+      "brand": "Kombinet",
+      "quantity_text": "400 g",
+      "price_minor": 23900,
+      "old_price_minor": 33000,
+      "image": "media/ocr/0e4cb54d3b57c739106bed28aaa1f7e2.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "Kombinet Dana Kuşbaşı 400 g",
+      "brand": "Kombinet",
+      "quantity_text": "400 g",
+      "price_minor": 29900,
+      "old_price_minor": 35000,
+      "image": "media/ocr/e8ea6d3f43d757a42f2d209e91447b23.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "Baştacı Dana Döner 250 g",
+      "brand": "Baştacı",
+      "quantity_text": "250 g",
+      "price_minor": 17500,
+      "old_price_minor": 20500,
+      "image": "media/ocr/4799cc0584f14eb8592b7db14c363eca.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "Ayva",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 5950,
+      "old_price_minor": 7950,
+      "image": "media/ocr/3c2bdb90c7458c90201f151c3854bfdd.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "weight"
+    },
+    {
+      "name": "İthal Muz",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 10950,
+      "old_price_minor": 12490,
+      "image": "media/ocr/7f3ed2e803670ebc899bc019bf1a91a7.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "weight"
+    },
+    {
+      "name": "Mandalina",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 2950,
+      "old_price_minor": 3590,
+      "image": "media/ocr/0abc2051a00f6cfc6b3813dfeea24f0a.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "weight"
+    },
+    {
+      "name": "Starking Elma",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 5950,
+      "old_price_minor": 6950,
+      "image": "media/ocr/3e0d20193939bf93e885ad4a9231fe0f.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "weight"
+    },
+    {
+      "name": "Deveci Armut",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 5950,
+      "old_price_minor": 6950,
+      "image": "media/ocr/a83a754c1e4c1ec586e6e07ad2d53f35.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "weight"
+    },
+    {
+      "name": "Kestane",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 27590,
+      "old_price_minor": 32590,
+      "image": "media/ocr/266819bdd38827a1137026ee5790aace.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "weight"
+    }
+  ]
+}

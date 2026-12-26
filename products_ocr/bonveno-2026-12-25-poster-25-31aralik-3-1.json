@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "brochure_id": "bonveno-2026-12-25-poster-25-31aralik-3-1",
+  "currency": "TRY",
+  "products": [
+    {
+      "name": "Finike Portakal",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 3990,
+      "old_price_minor": 4990,
+      "image": "media/ocr/719d2e0fcef94584798e42296f4029bb.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "weight"
+    },
+    {
+      "name": "Kırmızı Elma",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 6990,
+      "old_price_minor": 9990,
+      "image": "media/ocr/0c09b8ee47bc9c38e2084718c6edb9ef.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "weight"
+    },
+    {
+      "name": "Dört Mevsim Salata",
+      "brand": "Eurofresh",
+      "quantity_text": "250 g'lık pakette",
+      "price_minor": 6990,
+      "old_price_minor": 7990,
+      "image": "media/ocr/66012b97ebe03860c0ce678a7d969eb1.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "Dana Köftelik Kıyma",
+      "brand": "Bonet",
+      "quantity_text": "500 g'lık pakette",
+      "price_minor": 35990,
+      "old_price_minor": 38990,
+      "image": "media/ocr/8046c5a3a7958c31fffc1a56f164285e.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "Piliç Izgara Tava",
+      "brand": "Keskinoğlu",
+      "quantity_text": null,
+      "price_minor": 34990,
+      "old_price_minor": 37990,
+      "image": "media/ocr/d054b26333a4b7b61fa4098e3a44cbc3.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "weight"
+    }
+  ]
+}

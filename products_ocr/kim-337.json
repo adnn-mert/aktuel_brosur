@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "brochure_id": "kim-337",
+  "currency": "TRY",
+  "products": [
+    {
+      "name": "Kulplu Termos 1,5 Litre",
+      "brand": "Cooker",
+      "quantity_text": "1,5 Litre",
+      "price_minor": 129999,
+      "old_price_minor": 135000,
+      "image": "media/ocr/3eb9e915a7cc334f5290d14783fd1fb1.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr"
+    },
+    {
+      "name": "Halı Çşt. 120x180 cm",
+      "brand": "Dinarsu",
+      "quantity_text": "120x180 cm",
+      "price_minor": 99999,
+      "old_price_minor": 150000,
+      "image": "media/ocr/c7615270b52b4b7648c4a93b429d862f.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr"
+    },
+    {
+      "name": "Çift Taraflı Balık Tavası 32 cm.",
+      "brand": "Papilla",
+      "quantity_text": "32 cm",
+      "price_minor": 69999,
+      "old_price_minor": 80000,
+      "image": "media/ocr/f4d168394cdb7d2981d9058ee2fa190e.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr"
+    },
+    {
+      "name": "Yuvarlak & Kare Optik Desen P. Kabı 2'li",
+      "brand": "Masterchef",
+      "quantity_text": "2'li",
+      "price_minor": 29999,
+      "old_price_minor": 40000,
+      "image": "media/ocr/70b975067ea8ccdf5ebd3775f3fa5fec.webp",
+      "page_index": 1,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "Karıştırma Kabı Seti",
+      "brand": "Masterchef",
+      "quantity_text": null,
+      "price_minor": 49999,
+      "old_price_minor": 70000,
+      "image": "media/ocr/2dc0bfe850c7cc595d62d2c54580db1f.webp",
+      "page_index": 1,
+      "source_url": null,
+      "source": "ocr"
+    },
+    {
+      "name": "3'lü Blister Ampul",
+      "brand": "Elitled",
+      "quantity_text": "3'lü",
+      "price_minor": 9999,
+      "old_price_minor": 14000,
+      "image": "media/ocr/1d356585aeab41280d07bb72b8d57498.webp",
+      "page_index": 1,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "Kadife 2'li Banyo Seti 60x100-50x80",
+      "brand": "Image Home",
+      "quantity_text": "2'li, 60x100-50x80",
+      "price_minor": 29999,
+      "old_price_minor": 40000,
+      "image": "media/ocr/4f3a9f08e4322860ba5a24cee3f592db.webp",
+      "page_index": 1,
+      "source_url": null,
+      "source": "ocr"
+    },
+    {
+      "name": "Kılıflı Sıcak Su Torbası",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 9999,
+      "old_price_minor": 13000,
+      "image": "media/ocr/d53fc35f937f5c95ec61913b5cac829b.webp",
+      "page_index": 1,
+      "source_url": null,
+      "source": "ocr"
+    },
+    {
+      "name": "Kalem Pil Çinko Karbon Shrink 20'li AA & AAA",
+      "brand": "Kodak",
+      "quantity_text": "20'li",
+      "price_minor": 19999,
+      "old_price_minor": 30000,
+      "image": "media/ocr/0f60ddd78d40a2b62c99228bcd22650b.webp",
+      "page_index": 1,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "Oyuncak Asker Set",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 24999,
+      "old_price_minor": 40000,
+      "image": "media/ocr/de8199d8758d7964d90db313d1df3100.webp",
+      "page_index": 1,
+      "source_url": null,
+      "source": "ocr"
+    },
+    {
+      "name": "Oyuncak Askeri Araç Pilli",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 39999,
+      "old_price_minor": 50000,
+      "image": "media/ocr/1edb731a63564ef270f06c53c54fb32b.webp",
+      "page_index": 1,
+      "source_url": null,
+      "source": "ocr"
+    },
+    {
+      "name": "Oyuncak Ataletli Tarım Traktörü",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 24999,
+      "old_price_minor": 40000,
+      "image": "media/ocr/1841f03bcc7d75babc2655ec04ea5fdb.webp",
+      "page_index": 1,
+      "source_url": null,
+      "source": "ocr"
+    },
+    {
+      "name": "Oyuncak Polis Aracı Pilli",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 39999,
+      "old_price_minor": 50000,
+      "image": "media/ocr/6f01db3c2449332e31c5d7c6d7270144.webp",
+      "page_index": 1,
+      "source_url": null,
+      "source": "ocr"
+    }
+  ]
+}

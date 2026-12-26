@@ -1,0 +1,1357 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-26T13:37:18Z",
+  "model": "gemini-4-hydrogen",
+  "thinking_level": "LOW",
+  "usage": {
+    "quota_day": "2026-12-26",
+    "attempts": 5
+  },
+  "brochures": {
+    "a101-2026-12-24-a101-pati": {
+      "fingerprint": "93fac316e54eee8d9e4e9df175d9dd386c4828dad4251d586c82bde91d5d07f5",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-24",
+        "valid_to": "2026-12-24"
+      },
+      "reading": {
+        "products_url": "products_ocr/a101-2026-12-24-a101-pati.json",
+        "product_count": 4,
+        "read_at": "2026-12-23T21:35:05Z",
+        "reader": "manual",
+        "model": "Gemini Helium (Antigravity), checked against GPT-6.3 Astra",
+        "thinking_level": null,
+        "prompt_version": "pages-v8",
+        "requests": 0
+      },
+      "last_attempt_at": "2026-12-23T21:53:04Z"
+    },
+    "a101-2026-12-24-aldin-aldin": {
+      "fingerprint": "b1dbd072b2dd639a96b47cadd215b9d94e4a259d012d4e19569981d27c556922",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-24",
+        "valid_to": "2026-12-24"
+      },
+      "reading": {
+        "products_url": "products_ocr/a101-2026-12-24-aldin-aldin.json",
+        "product_count": 253,
+        "read_at": "2026-12-23T21:35:05Z",
+        "reader": "manual",
+        "model": "Gemini Helium (Antigravity), checked against GPT-6.3 Astra",
+        "thinking_level": null,
+        "prompt_version": "pages-v8",
+        "requests": 0
+      },
+      "last_attempt_at": "2026-12-23T21:53:04Z"
+    },
+    "a101-2026-12-24-aldin-aldin-ekstra": {
+      "fingerprint": "6cc49645e5c9eef43d36b1e6f9039b02f782fadd386a7f6fc7ace027b29543e7",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-24",
+        "valid_to": "2026-12-24"
+      },
+      "reading": {
+        "products_url": "products_ocr/a101-2026-12-24-aldin-aldin-ekstra.json",
+        "product_count": 115,
+        "read_at": "2026-12-23T21:35:05Z",
+        "reader": "manual",
+        "model": "Gemini Helium (Antigravity), checked against GPT-6.3 Astra",
+        "thinking_level": null,
+        "prompt_version": "pages-v8",
+        "requests": 0
+      },
+      "last_attempt_at": "2026-12-23T21:53:04Z"
+    },
+    "a101-2026-12-24-tazenin-yildizlari": {
+      "fingerprint": "2305e63fdf6d96a0616633a39ad51c64d411f6125408b9cab868abb75f4f87b4",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-24",
+        "valid_to": "2026-12-27"
+      },
+      "reading": {
+        "products_url": "products_ocr/a101-2026-12-24-tazenin-yildizlari.json",
+        "product_count": 12,
+        "read_at": "2026-12-23T21:35:05Z",
+        "reader": "manual",
+        "model": "Gemini Helium (Antigravity), checked against GPT-6.3 Astra",
+        "thinking_level": null,
+        "prompt_version": "pages-v8",
+        "requests": 0
+      },
+      "last_attempt_at": "2026-12-23T21:53:04Z"
+    },
+    "a101-2026-12-24-tazenin-yildizlari-yilbasina-kadar": {
+      "fingerprint": "4e65256a48a073828ad464e8545a33180b1c3996df0e24aebdc4f48144d3ad16",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-24",
+        "valid_to": "2027-01-03"
+      },
+      "reading": {
+        "products_url": "products_ocr/a101-2026-12-24-tazenin-yildizlari-yilbasina-kadar.json",
+        "product_count": 24,
+        "read_at": "2026-12-23T21:35:05Z",
+        "reader": "manual",
+        "model": "Gemini Helium (Antigravity), checked against GPT-6.3 Astra",
+        "thinking_level": null,
+        "prompt_version": "pages-v8",
+        "requests": 0
+      },
+      "last_attempt_at": "2026-12-23T21:53:04Z"
+    },
+    "bauhaus-2026-11-28-bauhaus-dergisi": {
+      "fingerprint": "a4a02ca06746319cc2d0721e3382f3422b3c1a19636274271b1b1475bd03213e",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-11-28",
+        "valid_to": "2027-01-01"
+      },
+      "reading": {
+        "products_url": "products_ocr/bauhaus-2026-11-28-bauhaus-dergisi.json",
+        "product_count": 226,
+        "read_at": "2026-12-23T21:35:05Z",
+        "reader": "manual",
+        "model": "Gemini Helium (Antigravity), checked against the PDF text",
+        "thinking_level": null,
+        "prompt_version": "pages-v8",
+        "requests": 0
+      },
+      "last_attempt_at": "2026-12-23T21:53:04Z"
+    },
+    "bizim-2026-12-09-2026-12-15": {
+      "fingerprint": "b45e843157ea2c2501ccb37f7b0359abe0a9ea5b306bcc99a20e1504396cb139",
+      "failed_attempts": 0,
+      "reading": {
+        "products_url": "products_ocr/bizim-2026-12-09-2026-12-15.json",
+        "product_count": 82,
+        "read_at": "2026-12-13T17:49:03Z",
+        "model": "gemini-3.8-flash",
+        "thinking_level": "LOW",
+        "prompt_version": "pages-b1",
+        "requests": 2
+      },
+      "last_attempt_at": "2026-12-13T17:49:03Z"
+    },
+    "bizim-2026-12-16-2027-01-05": {
+      "fingerprint": "c36bee46131fa6001758bca44ed4e7dd281af09fbde861273902997f146e208f",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-16",
+        "valid_to": "2027-01-05"
+      },
+      "reading": {
+        "products_url": "products_ocr/bizim-2026-12-16-2027-01-05.json",
+        "product_count": 132,
+        "read_at": "2026-12-22T18:10:28Z",
+        "reader": "manual",
+        "model": "gemini-helium, Antigravity",
+        "thinking_level": null,
+        "prompt_version": "pages-v7",
+        "requests": 0
+      },
+      "last_attempt_at": "2026-12-22T18:15:06Z"
+    },
+    "bonveno-2026-12-11-poster-11-17aralik-1": {
+      "fingerprint": "570c103585390dd3c3ee20b6b6b479c0334bcfc8f6785eaf8ab143f78fee841d",
+      "failed_attempts": 0,
+      "reading": {
+        "products_url": "products_ocr/bonveno-2026-12-11-poster-11-17aralik-1.json",
+        "product_count": 5,
+        "read_at": "2026-12-13T20:35:01Z",
+        "model": "gemini-4-hydrogen",
+        "thinking_level": "LOW",
+        "prompt_version": "pages-b1",
+        "requests": 1
+      },
+      "last_attempt_at": "2026-12-13T20:35:01Z"
+    },
+    "bonveno-2026-12-18-poster-18-24aralik-1-1": {
+      "fingerprint": "f61b44f72b3eac4f47d789756cce4dbef739509816ef26bffbba5f2064758cca",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-18",
+        "valid_to": "2026-12-24"
+      },
+      "reading": {
+        "products_url": "products_ocr/bonveno-2026-12-18-poster-18-24aralik-1-1.json",
+        "product_count": 5,
+        "read_at": "2026-12-18T02:22:28Z",
+        "model": "gemini-4-hydrogen",
+        "thinking_level": "LOW",
+        "prompt_version": "pages-v7",
+        "requests": 1
+      },
+      "last_attempt_at": "2026-12-18T02:22:28Z"
+    },
+    "bonveno-2026-12-25-poster-25-31aralik-3-1": {
+      "fingerprint": "3920041315559f1883e54bc22cb2fbe44be03219e132f0291c936fe368420343",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-25",
+        "valid_to": "2026-12-31"
+      },
+      "reading": {
+        "products_url": "products_ocr/bonveno-2026-12-25-poster-25-31aralik-3-1.json",
+        "product_count": 5,
+        "read_at": "2026-12-25T08:36:49Z",
+        "model": "gemini-4-hydrogen",
+        "thinking_level": "LOW",
+        "prompt_version": "pages-v8",
+        "requests": 1
+      },
+      "last_attempt_at": "2026-12-25T08:36:49Z"
+    },
+    "cagdas-2026-12-21-2026-12-27": {
+      "fingerprint": "fc8cb5ef140c60503d50a492398fd3b30583d3ffca7958ed0289581ee7d05833",
+      "failed_attempts": 0,
+      "reading": {
+        "products_url": "products_ocr/cagdas-2026-12-21-2026-12-27.json",
+        "product_count": 15,
+        "read_at": "2026-12-23T22:45:35Z",
+        "reader": "manual",
+        "model": "gemini-helium, Antigravity subagent",
+        "thinking_level": null,
+        "prompt_version": "pages-v8",
+        "requests": 0
+      },
+      "last_attempt_at": "2026-12-23T23:05:35Z"
+    },
+    "cagri-1798007471052-6680-cagri-insert-web-pdf": {
+      "fingerprint": "b34dec918c5bb6a884d7b3257b80f1234807c9dfcbcda1ddb66b04d471e7d710",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-25",
+        "valid_to": "2027-01-04"
+      },
+      "reading": {
+        "products_url": "products_ocr/cagri-1798007471052-6680-cagri-insert-web-pdf.json",
+        "product_count": 274,
+        "read_at": "2026-12-23T14:27:12Z",
+        "reader": "manual",
+        "model": "Gemini Helium low, Antigravity",
+        "thinking_level": null,
+        "prompt_version": "pages-v8",
+        "requests": 0
+      },
+      "last_attempt_at": "2026-12-23T15:14:57Z"
+    },
+    "cagri-1798031196694-8090-manav1-3-pdf": {
+      "fingerprint": "6b201a0126129ee5162750dd91b535594ee253aaf2476e6778d767229a6cf08b",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-24",
+        "valid_to": "2026-12-27"
+      },
+      "reading": {
+        "products_url": "products_ocr/cagri-1798031196694-8090-manav1-3-pdf.json",
+        "product_count": 27,
+        "read_at": "2026-12-24T08:37:23Z",
+        "model": "gemini-4-hydrogen",
+        "thinking_level": "LOW",
+        "prompt_version": "pages-v8",
+        "requests": 1
+      },
+      "last_attempt_at": "2026-12-24T08:37:23Z"
+    },
+    "carrefoursa-2026-12-01-gurme-katalogu": {
+      "fingerprint": "449241f7b334ddf862ad08c52ef15f39bc0091f8367f6875ff9caa6d5d1bb128",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-01",
+        "valid_to": "2026-12-31"
+      },
+      "reading": {
+        "products_url": "products_ocr/carrefoursa-2026-12-01-gurme-katalogu.json",
+        "product_count": 26,
+        "read_at": "2026-12-23T21:35:05Z",
+        "reader": "manual",
+        "model": "Gemini Helium (Antigravity), checked against the PDF text",
+        "thinking_level": null,
+        "prompt_version": "pages-v8",
+        "requests": 0
+      },
+      "last_attempt_at": "2026-12-23T21:53:04Z"
+    },
+    "carrefoursa-2026-12-17-carrefoursa-katalogu": {
+      "fingerprint": "a928e9b1f7ca3d2985e778ae75674645c66df1edb013b185ef9dea406248ea33",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-17",
+        "valid_to": "2027-01-04"
+      },
+      "reading": {
+        "products_url": "products_ocr/carrefoursa-2026-12-17-carrefoursa-katalogu.json",
+        "product_count": 227,
+        "read_at": "2026-12-23T21:35:05Z",
+        "reader": "manual",
+        "model": "Gemini Helium (Antigravity), checked against the PDF text",
+        "thinking_level": null,
+        "prompt_version": "pages-v8",
+        "requests": 0
+      },
+      "last_attempt_at": "2026-12-23T21:53:04Z"
+    },
+    "carrefoursa-2026-12-17-yilbasi-katalogu": {
+      "fingerprint": "032682f0b1e678d722981f2b4605491cbc331f89904c9fefb00a4de20534b179",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-17",
+        "valid_to": "2027-01-04"
+      },
+      "reading": {
+        "products_url": "products_ocr/carrefoursa-2026-12-17-yilbasi-katalogu.json",
+        "product_count": 167,
+        "read_at": "2026-12-23T21:35:05Z",
+        "reader": "manual",
+        "model": "Gemini Helium (Antigravity), checked against the PDF text",
+        "thinking_level": null,
+        "prompt_version": "pages-v8",
+        "requests": 0
+      },
+      "last_attempt_at": "2026-12-23T21:53:04Z"
+    },
+    "eveshop-2026-12-04-eve-yeni-yil-katalogu": {
+      "fingerprint": "cc76d574e252dae7a7bfeffd15b6fa3b5ac9260397303e9b166cc75a91b7d7d0",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-04",
+        "valid_to": "2027-01-04"
+      },
+      "reading": {
+        "products_url": "products_ocr/eveshop-2026-12-04-eve-yeni-yil-katalogu.json",
+        "product_count": 36,
+        "read_at": "2026-12-23T21:48:56Z",
+        "reader": "manual",
+        "model": "Gemini Helium (Antigravity), checked against GPT-6.3 Astra",
+        "thinking_level": null,
+        "prompt_version": "pages-v8",
+        "requests": 0
+      },
+      "last_attempt_at": "2026-12-23T21:53:04Z"
+    },
+    "gratis-2026-12-03-gratis-aralik-katalogu": {
+      "fingerprint": "ff1feae3ede4f5227b8bac920780f728a46926e9f75b49db5fbfd81cd9629de0",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-03",
+        "valid_to": "2026-12-30"
+      },
+      "reading": {
+        "products_url": "products_ocr/gratis-2026-12-03-gratis-aralik-katalogu.json",
+        "product_count": 95,
+        "read_at": "2026-12-23T21:35:05Z",
+        "reader": "manual",
+        "model": "Gemini Helium (Antigravity), checked against GPT-6.3 Astra",
+        "thinking_level": null,
+        "prompt_version": "pages-v8",
+        "requests": 0
+      },
+      "last_attempt_at": "2026-12-23T21:53:04Z"
+    },
+    "gurmar-2026-12-16-2026-12-31": {
+      "fingerprint": "7cb3ac6183ac08b9d109784756c482c486fb68749fbb37f7bad030f2948a253b",
+      "failed_attempts": 0,
+      "reading": {
+        "products_url": "products_ocr/gurmar-2026-12-16-2026-12-31.json",
+        "product_count": 215,
+        "read_at": "2026-12-23T22:47:55Z",
+        "reader": "manual",
+        "model": "gemini-helium, Antigravity subagent",
+        "thinking_level": null,
+        "prompt_version": "pages-v8",
+        "requests": 0
+      },
+      "last_attempt_at": "2026-12-23T23:05:35Z"
+    },
+    "hakmar-2026-11-24-24-29-kasim": {
+      "fingerprint": "9d5e5e4f2ee8f7bd7e138628f098f5f69cbf8b238e86e9564aec40f8561c696d",
+      "failed_attempts": 0,
+      "reading": {
+        "products_url": "products_ocr/hakmar-2026-11-24-24-29-kasim.json",
+        "product_count": 32,
+        "read_at": "2026-11-27T23:27:22Z",
+        "model": "gemini-3.8-flash",
+        "thinking_level": "LOW",
+        "prompt_version": "pages-b1",
+        "requests": 2
+      },
+      "last_attempt_at": "2026-11-27T23:27:22Z"
+    },
+    "hakmar-2026-12-01-1-16-aralik": {
+      "fingerprint": "ffc5127f9c1922bdc4689b523202ce22ff7d8d9bb47b2af01a091ab89a48dd6a",
+      "failed_attempts": 0,
+      "reading": {
+        "products_url": "products_ocr/hakmar-2026-12-01-1-16-aralik.json",
+        "product_count": 102,
+        "read_at": "2026-12-04T08:45:23Z",
+        "model": "gemini-3.8-flash",
+        "thinking_level": "LOW",
+        "prompt_version": "pages-b1",
+        "requests": 1
+      },
+      "last_attempt_at": "2026-12-04T08:45:23Z"
+    },
+    "hakmar-2026-12-04-4-6-aralik": {
+      "fingerprint": "0f73f67afa7799c29a76e49b05e1ebc061a112439b7b2f8bdb48ed9766ed7595",
+      "failed_attempts": 0,
+      "reading": {
+        "products_url": "products_ocr/hakmar-2026-12-04-4-6-aralik.json",
+        "product_count": 9,
+        "read_at": "2026-12-05T11:53:13Z",
+        "model": "gemini-3.8-flash",
+        "thinking_level": "LOW",
+        "prompt_version": "pages-b1",
+        "requests": 1
+      },
+      "last_attempt_at": "2026-12-05T11:53:13Z"
+    },
+    "hakmar-2026-12-08-8-aralik-4-ocak": {
+      "fingerprint": "4ac3befdb3ee4ac20bb8616f22ec685d93f5198d56d782fcffecc68195fb3657",
+      "failed_attempts": 0,
+      "reading": {
+        "products_url": "products_ocr/hakmar-2026-12-08-8-aralik-4-ocak.json",
+        "product_count": 53,
+        "read_at": "2026-12-12T04:14:24Z",
+        "model": "gemini-4-hydrogen",
+        "thinking_level": "LOW",
+        "prompt_version": "pages-b1",
+        "requests": 1
+      },
+      "last_attempt_at": "2026-12-12T04:14:24Z"
+    },
+    "hakmar-2026-12-11-11-13-aralik": {
+      "fingerprint": "8d69f5b2a64f28cd98f647920a6a48af325c1bfc151ddbd84166ecd558d5d348",
+      "failed_attempts": 0,
+      "reading": {
+        "products_url": "products_ocr/hakmar-2026-12-11-11-13-aralik.json",
+        "product_count": 9,
+        "read_at": "2026-12-12T04:14:24Z",
+        "model": "gemini-4-hydrogen",
+        "thinking_level": "LOW",
+        "prompt_version": "pages-b1",
+        "requests": 1
+      },
+      "last_attempt_at": "2026-12-12T04:14:24Z"
+    },
+    "hakmar-2026-12-17-17-aralik-3-ocak": {
+      "fingerprint": "fdb54871e4bb7c6977edb4d41fbda4c1b9bb563995483f5c109787c2f6879006",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-17",
+        "valid_to": "2027-01-03"
+      },
+      "reading": {
+        "products_url": "products_ocr/hakmar-2026-12-17-17-aralik-3-ocak.json",
+        "product_count": 172,
+        "read_at": "2026-12-16T20:19:59Z",
+        "model": "gemini-4-hydrogen",
+        "thinking_level": "LOW",
+        "prompt_version": "pages-v6",
+        "requests": 2
+      },
+      "last_attempt_at": "2026-12-16T20:19:59Z"
+    },
+    "hakmar-2026-12-18-18-20-aralik": {
+      "fingerprint": "8881dd822a91381788718edf85da8ad82883838c6393fe7ec91bbf92fa83aba7",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-18",
+        "valid_to": "2026-12-20"
+      },
+      "reading": {
+        "products_url": "products_ocr/hakmar-2026-12-18-18-20-aralik.json",
+        "product_count": 8,
+        "read_at": "2026-12-17T17:15:21Z",
+        "model": "gemini-4-hydrogen",
+        "thinking_level": "LOW",
+        "prompt_version": "pages-v7",
+        "requests": 1
+      },
+      "last_attempt_at": "2026-12-17T17:15:21Z"
+    },
+    "hakmar-2026-12-25-25-27-aralik": {
+      "fingerprint": "4bbdc2d95743d2207c00c7081ad789b5acf26d26a7590d8ab709e6bfe1af8806",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-25",
+        "valid_to": "2026-12-27"
+      },
+      "reading": {
+        "products_url": "products_ocr/hakmar-2026-12-25-25-27-aralik.json",
+        "product_count": 8,
+        "read_at": "2026-12-25T08:36:49Z",
+        "model": "gemini-4-hydrogen",
+        "thinking_level": "LOW",
+        "prompt_version": "pages-v8",
+        "requests": 1
+      },
+      "last_attempt_at": "2026-12-25T08:36:49Z"
+    },
+    "hakmarexpress-355": {
+      "fingerprint": "ec0d250245a9076429c849e9b999edc62982f8f03a77ebd257b967b898eaa660",
+      "failed_attempts": 0,
+      "reading": {
+        "products_url": "products_ocr/hakmarexpress-355.json",
+        "product_count": 56,
+        "read_at": "2026-12-23T00:51:32Z",
+        "reader": "manual",
+        "model": "Gemini Helium low, Antigravity",
+        "thinking_level": null,
+        "prompt_version": "pages-v8",
+        "requests": 0
+      },
+      "last_attempt_at": "2026-12-23T01:01:07Z"
+    },
+    "hakmarexpress-358": {
+      "fingerprint": "8a433d0d2bc4f8ee047b7e34fb389277f5ba78f5f1383af036ebe266960e814c",
+      "failed_attempts": 0,
+      "reading": {
+        "products_url": "products_ocr/hakmarexpress-358.json",
+        "product_count": 30,
+        "read_at": "2026-12-23T00:51:32Z",
+        "reader": "manual",
+        "model": "Gemini Helium low, Antigravity",
+        "thinking_level": null,
+        "prompt_version": "pages-v8",
+        "requests": 0
+      },
+      "last_attempt_at": "2026-12-23T01:01:07Z"
+    },
+    "hakmarexpress-359": {
+      "fingerprint": "9fb71304b57e07574dff048a7a14b9d5567f03d1ed4b4c805443fbdc77615fcf",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-15",
+        "valid_to": "2026-12-28"
+      },
+      "reading": {
+        "products_url": "products_ocr/hakmarexpress-359.json",
+        "product_count": 82,
+        "read_at": "2026-12-23T00:52:49Z",
+        "model": "gemini-4-hydrogen",
+        "thinking_level": "LOW",
+        "prompt_version": "pages-v8",
+        "requests": 1
+      },
+      "last_attempt_at": "2026-12-23T00:52:49Z"
+    },
+    "hakmarexpress-361": {
+      "fingerprint": "b3adcbc51eacba931a8b45d46493c3bc961b75af080cd3e21d5fbf8936a46dd0",
+      "failed_attempts": 0,
+      "reading": {
+        "products_url": "products_ocr/hakmarexpress-361.json",
+        "product_count": 33,
+        "read_at": "2026-12-23T00:51:32Z",
+        "reader": "manual",
+        "model": "Gemini Helium low, Antigravity",
+        "thinking_level": null,
+        "prompt_version": "pages-v8",
+        "requests": 0
+      },
+      "last_attempt_at": "2026-12-23T01:01:07Z"
+    },
+    "hakmarexpress-362": {
+      "fingerprint": "5b4ed56908e70e55709e806cfc7d3aea941b49e776d252e96e9ba21cdabc04ae",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-22",
+        "valid_to": "2027-01-04"
+      },
+      "reading": {
+        "products_url": "products_ocr/hakmarexpress-362.json",
+        "product_count": 34,
+        "read_at": "2026-12-23T00:51:32Z",
+        "reader": "manual",
+        "model": "Gemini Helium low, Antigravity",
+        "thinking_level": null,
+        "prompt_version": "pages-v8",
+        "requests": 0
+      },
+      "last_attempt_at": "2026-12-23T01:01:07Z"
+    },
+    "hakmarexpress-363": {
+      "fingerprint": "2c94ffdf96394e4170ff7270a749614c2827d598a57a7713bf82b4dc7911b309",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-22",
+        "valid_to": "2026-12-28"
+      },
+      "reading": {
+        "products_url": "products_ocr/hakmarexpress-363.json",
+        "product_count": 20,
+        "read_at": "2026-12-23T00:52:49Z",
+        "model": "gemini-4-hydrogen",
+        "thinking_level": "LOW",
+        "prompt_version": "pages-v8",
+        "requests": 1
+      },
+      "last_attempt_at": "2026-12-23T00:52:49Z"
+    },
+    "hakmarexpress-364": {
+      "fingerprint": "324c410d45e8b505dec7e8c464aac833aaa5bc7785a8329b8ee9314215c0d01b",
+      "failed_attempts": 0,
+      "reading": {
+        "products_url": "products_ocr/hakmarexpress-364.json",
+        "product_count": 33,
+        "read_at": "2026-12-23T00:51:32Z",
+        "reader": "manual",
+        "model": "Gemini Helium low, Antigravity",
+        "thinking_level": null,
+        "prompt_version": "pages-v8",
+        "requests": 0
+      },
+      "last_attempt_at": "2026-12-23T01:01:07Z"
+    },
+    "happycenter-2026-12-23": {
+      "fingerprint": "e34e20ea8df20ab2f43e786502c4c553089d9c79f8c8c5e1de4514a8f8499db3",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-23",
+        "valid_to": "2026-12-31"
+      },
+      "reading": {
+        "products_url": "products_ocr/happycenter-2026-12-23.json",
+        "product_count": 141,
+        "read_at": "2026-12-25T08:36:49Z",
+        "model": "gemini-4-hydrogen",
+        "thinking_level": "LOW",
+        "prompt_version": "pages-v8",
+        "requests": 1
+      },
+      "last_attempt_at": "2026-12-25T08:36:49Z"
+    },
+    "kim-337": {
+      "fingerprint": "05f149c417d600ac2921bb8cfec3c09ebc64f038d8fde469e626fa7e873dddb0",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-11-05",
+        "valid_to": "2026-12-31"
+      },
+      "reading": {
+        "products_url": "products_ocr/kim-337.json",
+        "product_count": 13,
+        "read_at": "2026-12-23T00:51:32Z",
+        "reader": "manual",
+        "model": "Gemini Helium low, Antigravity",
+        "thinking_level": null,
+        "prompt_version": "pages-v8",
+        "requests": 0
+      },
+      "last_attempt_at": "2026-12-23T01:01:07Z"
+    },
+    "kim-355": {
+      "fingerprint": "b423a89ec28fb7ebb745ff8ad4ca43e83fe13b5d41ef90d88ee1bc3376ffebb6",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-23",
+        "valid_to": "2027-01-03"
+      },
+      "reading": {
+        "products_url": "products_ocr/kim-355.json",
+        "product_count": 93,
+        "read_at": "2026-12-23T00:51:32Z",
+        "reader": "manual",
+        "model": "Gemini Helium low, Antigravity",
+        "thinking_level": null,
+        "prompt_version": "pages-v8",
+        "requests": 0
+      },
+      "last_attempt_at": "2026-12-23T01:01:07Z"
+    },
+    "kim-356": {
+      "fingerprint": "be1ff0268f590a9b076e4d44416db693a09590b6e59dc5443820684409f91077",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-23",
+        "valid_to": "2027-01-03"
+      },
+      "reading": {
+        "products_url": "products_ocr/kim-356.json",
+        "product_count": 95,
+        "read_at": "2026-12-23T00:51:32Z",
+        "reader": "manual",
+        "model": "Gemini Helium low, Antigravity",
+        "thinking_level": null,
+        "prompt_version": "pages-v8",
+        "requests": 0
+      },
+      "last_attempt_at": "2026-12-23T01:01:07Z"
+    },
+    "kim-357": {
+      "fingerprint": "d6b8cbf27a19d7cc9bd4390d3bae38b50bcda4d4fdbf288706c8a80a09103127",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-26",
+        "valid_to": "2026-12-31"
+      },
+      "reading": {
+        "products_url": "products_ocr/kim-357.json",
+        "product_count": 32,
+        "read_at": "2026-12-26T08:37:19Z",
+        "model": "gemini-4-hydrogen",
+        "thinking_level": "LOW",
+        "prompt_version": "pages-v8",
+        "requests": 1
+      },
+      "last_attempt_at": "2026-12-26T08:37:19Z"
+    },
+    "kim-358": {
+      "fingerprint": "5094a9702635175709f3a92487df651a938aa4c11009e79131fd9c0b1276c97e",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-26",
+        "valid_to": "2026-12-31"
+      },
+      "reading": {
+        "products_url": "products_ocr/kim-358.json",
+        "product_count": 31,
+        "read_at": "2026-12-26T08:37:19Z",
+        "model": "gemini-4-hydrogen",
+        "thinking_level": "LOW",
+        "prompt_version": "pages-v8",
+        "requests": 1
+      },
+      "last_attempt_at": "2026-12-26T08:37:19Z"
+    },
+    "macrocenter-mac-2026-1848-aralik-macrostyle-639317331230309371": {
+      "fingerprint": "7716141025a3d8fbf464c4473747eb7b79ade8e70469f7df894c068115de4e42",
+      "failed_attempts": 0,
+      "reading": {
+        "products_url": "products_ocr/macrocenter-mac-2026-1848-aralik-macrostyle-639317331230309371.json",
+        "product_count": 97,
+        "read_at": "2026-12-14T03:34:13Z",
+        "reader": "manual",
+        "model": "gemini-4-hydrogen, Antigravity (boxes added to the accepted reading)",
+        "thinking_level": null,
+        "prompt_version": "pages-v5",
+        "requests": 0
+      },
+      "last_attempt_at": "2026-12-14T03:45:00Z"
+    },
+    "metro-esnafin-avantaji-metro-3588136-cd94e92b": {
+      "fingerprint": "41f0411ed024d8c2bac49cb3447fddc55fdaaa4d62402a06dc2c897714cb53d9",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-01",
+        "valid_to": "2026-12-31"
+      },
+      "reading": {
+        "products_url": "products_ocr/metro-esnafin-avantaji-metro-3588136-cd94e92b.json",
+        "product_count": 108,
+        "read_at": "2026-12-14T04:24:58Z",
+        "reader": "manual",
+        "model": "gemini-4-hydrogen, Antigravity (manual reading)",
+        "thinking_level": null,
+        "prompt_version": "pages-v6",
+        "requests": 0
+      },
+      "last_attempt_at": "2026-12-14T04:34:32Z"
+    },
+    "metro-kozmetik-deterjan-2607340-0ef6e152": {
+      "fingerprint": "18dc7506cab91f08f0a5a5a77af0df54bce0f7400a9962959a499edbaba0e3a4",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-01",
+        "valid_to": "2026-12-31"
+      },
+      "reading": {
+        "products_url": "products_ocr/metro-kozmetik-deterjan-2607340-0ef6e152.json",
+        "product_count": 180,
+        "read_at": "2026-12-18T13:34:58Z",
+        "model": "gemini-3.8-flash+gemini-4-hydrogen",
+        "thinking_level": "LOW",
+        "prompt_version": "pages-v7",
+        "requests": 7
+      },
+      "last_attempt_at": "2026-12-18T13:34:58Z"
+    },
+    "metro-meze-katalogu-3616942-b69d4ded": {
+      "fingerprint": "ad0ef67072103a42aaa0c9928b32d529f016950e164693831dfabc95729af29d",
+      "failed_attempts": 3,
+      "last_error": "only 0 usable products, need 26",
+      "last_attempt_at": "2026-12-18T02:22:28Z"
+    },
+    "metro-mutfaginizin-temel-ihtiyaclari-2335753-23a3fa0e": {
+      "fingerprint": "262e3c9913c8ebd4cca97bea09bdb121ab5aeed46f5cb6aeda2dc9a644eac648",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-01",
+        "valid_to": "2026-12-31"
+      },
+      "reading": {
+        "products_url": "products_ocr/metro-mutfaginizin-temel-ihtiyaclari-2335753-23a3fa0e.json",
+        "product_count": 99,
+        "read_at": "2026-12-14T08:32:41Z",
+        "model": "gemini-4-hydrogen",
+        "thinking_level": "LOW",
+        "prompt_version": "pages-v6",
+        "requests": 1
+      },
+      "last_attempt_at": "2026-12-14T08:32:41Z"
+    },
+    "metro-profesyonel-mutfaklarin-haftalik-ihtiyaclari-2719513-95ec5107": {
+      "fingerprint": "b3d6eb044d0ca6309d1409e1ccb9a53f5993c838fa0cb07b78656dc5b5d3be68",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-23",
+        "valid_to": "2026-12-29"
+      },
+      "reading": {
+        "products_url": "products_ocr/metro-profesyonel-mutfaklarin-haftalik-ihtiyaclari-2719513-95ec5107.json",
+        "product_count": 43,
+        "read_at": "2026-12-24T08:37:23Z",
+        "model": "gemini-4-hydrogen",
+        "thinking_level": "LOW",
+        "prompt_version": "pages-v8",
+        "requests": 1
+      },
+      "last_attempt_at": "2026-12-24T08:37:23Z"
+    },
+    "metro-sizin-icin-secilen-markalar-3607660-6f68679e": {
+      "fingerprint": "1f09fe3154042f60deca3622aba5398b417f6ad5ba8a4079fe92d9a83a8ce59b",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-15",
+        "valid_to": "2026-12-25"
+      },
+      "reading": {
+        "products_url": "products_ocr/metro-sizin-icin-secilen-markalar-3607660-6f68679e.json",
+        "product_count": 113,
+        "read_at": "2026-12-25T17:51:59Z",
+        "model": "gemini-4-hydrogen",
+        "thinking_level": "LOW",
+        "prompt_version": "pages-v8",
+        "requests": 3
+      },
+      "last_attempt_at": "2026-12-25T17:51:59Z"
+    },
+    "metro-taze-urunler-3012940-6655b0c1": {
+      "fingerprint": "32e0da956203c583f27150e63337407314c4d6ed276c7ec853281f2945d910c3",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-23",
+        "valid_to": "2026-12-29"
+      },
+      "reading": {
+        "products_url": "products_ocr/metro-taze-urunler-3012940-6655b0c1.json",
+        "product_count": 22,
+        "read_at": "2026-12-22T13:34:49Z",
+        "model": "gemini-4-hydrogen",
+        "thinking_level": "LOW",
+        "prompt_version": "pages-v7",
+        "requests": 1
+      },
+      "last_attempt_at": "2026-12-22T13:34:49Z"
+    },
+    "metro-tazenin-yildizlari-3427950-ca21ca4a": {
+      "fingerprint": "6e15eda8a258616cedc385816caf5aec0401479c5733c22d7ec0dc460262956e",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-15",
+        "valid_to": "2026-12-28"
+      },
+      "reading": {
+        "products_url": "products_ocr/metro-tazenin-yildizlari-3427950-ca21ca4a.json",
+        "product_count": 8,
+        "read_at": "2026-12-15T11:49:43Z",
+        "reader": "manual",
+        "model": "gemini-4-hydrogen (medium), Antigravity",
+        "thinking_level": null,
+        "prompt_version": "pages-v6",
+        "requests": 0
+      },
+      "last_attempt_at": "2026-12-15T11:52:42Z"
+    },
+    "metro-yilbasi-dekorasyon-katalogu-2026-3543805-5d17f95e": {
+      "fingerprint": "79d820ec2b1e9ca6cda7cdff1312c09d46a7f55e9dcf49f1b03dc2ff2927ae7f",
+      "failed_attempts": 3,
+      "printed_dates": {
+        "valid_from": "2026-11-17",
+        "valid_to": "2026-12-31"
+      },
+      "last_error": "only 0 usable products, need 31",
+      "last_attempt_at": "2026-12-20T13:34:44Z"
+    },
+    "metro-yilbasi-sepeti-3588114-bdc6a456": {
+      "fingerprint": "ec8809b04e5f013b96d74b73195ebb60b7cc5d6cd5f7e3b6baec42fa9f04163c",
+      "failed_attempts": 3,
+      "printed_dates": {
+        "valid_from": "2026-12-22",
+        "valid_to": "2026-12-31"
+      },
+      "last_error": "only 1 usable products, need 5",
+      "last_attempt_at": "2026-12-25T10:39:27Z"
+    },
+    "metro-yilbasi-sofra-2027-3580132-bfeda8af": {
+      "fingerprint": "d9fa77be5e0bb87991e13f2f5cd2472d7b8dd7d08ee2b9173c3a898cc8231ded",
+      "failed_attempts": 0,
+      "too_large": "needs 11 requests, exceeds the full run limit"
+    },
+    "mopas-9171353010206-2026-12-18-2026-12-31": {
+      "fingerprint": "39611e8e2d11f06d4151ede2e71c9523bc6a84d9e34605f86cdc5abdeed6efd7",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-18",
+        "valid_to": "2026-12-31"
+      },
+      "reading": {
+        "products_url": "products_ocr/mopas-9171353010206-2026-12-18-2026-12-31.json",
+        "product_count": 129,
+        "read_at": "2026-12-23T14:25:37Z",
+        "reader": "manual",
+        "model": "Gemini Helium low, Antigravity",
+        "thinking_level": null,
+        "prompt_version": "pages-v8",
+        "requests": 0
+      },
+      "last_attempt_at": "2026-12-23T15:14:57Z"
+    },
+    "onur-0a0f193a7c33b6608c7d789e": {
+      "fingerprint": "aff92a63fad6add622a8b1359e669f82c161796e5a64efcd9b2571821a6c8fa3",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-24",
+        "valid_to": "2027-01-03"
+      },
+      "reading": {
+        "products_url": "products_ocr/onur-0a0f193a7c33b6608c7d789e.json",
+        "product_count": 52,
+        "read_at": "2026-12-24T08:37:23Z",
+        "model": "gemini-3.8-flash",
+        "thinking_level": "LOW",
+        "prompt_version": "pages-v8",
+        "requests": 1
+      },
+      "last_attempt_at": "2026-12-24T08:37:23Z"
+    },
+    "onur-108ef2c447410ab7e1110982": {
+      "fingerprint": "d836cc7a8ce2349b6fc145a4417401529a4d3f029e2b51a933df95d7795921e4",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-24",
+        "valid_to": "2027-01-03"
+      },
+      "reading": {
+        "products_url": "products_ocr/onur-108ef2c447410ab7e1110982.json",
+        "product_count": 54,
+        "read_at": "2026-12-24T10:44:11Z",
+        "model": "gemini-3.8-flash",
+        "thinking_level": "LOW",
+        "prompt_version": "pages-v8",
+        "requests": 2
+      },
+      "last_attempt_at": "2026-12-24T10:44:11Z"
+    },
+    "onur-3fc1c7d6214ec1cd14afa2b7": {
+      "fingerprint": "f0db32834bd1e0b645b0b2fc2f7b0980f9ee0c0edccdc64c080d9ff945b67d39",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-24",
+        "valid_to": "2027-01-03"
+      },
+      "reading": {
+        "products_url": "products_ocr/onur-3fc1c7d6214ec1cd14afa2b7.json",
+        "product_count": 54,
+        "read_at": "2026-12-24T17:49:55Z",
+        "model": "gemini-4-hydrogen",
+        "thinking_level": "LOW",
+        "prompt_version": "pages-v8",
+        "requests": 1
+      },
+      "last_attempt_at": "2026-12-24T17:49:55Z"
+    },
+    "onur-5ae20a7a0d33ea510e0431c2": {
+      "fingerprint": "05d2f41446dd095f6d819922768a0faa941b5ac14bd6f67499d7c36109d822b0",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-15",
+        "valid_to": "2027-01-03"
+      },
+      "reading": {
+        "products_url": "products_ocr/onur-5ae20a7a0d33ea510e0431c2.json",
+        "product_count": 132,
+        "read_at": "2026-12-23T14:26:39Z",
+        "reader": "manual",
+        "model": "Gemini Helium low, Antigravity",
+        "thinking_level": null,
+        "prompt_version": "pages-v8",
+        "requests": 0
+      },
+      "last_attempt_at": "2026-12-23T15:14:57Z"
+    },
+    "onur-6b6dd473cb738591d43ea36a": {
+      "fingerprint": "96947946fe04a2eb07f939176b9e1039a717b59ddbd79433d943cf7a8e0f0fc4",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-15",
+        "valid_to": "2027-01-03"
+      },
+      "reading": {
+        "products_url": "products_ocr/onur-6b6dd473cb738591d43ea36a.json",
+        "product_count": 117,
+        "read_at": "2026-12-23T14:28:15Z",
+        "reader": "manual",
+        "model": "Gemini Helium low, Antigravity",
+        "thinking_level": null,
+        "prompt_version": "pages-v8",
+        "requests": 0
+      },
+      "last_attempt_at": "2026-12-23T15:14:57Z"
+    },
+    "onur-733df3c83905e84e4da0a7f4": {
+      "fingerprint": "836e288364140ae18b907c572be170be145778637672db8b061d43389af99972",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-17",
+        "valid_to": "2026-12-23"
+      },
+      "reading": {
+        "products_url": "products_ocr/onur-733df3c83905e84e4da0a7f4.json",
+        "product_count": 30,
+        "read_at": "2026-12-23T14:25:38Z",
+        "reader": "manual",
+        "model": "Gemini Helium low, Antigravity",
+        "thinking_level": null,
+        "prompt_version": "pages-v8",
+        "requests": 0
+      },
+      "last_attempt_at": "2026-12-23T15:14:57Z"
+    },
+    "onur-a70f20cc19dbabf6a8ac829f": {
+      "fingerprint": "39056af495dc0b00cb29e523e914787d0b90b267d2895646a568c05a035ed3ea",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-15",
+        "valid_to": "2027-01-03"
+      },
+      "reading": {
+        "products_url": "products_ocr/onur-a70f20cc19dbabf6a8ac829f.json",
+        "product_count": 117,
+        "read_at": "2026-12-23T14:28:17Z",
+        "reader": "manual",
+        "model": "Gemini Helium low, Antigravity",
+        "thinking_level": null,
+        "prompt_version": "pages-v8",
+        "requests": 0
+      },
+      "last_attempt_at": "2026-12-23T15:14:57Z"
+    },
+    "onur-d432f7ccf2001c555cebb0c6": {
+      "fingerprint": "f9568aa38af86eb2522e36a8788a16a13b2895df2d240c9a5c9954c4ceed687e",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-17",
+        "valid_to": "2026-12-23"
+      },
+      "reading": {
+        "products_url": "products_ocr/onur-d432f7ccf2001c555cebb0c6.json",
+        "product_count": 31,
+        "read_at": "2026-12-23T14:27:00Z",
+        "reader": "manual",
+        "model": "Gemini Helium low, Antigravity",
+        "thinking_level": null,
+        "prompt_version": "pages-v8",
+        "requests": 0
+      },
+      "last_attempt_at": "2026-12-23T15:14:57Z"
+    },
+    "onur-ecee1223c015fc7fc64db44c": {
+      "fingerprint": "78b9562657f0238d446eaa440d69f5a4235442bbfdb6dd4fe4fc303b7232e670",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-17",
+        "valid_to": "2026-12-23"
+      },
+      "reading": {
+        "products_url": "products_ocr/onur-ecee1223c015fc7fc64db44c.json",
+        "product_count": 31,
+        "read_at": "2026-12-23T14:25:40Z",
+        "reader": "manual",
+        "model": "Gemini Helium low, Antigravity",
+        "thinking_level": null,
+        "prompt_version": "pages-v8",
+        "requests": 0
+      },
+      "last_attempt_at": "2026-12-23T15:14:57Z"
+    },
+    "ozdilek-597": {
+      "fingerprint": "77693f6759a0392808e1f56f97431f4a81fb283af7024699e468d2be82e9299f",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-18",
+        "valid_to": "2027-01-04"
+      },
+      "reading": {
+        "products_url": "products_ocr/ozdilek-597.json",
+        "product_count": 225,
+        "read_at": "2026-12-23T00:51:33Z",
+        "reader": "manual",
+        "model": "Gemini Helium low, Antigravity",
+        "thinking_level": null,
+        "prompt_version": "pages-v8",
+        "requests": 0
+      },
+      "last_attempt_at": "2026-12-23T01:01:07Z"
+    },
+    "ozdilek-599": {
+      "fingerprint": "df51af279f0cf4d92afa3647f3b1bea054530007c5a8beb76accf6ec29df0900",
+      "failed_attempts": 0,
+      "reading": {
+        "products_url": "products_ocr/ozdilek-599.json",
+        "product_count": 222,
+        "read_at": "2026-12-23T00:51:33Z",
+        "reader": "manual",
+        "model": "Gemini Helium low, Antigravity",
+        "thinking_level": null,
+        "prompt_version": "pages-v8",
+        "requests": 0
+      },
+      "last_attempt_at": "2026-12-23T01:01:07Z"
+    },
+    "rossmann-2026-12-aralik-ev-ve-yasam-katalogu": {
+      "fingerprint": "3b52b6a02bb1aa8e3df2eb706e2f3de765e12559909032e3f16233d61c62fcc5",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-01",
+        "valid_to": "2027-01-03"
+      },
+      "reading": {
+        "products_url": "products_ocr/rossmann-2026-12-aralik-ev-ve-yasam-katalogu.json",
+        "product_count": 28,
+        "read_at": "2026-12-14T03:35:30Z",
+        "reader": "manual",
+        "model": "gemini-4-hydrogen, Antigravity (boxes added to the accepted reading)",
+        "thinking_level": null,
+        "prompt_version": "pages-v5",
+        "requests": 0
+      },
+      "last_attempt_at": "2026-12-14T03:45:00Z"
+    },
+    "rossmann-2026-12-aralik-guzellik-katalogu": {
+      "fingerprint": "60c8975b520a0fee4cbc7bc019d590308c9a06f0eb0f5d01f8911a676fe834d7",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-01",
+        "valid_to": "2027-01-03"
+      },
+      "reading": {
+        "products_url": "products_ocr/rossmann-2026-12-aralik-guzellik-katalogu.json",
+        "product_count": 28,
+        "read_at": "2026-12-14T03:35:32Z",
+        "reader": "manual",
+        "model": "gemini-4-hydrogen, Antigravity (boxes added to the accepted reading)",
+        "thinking_level": null,
+        "prompt_version": "pages-v5",
+        "requests": 0
+      },
+      "last_attempt_at": "2026-12-14T03:45:00Z"
+    },
+    "rossmann-2026-12-aralik-kisisel-bakim-katalogu": {
+      "fingerprint": "048b985082b39926e46e8e85f456f9ba5e743b8a27a6d8043c83b2a67acb7355",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-01",
+        "valid_to": "2027-01-03"
+      },
+      "reading": {
+        "products_url": "products_ocr/rossmann-2026-12-aralik-kisisel-bakim-katalogu.json",
+        "product_count": 28,
+        "read_at": "2026-12-14T03:35:34Z",
+        "reader": "manual",
+        "model": "gemini-4-hydrogen, Antigravity (boxes added to the accepted reading)",
+        "thinking_level": null,
+        "prompt_version": "pages-v5",
+        "requests": 0
+      },
+      "last_attempt_at": "2026-12-14T03:45:00Z"
+    },
+    "rossmann-2026-12-aralik-yilbasi-katalogu": {
+      "fingerprint": "e1d47247e7ce71574018e323f00adba9b90765c9c255f3d34605f143851333e2",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-01",
+        "valid_to": "2027-01-03"
+      },
+      "reading": {
+        "products_url": "products_ocr/rossmann-2026-12-aralik-yilbasi-katalogu.json",
+        "product_count": 109,
+        "read_at": "2026-12-14T03:35:36Z",
+        "reader": "manual",
+        "model": "gemini-4-hydrogen, Antigravity (boxes added to the accepted reading)",
+        "thinking_level": null,
+        "prompt_version": "pages-v5",
+        "requests": 0
+      },
+      "last_attempt_at": "2026-12-14T03:45:00Z"
+    },
+    "sok-2026-11-25-haftanin-firsatlari-mwubt3hf-25kas-m-1aral-k": {
+      "fingerprint": "b815d252eaf345c373e601aa0ff5cf176796b922608bc0002c528a50bf35fbaf",
+      "failed_attempts": 0,
+      "last_attempt_at": "2026-11-25T12:47:44Z"
+    },
+    "sok-2026-11-28-hafta-sonu-firsatlari-mwuburma-28kas-m-1aral-k": {
+      "fingerprint": "bc0ab581d6693c1ae18c4bd7d38e6bf45f931094cecbd13920fbd2a3257d172c",
+      "failed_attempts": 0,
+      "reading": {
+        "products_url": "products_ocr/sok-2026-11-28-hafta-sonu-firsatlari-mwuburma-28kas-m-1aral-k.json",
+        "product_count": 48,
+        "read_at": "2026-11-25T12:47:44Z",
+        "model": "gemini-3.8-flash",
+        "thinking_level": "LOW",
+        "prompt_version": "pages-b1",
+        "requests": 2
+      },
+      "last_attempt_at": "2026-11-25T12:47:44Z"
+    },
+    "sok-2026-12-01-haftanin-firsatlari-mx35kp5k-2-8aral-k": {
+      "fingerprint": "0fafed04e6574e17407fd27ef9f7d8b1cf560d789072cc03f7efe85a3ae9415a",
+      "failed_attempts": 0,
+      "reading": {
+        "products_url": "products_ocr/sok-2026-12-01-haftanin-firsatlari-mx35kp5k-2-8aral-k.json",
+        "product_count": 297,
+        "read_at": "2026-12-09T04:08:31Z",
+        "model": "gemini-4-hydrogen",
+        "thinking_level": "LOW",
+        "prompt_version": "pages-b1",
+        "requests": 2
+      },
+      "last_attempt_at": "2026-12-09T04:08:31Z"
+    },
+    "sok-2026-12-01-hosgeldin-2025-gecen-senenin-aralik-fiyatlari-mxft5730-g-7c73ceb7": {
+      "fingerprint": "8d8fbf2e9b9e5a40dff867c1501103280f8e4b40565aa5d9111ecf53e4820dcb",
+      "failed_attempts": 0,
+      "reading": {
+        "products_url": "products_ocr/sok-2026-12-01-hosgeldin-2025-gecen-senenin-aralik-fiyatlari-mxft5730-g-7c73ceb7.json",
+        "product_count": 150,
+        "read_at": "2026-12-09T22:30:39Z",
+        "model": "gemini-4-hydrogen",
+        "thinking_level": "LOW",
+        "prompt_version": "pages-b1",
+        "requests": 1
+      },
+      "last_attempt_at": "2026-12-09T22:30:39Z"
+    },
+    "sok-2026-12-09-haftanin-firsatlari-mxfu3dch-9-15aralik": {
+      "fingerprint": "3ba6cc2d0f1d570f5e904f8f2c53a4aec23b7f3d3942c70a39d20993bc1eb33f",
+      "failed_attempts": 0,
+      "reading": {
+        "products_url": "products_ocr/sok-2026-12-09-haftanin-firsatlari-mxfu3dch-9-15aralik.json",
+        "product_count": 168,
+        "read_at": "2026-12-09T22:30:39Z",
+        "model": "gemini-4-hydrogen",
+        "thinking_level": "LOW",
+        "prompt_version": "pages-b1",
+        "requests": 2
+      },
+      "last_attempt_at": "2026-12-09T22:30:39Z"
+    },
+    "sok-2026-12-16-haftanin-firsatlari-mxocqbfp-16aral-k-5ocak": {
+      "fingerprint": "0a0459594ef3a0a4d3da48f48680ca6ef6e174e3f57f6a31aca96ac05010ac41",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-16",
+        "valid_to": "2027-01-05"
+      },
+      "reading": {
+        "products_url": "products_ocr/sok-2026-12-16-haftanin-firsatlari-mxocqbfp-16aral-k-5ocak.json",
+        "product_count": 195,
+        "read_at": "2026-12-15T11:50:12Z",
+        "reader": "manual",
+        "model": "gemini-4-hydrogen (medium), Antigravity",
+        "thinking_level": null,
+        "prompt_version": "pages-v6",
+        "requests": 0
+      },
+      "last_attempt_at": "2026-12-15T11:52:42Z"
+    },
+    "sok-2026-12-23-haftanin-firsatlari-my08ylbz-23-29aral-kpdf": {
+      "fingerprint": "3a94eeacda902d2cbf13a6895d8512a9e732a3340a2628bd405e10640885f170",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-23",
+        "valid_to": "2026-12-29"
+      },
+      "reading": {
+        "products_url": "products_ocr/sok-2026-12-23-haftanin-firsatlari-my08ylbz-23-29aral-kpdf.json",
+        "product_count": 157,
+        "read_at": "2026-12-24T08:37:23Z",
+        "model": "gemini-3.8-flash",
+        "thinking_level": "LOW",
+        "prompt_version": "pages-v8",
+        "requests": 2
+      },
+      "last_attempt_at": "2026-12-24T08:37:23Z"
+    },
+    "tahtakale-2026-12-21-2026-12-31": {
+      "fingerprint": "40c571034d04d4bb35d86248b2ebe904e82e1e3142198ca2e9d90c7e39f50ce7",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-12-21",
+        "valid_to": "2026-12-31"
+      },
+      "reading": {
+        "products_url": "products_ocr/tahtakale-2026-12-21-2026-12-31.json",
+        "product_count": 92,
+        "read_at": "2026-12-23T22:45:34Z",
+        "reader": "manual",
+        "model": "gemini-helium, Antigravity subagent",
+        "thinking_level": null,
+        "prompt_version": "pages-v8",
+        "requests": 0
+      },
+      "last_attempt_at": "2026-12-23T23:05:35Z"
+    },
+    "tedi-2026-12-17-6b23a2305fa95": {
+      "fingerprint": "a605d993ee3d0bbe815cf4d0b88bbcd94c8a8330770064ffbe6c85c76f68b661",
+      "failed_attempts": 0,
+      "reading": {
+        "products_url": "products_ocr/tedi-2026-12-17-6b23a2305fa95.json",
+        "product_count": 67,
+        "read_at": "2026-12-23T22:47:56Z",
+        "reader": "manual",
+        "model": "gemini-helium, Antigravity subagent",
+        "thinking_level": null,
+        "prompt_version": "pages-v8",
+        "requests": 0
+      },
+      "last_attempt_at": "2026-12-23T23:05:35Z"
+    },
+    "tedi-2026-12-22-6b2a4e70465c1": {
+      "fingerprint": "e576a0923bbffaf508a2ddf2facfa025d3c74af7c8e0b59c670d3d1ee8bdc8bd",
+      "failed_attempts": 0,
+      "reading": {
+        "products_url": "products_ocr/tedi-2026-12-22-6b2a4e70465c1.json",
+        "product_count": 37,
+        "read_at": "2026-12-23T22:47:57Z",
+        "reader": "manual",
+        "model": "gemini-helium, Antigravity subagent",
+        "thinking_level": null,
+        "prompt_version": "pages-v8",
+        "requests": 0
+      },
+      "last_attempt_at": "2026-12-23T23:05:35Z"
+    },
+    "watsons-aralik-katalog-2026-3578667": {
+      "fingerprint": "441afd15583ef8908ffa3b95ea069c9efe1a313f16b558cdf1bc7860ed69f242",
+      "failed_attempts": 0,
+      "printed_dates": {
+        "valid_from": "2026-11-30",
+        "valid_to": "2027-01-04"
+      },
+      "reading": {
+        "products_url": "products_ocr/watsons-aralik-katalog-2026-3578667.json",
+        "product_count": 114,
+        "read_at": "2026-12-21T10:39:29Z",
+        "model": "gemini-3.8-flash+gemini-4-hydrogen",
+        "thinking_level": "LOW",
+        "prompt_version": "pages-v7",
+        "requests": 8
+      },
+      "last_attempt_at": "2026-12-21T10:39:29Z"
+    }
+  }
+}

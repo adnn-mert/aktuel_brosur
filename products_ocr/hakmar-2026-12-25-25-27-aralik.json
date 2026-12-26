@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "brochure_id": "hakmar-2026-12-25-25-27-aralik",
+  "currency": "TRY",
+  "products": [
+    {
+      "name": "Mandalina Yeşil Kg",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 2490,
+      "old_price_minor": null,
+      "image": "media/ocr/f9f866081559baef89687e1427de04b7.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "weight"
+    },
+    {
+      "name": "Limon Taze Kg",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 2490,
+      "old_price_minor": null,
+      "image": "media/ocr/fde5d568fc917e9e666aee114ad182fe.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "weight"
+    },
+    {
+      "name": "Yudum Ayçiçek Yağı",
+      "brand": "Yudum",
+      "quantity_text": "5 Lt Pet",
+      "price_minor": 49900,
+      "old_price_minor": null,
+      "image": "media/ocr/a2c4c7906f91bdb8f98ebc3bea214da4.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "Teksüt Tereyağı",
+      "brand": "Teksüt",
+      "quantity_text": "700 Gr",
+      "price_minor": 39990,
+      "old_price_minor": null,
+      "image": "media/ocr/1c0b1a943e86439c58a1d743a55122b0.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "Gedik Bütün Tavuk Kg",
+      "brand": "Gedik",
+      "quantity_text": null,
+      "price_minor": 9990,
+      "old_price_minor": null,
+      "image": "media/ocr/5a7956c25fb47fbfb20cc5fefcf453a6.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "weight"
+    },
+    {
+      "name": "Familia Tuvalet Kağıdı",
+      "brand": "Familia",
+      "quantity_text": "40'lı",
+      "price_minor": 25990,
+      "old_price_minor": null,
+      "image": "media/ocr/eed99fd7b0f2d88514d9c6c5d4431a5b.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "Ülker Dido Sütlü Çikolatalı Gofret",
+      "brand": "Ülker",
+      "quantity_text": "35 Gr",
+      "price_minor": 1990,
+      "old_price_minor": null,
+      "image": "media/ocr/fe3f684fb2074f4eb1a0a37b97ca53b0.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "Elidor Şampuan",
+      "brand": "Elidor",
+      "quantity_text": "650 ML",
+      "price_minor": 12990,
+      "old_price_minor": null,
+      "image": "media/ocr/baf841fe00577a21053c4d389f505168.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    }
+  ]
+}

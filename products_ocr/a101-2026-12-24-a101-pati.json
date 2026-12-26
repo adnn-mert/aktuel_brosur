@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "brochure_id": "a101-2026-12-24-a101-pati",
+  "currency": "TRY",
+  "products": [
+    {
+      "name": "Orta Irk Kuzu Etli Yetişkin Köpek Maması 14 kg",
+      "brand": "Purina Pro Plan",
+      "quantity_text": "14 kg",
+      "price_minor": 469900,
+      "old_price_minor": null,
+      "image": "media/ocr/86e3f6c34722bad443ef106931fd4d18.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "Somonlu Kısırlaştırılmış Yetişkin Kedi Maması 10 kg",
+      "brand": "Purina Pro Plan",
+      "quantity_text": "10 kg",
+      "price_minor": 409900,
+      "old_price_minor": null,
+      "image": "media/ocr/645d2c83609f108263c920763b025d31.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "Somonlu Kısırlaştırılmış Yetişkin Kedi Maması 1,5 kg",
+      "brand": "Purina Pro Plan",
+      "quantity_text": "1,5 kg",
+      "price_minor": 89900,
+      "old_price_minor": null,
+      "image": "media/ocr/94e46d3f5bbe943384c3e94153f867ae.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "Orta Irk Kuzu Etli Yetişkin Köpek Maması 3 kg",
+      "brand": "Purina Pro Plan",
+      "quantity_text": "3 kg",
+      "price_minor": 104900,
+      "old_price_minor": null,
+      "image": "media/ocr/cff072ce4ebfc7e4efae35228cff1042.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "brochure_id": "bonveno-2026-12-11-poster-11-17aralik-1",
+  "currency": "TRY",
+  "products": [
+    {
+      "name": "Satsuma Mandalina",
+      "brand": null,
+      "quantity_text": "Kg",
+      "price_minor": 5990,
+      "old_price_minor": 7990,
+      "image": null,
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "weight"
+    },
+    {
+      "name": "Kabuklu Ceviz*",
+      "brand": null,
+      "quantity_text": "Kg",
+      "price_minor": 19990,
+      "old_price_minor": 25990,
+      "image": null,
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "weight"
+    },
+    {
+      "name": "Namet Soslu Pişmiş Dana Misket Köfte / Dana Parmak Köfte",
+      "brand": "Namet",
+      "quantity_text": "250 g",
+      "price_minor": 9990,
+      "old_price_minor": 14990,
+      "image": null,
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "Keskinoğlu Piliç Parmak Bonfile",
+      "brand": "Keskinoğlu",
+      "quantity_text": "Kg",
+      "price_minor": 29990,
+      "old_price_minor": 34990,
+      "image": null,
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "weight"
+    },
+    {
+      "name": "Metro Chef Peynir Çeşitleri Dil / Çeçil / Örgü",
+      "brand": "Metro Chef",
+      "quantity_text": "500 g",
+      "price_minor": 28990,
+      "old_price_minor": 35690,
+      "image": null,
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    }
+  ]
+}

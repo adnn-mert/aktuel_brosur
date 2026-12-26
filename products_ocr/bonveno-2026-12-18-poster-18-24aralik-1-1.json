@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "brochure_id": "bonveno-2026-12-18-poster-18-24aralik-1-1",
+  "currency": "TRY",
+  "products": [
+    {
+      "name": "Çilek",
+      "brand": null,
+      "quantity_text": "250 g' lik pakette",
+      "price_minor": 19990,
+      "old_price_minor": 25990,
+      "image": "media/ocr/cc2ca9bfec83fe22c6b614a2ef301bed.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr"
+    },
+    {
+      "name": "Satsuma Mandalina",
+      "brand": null,
+      "quantity_text": "Kg",
+      "price_minor": 5990,
+      "old_price_minor": 7990,
+      "image": "media/ocr/fc4836351b36d71edf42a59f61cfa392.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "weight"
+    },
+    {
+      "name": "Aydın Kestanesi",
+      "brand": null,
+      "quantity_text": "Kg",
+      "price_minor": 29990,
+      "old_price_minor": 39990,
+      "image": "media/ocr/002de77da97f5680aedb3fa82c649b22.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "weight"
+    },
+    {
+      "name": "Dana Kuzu Döner",
+      "brand": "Bonfilet",
+      "quantity_text": "250 g",
+      "price_minor": 14990,
+      "old_price_minor": 19990,
+      "image": "media/ocr/ae83fe5798382d4dbdcd421ec0f460be.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "Piliç Göğüs Fileto",
+      "brand": "Keskinoğlu",
+      "quantity_text": "Kg",
+      "price_minor": 25990,
+      "old_price_minor": 35990,
+      "image": "media/ocr/cb0ce1ecd5baf1e8c7890926fcb113b0.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "weight"
+    }
+  ]
+}

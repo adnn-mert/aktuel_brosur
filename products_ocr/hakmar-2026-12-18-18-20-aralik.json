@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "brochure_id": "hakmar-2026-12-18-18-20-aralik",
+  "currency": "TRY",
+  "products": [
+    {
+      "name": "Lahana Beyaz",
+      "brand": null,
+      "quantity_text": "Kg",
+      "price_minor": 1990,
+      "old_price_minor": null,
+      "image": "media/ocr/2086fd4ef1317525e69bd96f15e50153.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "weight"
+    },
+    {
+      "name": "Portakal Finike",
+      "brand": null,
+      "quantity_text": "Kg",
+      "price_minor": 3990,
+      "old_price_minor": null,
+      "image": "media/ocr/c6c2febd2ebc2be851cff50a7108c809.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "weight"
+    },
+    {
+      "name": "Komili Ayçiçek Yağı",
+      "brand": "Komili",
+      "quantity_text": "5 Lt Pet",
+      "price_minor": 46900,
+      "old_price_minor": null,
+      "image": "media/ocr/190c9ebf0d526d09459623a32c9669ea.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "Mutlu Makarna Çeşitleri",
+      "brand": "Mutlu",
+      "quantity_text": "500 Gr",
+      "price_minor": 1490,
+      "old_price_minor": null,
+      "image": "media/ocr/e9677848130ce85000f5130d81c4fb19.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "Pasta Baton",
+      "brand": null,
+      "quantity_text": "Adet",
+      "price_minor": 37500,
+      "old_price_minor": null,
+      "image": "media/ocr/849d87059c6c8746446677ad1d4973eb.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "Torku Banada",
+      "brand": "Torku",
+      "quantity_text": "700 Gr",
+      "price_minor": 19990,
+      "old_price_minor": null,
+      "image": "media/ocr/7126eb5dc39fecdb0d3d549b8bfc6553.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "Miss Yüzey Temizlik Havlusu Arap Sabunu + Soda",
+      "brand": "Miss",
+      "quantity_text": "100'lü",
+      "price_minor": 14990,
+      "old_price_minor": null,
+      "image": "media/ocr/b38a3bda7df177fb39f3894e51b92e14.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "Bioblas Şampuan",
+      "brand": "Bioblas",
+      "quantity_text": "1000 Ml",
+      "price_minor": 19990,
+      "old_price_minor": null,
+      "image": "media/ocr/37b929851ba23b31c621b6bbc3681d1f.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    }
+  ]
+}

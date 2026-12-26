@@ -1,0 +1,777 @@
+{
+  "schema_version": 1,
+  "brochure_id": "tchibo-indirimdekiler",
+  "currency": "TRY",
+  "products": [
+    {
+      "name": "2 Kişilik Raclette Izgara",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 279900,
+      "old_price_minor": 399900,
+      "image": "https://www.tchibo.com.tr/img/gAgbgm7U/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/131159374900/2-kisilik-raclette-izgara?article_id=161758227861"
+    },
+    {
+      "name": "Mini Poşet Kapatıcı, Şarjlı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 56900,
+      "old_price_minor": 114900,
+      "image": "https://www.tchibo.com.tr/img/gwQHuwlu/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/167619596890/mini-poset-kapatici-sarjli?article_id=165001962939"
+    },
+    {
+      "name": "Çok Fonksiyonlu LED Lamba",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 74900,
+      "old_price_minor": 149900,
+      "image": "https://www.tchibo.com.tr/img/gQwJfhVJ/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/154652302326/cok-fonksiyonlu-led-lamba?article_id=149768269667"
+    },
+    {
+      "name": "4 Adet LED'li Gerçek Mum, kırmızı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 174900,
+      "old_price_minor": 249900,
+      "image": "https://www.tchibo.com.tr/img/gwwJC1xq/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/167229604610/4-adet-ledli-gercek-mum?article_id=158219772885"
+    },
+    {
+      "name": "4 Adet LED'li Gerçek Mum Kalın Mum, şarjlı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 279900,
+      "old_price_minor": 399900,
+      "image": "https://www.tchibo.com.tr/img/gwApyX6e/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/185036197828/4-adet-ledli-gercek-mum-sarjli?article_id=115082947534"
+    },
+    {
+      "name": "4 Adet Dekorlu Tatlı Tabağı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 139900,
+      "old_price_minor": 199900,
+      "image": "https://www.tchibo.com.tr/img/ggwa3mPg/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/198432825561/4-adet-dekorlu-tatli-tabagi?article_id=152223519316"
+    },
+    {
+      "name": "LED'li Dış Mekan Çam Ağacı, yakl. 75 cm",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 299900,
+      "old_price_minor": 599900,
+      "image": "https://www.tchibo.com.tr/img/gAQXm3VW/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/129966371816/ledli-dis-mekan-cam-agaci-yakl-75-cm?article_id=143966114868"
+    },
+    {
+      "name": "3'ü 1 arada LED Yıldız",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 279900,
+      "old_price_minor": 399900,
+      "image": "https://www.tchibo.com.tr/img/ggA5dJ9E/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/191168179850/3u-1-arada-led-yildiz?article_id=138338907489"
+    },
+    {
+      "name": "LED Işık Perdesi",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 139900,
+      "old_price_minor": 199900,
+      "image": "https://www.tchibo.com.tr/img/gwApyuWO/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/138455977482/led-pencere-dekorasyonu?article_id=116699717185"
+    },
+    {
+      "name": "LED'li Yılbaşı Treni",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 139900,
+      "old_price_minor": 199900,
+      "image": "https://www.tchibo.com.tr/img/gQwZyFby/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/147013306561/ledli-yilbasi-treni?article_id=123498930506"
+    },
+    {
+      "name": "LED Çam Ağacı, Orta",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 104900,
+      "old_price_minor": 149900,
+      "image": "https://www.tchibo.com.tr/img/gAApTjMW/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/168947374381/led-cam-agaci?article_id=161599649337"
+    },
+    {
+      "name": "4 Adet Saklama Kutusu",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 59900,
+      "old_price_minor": 119900,
+      "image": "https://www.tchibo.com.tr/img/gwQntsfp/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/120852319179/4-adet-saklama-kutusu?article_id=123474260407"
+    },
+    {
+      "name": "2 Adet LED'li Seramik Ev",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 69900,
+      "old_price_minor": 99900,
+      "image": "https://www.tchibo.com.tr/img/gwgpycUp/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/163102130008/2-adet-ledli-seramik-ev?article_id=131964569671"
+    },
+    {
+      "name": "3 Adet Uçan LED'li Yıldız",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 83900,
+      "old_price_minor": 119900,
+      "image": "https://www.tchibo.com.tr/img/ggA5Tf5u/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/101017519878/3-adet-ucan-ledli-yildiz?article_id=124300078170"
+    },
+    {
+      "name": "LED'li Yılbaşı Ağacı Tepe Süsü, Projeksiyonlu",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 244900,
+      "old_price_minor": 349900,
+      "image": "https://www.tchibo.com.tr/img/gQwpVMvH/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/154198833399/ledli-yilbasi-agaci-tepe-susu-projeksiyonlu?article_id=192197424996"
+    },
+    {
+      "name": "2 Adet LED'li Gerçek Mum, Cam",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 174900,
+      "old_price_minor": 249900,
+      "image": "https://www.tchibo.com.tr/img/gAQ5h1CU/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/111746087655/2-adet-ledli-gercek-mum-cam?article_id=184480073987"
+    },
+    {
+      "name": "XL Piknik Örtüsü",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 66900,
+      "old_price_minor": 134900,
+      "image": "https://www.tchibo.com.tr/img/gQwXgfvO/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/155976505470/xl-piknik-ortusu?article_id=167158365168"
+    },
+    {
+      "name": "LED'li Köy",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 118900,
+      "old_price_minor": 169900,
+      "image": "https://www.tchibo.com.tr/img/gQgJi5Dp/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/136392240181/ledli-koy?article_id=130088833878"
+    },
+    {
+      "name": "12 Adet LED'li Kürecik",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 62900,
+      "old_price_minor": 89900,
+      "image": "https://www.tchibo.com.tr/img/gwwWMial/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/171548383343/12-adet-ledli-kurecik?article_id=130249961346"
+    },
+    {
+      "name": "LED'li Yıldız Işığı Projektörü",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 111900,
+      "old_price_minor": 159900,
+      "image": "https://www.tchibo.com.tr/img/ggwbAGvk/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/132272586692/ledli-yildiz-isigi-projektoru?article_id=106528928615"
+    },
+    {
+      "name": "4 Adet Yılbaşı Süsü",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 62900,
+      "old_price_minor": 89900,
+      "image": "https://www.tchibo.com.tr/img/gwgJhOJv/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/145892038332/4-adet-yilbasi-susu?article_id=151164142366"
+    },
+    {
+      "name": "LED Mikro Işık Zinciri, Damlalar",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 55900,
+      "old_price_minor": 79900,
+      "image": "https://www.tchibo.com.tr/img/gAQ2b82v/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/129552680873/led-mikro-isik-zinciri?article_id=122585890706"
+    },
+    {
+      "name": "LED'li Dekoratif Yıldız, Küçük",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 118900,
+      "old_price_minor": 169900,
+      "image": "https://www.tchibo.com.tr/img/gggJS2na/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/174069163918/ledli-dekoratif-yildiz?article_id=139676822792"
+    },
+    {
+      "name": "4 Adet Üniversal Temizlik Bezi",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 33900,
+      "old_price_minor": 68900,
+      "image": "https://www.tchibo.com.tr/img/gwA3QvrR/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/173437131158/4-adet-universal-temizlik-bezi?article_id=161813636313"
+    },
+    {
+      "name": "4 Adet Kahvaltı Bıçağı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 49900,
+      "old_price_minor": 99900,
+      "image": "https://www.tchibo.com.tr/img/ggAWNLGV/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/157014408060/4-adet-kahvalti-bicagi?article_id=112359272823"
+    },
+    {
+      "name": "Mini Disko Topu",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 69900,
+      "old_price_minor": 99900,
+      "image": "https://www.tchibo.com.tr/img/ggQJ9Qgl/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/153093442720/mini-disko-topu?article_id=107649466276"
+    },
+    {
+      "name": "LED Küreli Işık Zinciri",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 125900,
+      "old_price_minor": 179900,
+      "image": "https://www.tchibo.com.tr/img/gwwHTmt6/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/117878069677/led-kureli-isik-zinciri?article_id=180308824786"
+    },
+    {
+      "name": "LED'li Noel Elfi, Büyük",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 174900,
+      "old_price_minor": 249900,
+      "image": "https://www.tchibo.com.tr/img/gQwX0sv1/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/140062671509/ledli-noel-elfi?article_id=122747018174"
+    },
+    {
+      "name": "LED Gerçek Mum Tealight",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 69900,
+      "old_price_minor": 99900,
+      "image": "https://www.tchibo.com.tr/img/gAAZiQtL/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/176132901219/led-gercek-mum-tealight?article_id=109196774013"
+    },
+    {
+      "name": "LED'li Dekoratif Bant, Yıldızlar",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 69900,
+      "old_price_minor": 99900,
+      "image": "https://www.tchibo.com.tr/img/ggAXUnxB/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/191875757136/ledli-dekoratif-bant?article_id=114491846675"
+    },
+    {
+      "name": "LED Yıldız, Ø 28 cm",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 160900,
+      "old_price_minor": 229900,
+      "image": "https://www.tchibo.com.tr/img/gQgZSWHN/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/113463857426/led-yildiz?article_id=153628430074"
+    },
+    {
+      "name": "Mutfak Önlüğü",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 45900,
+      "old_price_minor": 91900,
+      "image": "https://www.tchibo.com.tr/img/gwwnlzTF/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/154381879322/mutfak-onlugu?article_id=145881311078"
+    },
+    {
+      "name": "LED'li Serpme Süsleme, 12 Küre",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 76900,
+      "old_price_minor": 109900,
+      "image": "https://www.tchibo.com.tr/img/gAApx6Rr/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/190646987510/ledli-serpme-susleme?article_id=120318250712"
+    },
+    {
+      "name": "2 Adet Çok İşlevli Elbise Askısı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 33900,
+      "old_price_minor": 68900,
+      "image": "https://www.tchibo.com.tr/img/gQg3xROW/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/127505258217/2-adet-cok-islevli-elbise-askisi?article_id=186373149042"
+    },
+    {
+      "name": "Oluklu LED Küre",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 71900,
+      "old_price_minor": 143900,
+      "image": "https://www.tchibo.com.tr/img/gQwpdzuC/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/125492929684/oluklu-led-cam-nesne?article_id=161062144842"
+    },
+    {
+      "name": "LED'li Takvim »Santa«",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 139900,
+      "old_price_minor": 199900,
+      "image": "https://www.tchibo.com.tr/img/gwgZsaYA/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/142524222203/ledli-takvim-santa?article_id=125208756938"
+    },
+    {
+      "name": "LED'li Ev \"Zencefilli Kurabiye\"",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 69900,
+      "old_price_minor": 99900,
+      "image": "https://www.tchibo.com.tr/img/gAwXEMvb/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/155554993414/ledli-ev-zencefilli-kurabiye?article_id=115830077973"
+    },
+    {
+      "name": "2 Adet LED'li Seramik Yıldız",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 83900,
+      "old_price_minor": 119900,
+      "image": "https://www.tchibo.com.tr/img/ggA5BDCq/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/155916603170/2-adet-ledli-seramik-yildiz?article_id=134753345264"
+    },
+    {
+      "name": "LED Çam Ağacı, Küçük",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 83900,
+      "old_price_minor": 119900,
+      "image": "https://www.tchibo.com.tr/img/gwAJTTc9/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/168947374381/led-cam-agaci?article_id=159723913544"
+    },
+    {
+      "name": "Dekorlu Jumbo Kupa",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 83900,
+      "old_price_minor": 119900,
+      "image": "https://www.tchibo.com.tr/img/gAgJh1di/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/180626232343/dekorlu-jumbo-kupa?article_id=111661061721"
+    },
+    {
+      "name": "LED'li Serpme Süsleme, 10 Yıldız",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 69900,
+      "old_price_minor": 99900,
+      "image": "https://www.tchibo.com.tr/img/gQApRpv9/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/190646987510/ledli-serpme-susleme?article_id=118442514919"
+    },
+    {
+      "name": "LED'li Dekoratif Bant, Çizgili",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 69900,
+      "old_price_minor": 99900,
+      "image": "https://www.tchibo.com.tr/img/gQg5R4nR/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/191875757136/ledli-dekoratif-bant?article_id=104035293781"
+    },
+    {
+      "name": "Camdan LED'li Döner Dekoratif Ağaç, Büyük",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 188900,
+      "old_price_minor": 269900,
+      "image": "https://www.tchibo.com.tr/img/gQw3mBi0/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/119941806978/camdan-ledli-doner-dekoratif-agac?article_id=181480830728"
+    },
+    {
+      "name": "2 Adet Saklama Sepeti",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 45900,
+      "old_price_minor": 91900,
+      "image": "https://www.tchibo.com.tr/img/gAg3slNm/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/143569945906/2-adet-saklama-sepeti?article_id=184489112046"
+    },
+    {
+      "name": "LED'li Dekor Cam Küre, Döner Fonksiyonlu",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 181900,
+      "old_price_minor": 259900,
+      "image": "https://www.tchibo.com.tr/img/gAApyt7O/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/127488943572/ledli-dekor-cam-kure-doner-fonksiyonlu?article_id=128213098085"
+    },
+    {
+      "name": "Projektörlü LED'li Gerçek Mum",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 89900,
+      "old_price_minor": 179900,
+      "image": "https://www.tchibo.com.tr/img/gQQ5vpO6/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/163555598935/projektorlu-ledli-gercek-mum?article_id=151644005460"
+    },
+    {
+      "name": "2 Adet Elbise Kılıfı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 44900,
+      "old_price_minor": 89900,
+      "image": "https://www.tchibo.com.tr/img/gww3ORs7/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/199053462861/2-adet-elbise-kilifi?article_id=181695238565"
+    },
+    {
+      "name": "LED'li Yılbaşı Takvimi »Tren«",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 174900,
+      "old_price_minor": 249900,
+      "image": "https://www.tchibo.com.tr/img/gAQpiguz/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/118585646963/ledli-yilbasi-takvimi-tren?article_id=114823981392"
+    },
+    {
+      "name": "Katlanabilen Mini Koruyucu Kapak",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 41900,
+      "old_price_minor": 84900,
+      "image": "https://www.tchibo.com.tr/img/gQwmf6Cs/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/100492988515/?article_id=149573013180"
+    },
+    {
+      "name": "LED'li Kum Saati",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 160900,
+      "old_price_minor": 229900,
+      "image": "https://www.tchibo.com.tr/img/gAA51PJt/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/167173949076/ledli-kum-saati?article_id=109147117820"
+    },
+    {
+      "name": "3 Adet Kurulama Bezi",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 69900,
+      "old_price_minor": 99900,
+      "image": "https://www.tchibo.com.tr/img/gAgKXH0c/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/145649325433/3-adet-kurulama-bezi?article_id=133448401263"
+    },
+    {
+      "name": "Taşınabilir Kahvaltı Kabı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 44900,
+      "old_price_minor": 89900,
+      "image": "https://www.tchibo.com.tr/img/gQAH6t1n/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/108764017040/tasinabilir-kahvalti-kabi?article_id=133438942343"
+    },
+    {
+      "name": "KATLANABİLİR KORUYUCU KAPAK",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 41900,
+      "old_price_minor": 84900,
+      "image": "https://www.tchibo.com.tr/img/gQQGYsHR/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/131219277200/katlanabilir-koruyucu-kapak?article_id=139964715199"
+    },
+    {
+      "name": "LED'li USB Işık Zinciri",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 59900,
+      "old_price_minor": 119900,
+      "image": "https://www.tchibo.com.tr/img/gAgG9JDo/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/130670374755/ledli-usb-isik-zinciri?article_id=102540928037"
+    },
+    {
+      "name": "Derz Temizleme Fırçası",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 29900,
+      "old_price_minor": 59900,
+      "image": "https://www.tchibo.com.tr/img/ggAGcuiv/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/181525349084/derz-temizleme-fircasi?article_id=112212935673"
+    },
+    {
+      "name": "LED'li Yıldız Aksesuar",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 111900,
+      "old_price_minor": 159900,
+      "image": "https://www.tchibo.com.tr/img/gQgJy0aw/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/165404333442/ledli-yildiz-aksesuar?article_id=125945458091"
+    },
+    {
+      "name": "Dalgalı Kenarlı Tabak",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 104900,
+      "old_price_minor": 149900,
+      "image": "https://www.tchibo.com.tr/img/gQgZRKzp/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/189529528952/dalgali-kenarli-tabak?article_id=118787311871"
+    },
+    {
+      "name": "2 Adet Ölçü Kabı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 50900,
+      "old_price_minor": 102900,
+      "image": "https://www.tchibo.com.tr/img/ggwn2KXD/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/105853244185/2-adet-olcu-kabi?article_id=182692297087"
+    },
+    {
+      "name": "LED'li Anahtarlık Ucu »Astronot«",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 48900,
+      "old_price_minor": 69900,
+      "image": "https://www.tchibo.com.tr/img/ggg39j19/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/109404106237/ledli-anahtarlik-ucu-astronot?article_id=184646299343"
+    },
+    {
+      "name": "LED'li Gerçek Mum Çam Ağacı, Büyük",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 94900,
+      "old_price_minor": 189900,
+      "image": "https://www.tchibo.com.tr/img/ggA3EEiJ/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/107853504839/gercek-led-mum-cam-agaci?article_id=104575663215"
+    },
+    {
+      "name": "Takı Saklama Kutusu",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 89900,
+      "old_price_minor": 179900,
+      "image": "https://www.tchibo.com.tr/img/gAQnNj3h/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/181131547133/taki-saklama-kutusu?article_id=184745529244"
+    },
+    {
+      "name": "LED Mikro Işık Zinciri",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 83900,
+      "old_price_minor": 119900,
+      "image": "https://www.tchibo.com.tr/img/gQwJybQV/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/147359274091/led-mikro-isik-zinciri?article_id=190321689203"
+    },
+    {
+      "name": "3 Adet LED'li Motifli Tealight Mum",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 83900,
+      "old_price_minor": 119900,
+      "image": "https://www.tchibo.com.tr/img/gAA5zl3Y/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/147597740224/3-adet-ledli-motifli-tealight-mum?article_id=143467754795"
+    },
+    {
+      "name": "Pastacı Kalemi",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 69900,
+      "old_price_minor": 99900,
+      "image": "https://www.tchibo.com.tr/img/gQQZRuJN/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/105908664395/pastaci-kalemi?article_id=106774495666"
+    },
+    {
+      "name": "Potpurili Yıldız",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 69900,
+      "old_price_minor": 99900,
+      "image": "https://www.tchibo.com.tr/img/gAAZTeTc/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/155212600231/potpurili-yildiz?article_id=179454817614"
+    },
+    {
+      "name": "Pasta Spatulası",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 44900,
+      "old_price_minor": 89900,
+      "image": "https://www.tchibo.com.tr/img/gwAGXnFQ/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/160736685251/pasta-spatulasi?article_id=129809137808"
+    },
+    {
+      "name": "LED'li Noel Takvimi",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 419900,
+      "old_price_minor": 599900,
+      "image": "https://www.tchibo.com.tr/img/gQg7Ajez/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/105570753302/ledli-noel-takvimi?article_id=179019091964"
+    },
+    {
+      "name": "Camdan LED'li Döner Dekoratif Ağaç, Küçük",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 139900,
+      "old_price_minor": 199900,
+      "image": "https://www.tchibo.com.tr/img/gQAHmhiG/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/119941806978/camdan-ledli-doner-dekoratif-agac?article_id=183356566521"
+    },
+    {
+      "name": "2 Adet LED'li Kokulu Mum",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 104900,
+      "old_price_minor": 149900,
+      "image": "https://www.tchibo.com.tr/img/gQAJSvMm/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/120649384264/2-adet-ledli-kokulu-mum?article_id=158478739027"
+    },
+    {
+      "name": "2 Adet LED Bahçe Lambası, Büyük",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 209900,
+      "old_price_minor": 299900,
+      "image": "https://www.tchibo.com.tr/img/ggwZwugv/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/122367154035/2-adet-led-bahce-lambasi?article_id=124202660357"
+    },
+    {
+      "name": "Runner Masa Örtüsü",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 39900,
+      "old_price_minor": 79900,
+      "image": "https://www.tchibo.com.tr/img/gAQHV5Le/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/134965690149/runner-masa-ortusu?article_id=170822848227"
+    },
+    {
+      "name": "Yıldız Aksesuar",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 104900,
+      "old_price_minor": 149900,
+      "image": "https://www.tchibo.com.tr/img/gAAZSnBa/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/151140781163/yildiz-aksesuar?article_id=101201959883"
+    },
+    {
+      "name": "Katlı Sunum Standı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 209900,
+      "old_price_minor": 299900,
+      "image": "https://www.tchibo.com.tr/img/gAAJhzmi/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/157872839074/katli-sunum-standi?article_id=160061800520"
+    },
+    {
+      "name": "LED'li Fanus »Magic Flame«",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 174900,
+      "old_price_minor": 249900,
+      "image": "https://www.tchibo.com.tr/img/gAwJEgAd/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/176852546384/ledli-fanus-magic-flame?article_id=159774224108"
+    },
+    {
+      "name": "4 Adet Piknik Tabağı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 39900,
+      "old_price_minor": 79900,
+      "image": "https://www.tchibo.com.tr/img/gQAmyKhw/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/181406452227/4-adet-piknik-tabagi?article_id=141299660697"
+    },
+    {
+      "name": "Metal LED'li Dış Mekan Yıldızı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 239900,
+      "old_price_minor": 479900,
+      "image": "https://www.tchibo.com.tr/img/ggAW88mg/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/189354976561/metal-ledli-dis-mekan-yildizi?article_id=132125697139"
+    },
+    {
+      "name": "LED'li Yılbaşı Takvimi",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 419900,
+      "old_price_minor": 599900,
+      "image": "https://www.tchibo.com.tr/img/gAgJCAuJ/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/193004846478/ledli-yilbasi-takvimi?article_id=153322356683"
+    }
+  ]
+}
