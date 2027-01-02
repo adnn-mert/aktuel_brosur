@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "brochure_id": "mediamarkt-indirimdekiler",
+  "currency": "TRY",
+  "products": [
+    {
+      "name": "APPLE Yenilenmiş G1 iPhone 11 64 GB Akıllı Telefon Beyaz",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 1499900,
+      "old_price_minor": 1599900,
+      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_100619525?x=416&y=416&format=webp&quality=60&sp=yes&strip=yes&trim=yes&ex=416&ey=416&align=center&resizesource&unsharp=0.5x0.5",
+      "page_index": null,
+      "source_url": "https://www.mediamarkt.com.tr/tr/product/_yenilenmis-g1-iphone-11-64-gb-akilli-telefon-beyaz-1225413.html"
+    },
+    {
+      "name": "APPLE Yenilenmiş G1 iPhone 11 64 GB Akıllı Telefon Siyah",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 1499900,
+      "old_price_minor": 1599900,
+      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_100619800?x=416&y=416&format=webp&quality=60&sp=yes&strip=yes&trim=yes&ex=416&ey=416&align=center&resizesource&unsharp=0.5x0.5",
+      "page_index": null,
+      "source_url": "https://www.mediamarkt.com.tr/tr/product/_yenilenmis-g1-iphone-11-64-gb-akilli-telefon-siyah-1225414.html"
+    },
+    {
+      "name": "APPLE Yenilenmiş G1 iPhone 15 Pro 128 GB Akıllı Telefon Natural Titanium",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 7999900,
+      "old_price_minor": 8399900,
+      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_149302998?x=416&y=416&format=webp&quality=60&sp=yes&strip=yes&trim=yes&ex=416&ey=416&align=center&resizesource&unsharp=0.5x0.5",
+      "page_index": null,
+      "source_url": "https://www.mediamarkt.com.tr/tr/product/_apple-yenilenmis-g1-iphone-15-pro-128-gb-akilli-telefon-natural-titanium-1243598.html"
+    },
+    {
+      "name": "APPLE Yenilenmiş G2 iPhone 11 64 GB Akıllı Telefon Mor",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 1449900,
+      "old_price_minor": 1549900,
+      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_99213003?x=416&y=416&format=webp&quality=60&sp=yes&strip=yes&trim=yes&ex=416&ey=416&align=center&resizesource&unsharp=0.5x0.5",
+      "page_index": null,
+      "source_url": "https://www.mediamarkt.com.tr/tr/product/_yenilenmis-g2-iphone-11-64-gb-akilli-telefon-mor-1224231.html"
+    },
+    {
+      "name": "APPLE MJXV4TU/A iPhone 18 Pro Max 512 GB Akıllı Telefon Bordo",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 15849900,
+      "old_price_minor": 16699900,
+      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_183555539?x=416&y=416&format=webp&quality=60&sp=yes&strip=yes&trim=yes&ex=416&ey=416&align=center&resizesource&unsharp=0.5x0.5",
+      "page_index": null,
+      "source_url": "https://www.mediamarkt.com.tr/tr/product/_apple-mjxv4tua-iphone-18-pro-max-512-gb-akilli-telefon-bordo-1256778.html"
+    },
+    {
+      "name": "APPLE MJRR4TU/A iPhone 18 Pro 256 GB Akıllı Telefon Bordo",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 13109900,
+      "old_price_minor": 13799900,
+      "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_183552967?x=416&y=416&format=webp&quality=60&sp=yes&strip=yes&trim=yes&ex=416&ey=416&align=center&resizesource&unsharp=0.5x0.5",
+      "page_index": null,
+      "source_url": "https://www.mediamarkt.com.tr/tr/product/_apple-mjrr4tua-iphone-18-pro-256-gb-akilli-telefon-bordo-1256758.html"
+    }
+  ]
+}

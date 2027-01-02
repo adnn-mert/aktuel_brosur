@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "brochure_id": "cagri-1798201431206-9092-dev-indirim-web-pdf",
+  "currency": "TRY",
+  "products": [
+    {
+      "name": "Yudum Ayçiçek Yağı 5 Lt.",
+      "brand": "Yudum",
+      "quantity_text": "5 Lt.",
+      "price_minor": 46995,
+      "old_price_minor": 62495,
+      "image": "media/ocr/fb7d1910506576f4cd67e7d8b0b43815.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr"
+    },
+    {
+      "name": "Kahve Dünyası Türk Kahvesi Orta 100 Gr.",
+      "brand": "Kahve Dünyası",
+      "quantity_text": "100 Gr.",
+      "price_minor": 5995,
+      "old_price_minor": 9995,
+      "image": "media/ocr/e8f8aa727adad82dc5aae453b0543ac4.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr"
+    },
+    {
+      "name": "Superfresh Ton Balık 3x140 Gr.",
+      "brand": "Superfresh",
+      "quantity_text": "3x140 Gr.",
+      "price_minor": 16995,
+      "old_price_minor": 40995,
+      "image": "media/ocr/5d8c7394f57db6ca6cfa148f01f3cba0.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr"
+    },
+    {
+      "name": "Hasata Kahramanmaraş Patlayan Mısır 500 Gr.",
+      "brand": "Hasata",
+      "quantity_text": "500 Gr.",
+      "price_minor": 2995,
+      "old_price_minor": 4995,
+      "image": "media/ocr/3079754721080266c48a4812399efb8d.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr"
+    },
+    {
+      "name": "Kokteyl Özel 5'li Kg.",
+      "brand": null,
+      "quantity_text": "5'li Kg.",
+      "price_minor": 49995,
+      "old_price_minor": 69995,
+      "image": "media/ocr/82f2ed7672f457b0b59d41904c2ff6d4.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "weight"
+    },
+    {
+      "name": "Bingo Toz Çamaşır Deterjanı Mutlu Yuvam 8 Kg.",
+      "brand": "Bingo",
+      "quantity_text": "8 Kg.",
+      "price_minor": 29995,
+      "old_price_minor": 44995,
+      "image": "media/ocr/3f3a705dee68bfbb4781a6c9cb055cd1.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr"
+    },
+    {
+      "name": "Turco Yüzey Temizlik Havlusu 100'lü Çeşitleri",
+      "brand": "Turco",
+      "quantity_text": "100'lü",
+      "price_minor": 5995,
+      "old_price_minor": 9695,
+      "image": "media/ocr/f7f919979f34f59f9ac05d6f66994fa3.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "Sinbo El Blender Seti SHB-7550",
+      "brand": "Sinbo",
+      "quantity_text": null,
+      "price_minor": 99900,
+      "old_price_minor": 159995,
+      "image": "media/ocr/bd1071b80c757f8e4b06eee148365462.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr"
+    },
+    {
+      "name": "Rovos Mısır Patlatma Makinesi RV-1010",
+      "brand": "Rovos",
+      "quantity_text": null,
+      "price_minor": 99995,
+      "old_price_minor": 149995,
+      "image": "media/ocr/76591b4737ea98f6e678fc51b39346f8.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr"
+    },
+    {
+      "name": "Düdanlı Bey Çiğ Köfte Kg.",
+      "brand": "Düdanlı Bey",
+      "quantity_text": null,
+      "price_minor": 9995,
+      "old_price_minor": 18995,
+      "image": "media/ocr/db66d261e09077550560d20226b4a946.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "weight"
+    },
+    {
+      "name": "Avokado Adet",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 3995,
+      "old_price_minor": 7995,
+      "image": "media/ocr/bcadedd0e29e641e7cd42c46e5c10f6b.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "Portakal Washington Kg.",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 2999,
+      "old_price_minor": 4999,
+      "image": "media/ocr/4b961355c9826bc74f68be689b16651b.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "weight"
+    },
+    {
+      "name": "Nar Kg.",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 7999,
+      "old_price_minor": 11999,
+      "image": "media/ocr/f97e394d1607967e90a33d9b789fc935.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "weight"
+    },
+    {
+      "name": "Kuzu Külbastı Kg.",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 114995,
+      "old_price_minor": 148995,
+      "image": "media/ocr/0bec4b3fff9a201d909d9cbf37d1ccf1.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "weight"
+    },
+    {
+      "name": "Kuzu Haşlama & Kapama Kg.",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 81995,
+      "old_price_minor": 95995,
+      "image": "media/ocr/b268126f0c34af699caf972e3de05810.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "weight"
+    }
+  ]
+}

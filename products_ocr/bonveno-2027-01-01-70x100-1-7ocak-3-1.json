@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "brochure_id": "bonveno-2027-01-01-70x100-1-7ocak-3-1",
+  "currency": "TRY",
+  "products": [
+    {
+      "name": "Mandalina Satsuma",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 5990,
+      "old_price_minor": 8990,
+      "image": "media/ocr/2558a37256ac3d4f8a308aef5d9037f7.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "weight"
+    },
+    {
+      "name": "Elma Granny Smith",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 9990,
+      "old_price_minor": 13990,
+      "image": "media/ocr/6fa84de923fe77ef090b8e04b2db72bd.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "weight"
+    },
+    {
+      "name": "Portakal Suyu / Nar Suyu",
+      "brand": "Metro Chef",
+      "quantity_text": "2 L",
+      "price_minor": 29990,
+      "old_price_minor": 39990,
+      "image": "media/ocr/4259c2ebfe805875e56f10199a971424.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "Dana Kuzu Döner",
+      "brand": "Bonfilet",
+      "quantity_text": "250 g'lık pakette",
+      "price_minor": 15990,
+      "old_price_minor": 20990,
+      "image": "media/ocr/2e91bbe71bddf2b5652af438abd991dd.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "Piliç Parmak Bonfile",
+      "brand": "Keskinoğlu",
+      "quantity_text": null,
+      "price_minor": 29990,
+      "old_price_minor": 34990,
+      "image": "media/ocr/e5ebaf5bbf70b89cc461cfcb3445c5fa.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "weight"
+    },
+    {
+      "name": "Tereyağı Tuzlu / Tuzsuz",
+      "brand": "Kebir",
+      "quantity_text": "500 g",
+      "price_minor": 39990,
+      "old_price_minor": 47990,
+      "image": "media/ocr/91909550255b4127a0a6143ce8945d97.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    }
+  ]
+}

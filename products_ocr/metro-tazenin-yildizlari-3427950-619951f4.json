@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "brochure_id": "metro-tazenin-yildizlari-3427950-619951f4",
+  "currency": "TRY",
+  "products": [
+    {
+      "name": "Probiyotik Yoğurt Çeşitleri",
+      "brand": "ACTIVIA",
+      "quantity_text": "4x100 g",
+      "price_minor": 10490,
+      "old_price_minor": null,
+      "image": "media/ocr/5ca8b7489568cfe2ae16b2acca47d0b4.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "Yağlı Süt",
+      "brand": "İÇİM",
+      "quantity_text": "1 L",
+      "price_minor": 5990,
+      "old_price_minor": null,
+      "image": "media/ocr/7916c4d56c10102c31a8bb1673655ed3.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "Peynir Çeşitleri",
+      "brand": "TAHSİLDAROĞLU",
+      "quantity_text": "450 g / 500 g",
+      "price_minor": 49990,
+      "old_price_minor": null,
+      "image": "media/ocr/af2cc3f6c1d95f957513d30ab4d2f641.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "Taze Kaşar Peyniri",
+      "brand": "BAHÇIVAN",
+      "quantity_text": "1 kg",
+      "price_minor": 49990,
+      "old_price_minor": null,
+      "image": "media/ocr/e48efc7a90c1397862f95cca48b160f4.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "Dana Kangal Sucuk",
+      "brand": "CUMHURİYET",
+      "quantity_text": "300 g",
+      "price_minor": 39990,
+      "old_price_minor": null,
+      "image": "media/ocr/bd10f9576c8cfd524e4279822e013dce.webp",
+      "page_index": 1,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "FÜME ET",
+      "brand": "METRO Chef",
+      "quantity_text": "100 g",
+      "price_minor": 35990,
+      "old_price_minor": null,
+      "image": "media/ocr/a373a9db938896655f920d85183de153.webp",
+      "page_index": 1,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "KAPLAMALI TEMPURA KARİDES*",
+      "brand": "METRO Chef",
+      "quantity_text": "1 kg",
+      "price_minor": 129990,
+      "old_price_minor": null,
+      "image": "media/ocr/32a05fb6f2e3ae410983d72675d3cd11.webp",
+      "page_index": 1,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "KAYSERİ MANTISI",
+      "brand": "METRO Chef",
+      "quantity_text": "1 kg",
+      "price_minor": 74990,
+      "old_price_minor": null,
+      "image": "media/ocr/e30eeec31aacafe4840e87fa8e63c7cf.webp",
+      "page_index": 1,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    }
+  ]
+}

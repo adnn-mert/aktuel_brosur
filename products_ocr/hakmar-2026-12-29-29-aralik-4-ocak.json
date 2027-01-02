@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "brochure_id": "hakmar-2026-12-29-29-aralik-4-ocak",
+  "currency": "TRY",
+  "products": [
+    {
+      "name": "Muz İthal Kg",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 9990,
+      "old_price_minor": null,
+      "image": "media/ocr/c80c5efc20387b0d6ddd547ee0bf0728.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "weight"
+    },
+    {
+      "name": "Portakal Finike Kg",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 3990,
+      "old_price_minor": null,
+      "image": "media/ocr/db35b391097b2ddb6ae5be6eef104ad9.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "weight"
+    },
+    {
+      "name": "Mandalina Yeşil Kg",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 2490,
+      "old_price_minor": null,
+      "image": "media/ocr/5d446cfd96752063f908af5bd183ff64.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "weight"
+    },
+    {
+      "name": "Elma Kırmızı-Golden - Granny Kg",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 4990,
+      "old_price_minor": null,
+      "image": "media/ocr/9e3359d8083fa0880311ba83c4e90269.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "weight"
+    },
+    {
+      "name": "Havuç Kg",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 3990,
+      "old_price_minor": null,
+      "image": "media/ocr/2aad9656d4cc1ac0a7d3b6ba0980a70e.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "weight"
+    },
+    {
+      "name": "Fermente Kangal-Örgü Sucuk Kg",
+      "brand": "Danet",
+      "quantity_text": null,
+      "price_minor": 96900,
+      "old_price_minor": null,
+      "image": "media/ocr/acb543d2f8991c1c120cbc955a8ee142.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "weight"
+    },
+    {
+      "name": "Klasik Beyaz Peynir Kg",
+      "brand": "Kırçam",
+      "quantity_text": null,
+      "price_minor": 39990,
+      "old_price_minor": null,
+      "image": "media/ocr/507ad295bdd0f5b276a545d6c2d8d04d.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "weight"
+    },
+    {
+      "name": "Kaşar Peyniri",
+      "brand": "Teksüt",
+      "quantity_text": "600 Gr",
+      "price_minor": 26990,
+      "old_price_minor": null,
+      "image": "media/ocr/85b760e61b1cc88d4cd078ea48586b3a.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "Zeytin Hiper Kg (KLB 321-380)",
+      "brand": "Haktat",
+      "quantity_text": null,
+      "price_minor": 9990,
+      "old_price_minor": null,
+      "image": "media/ocr/fcef537526cd79af302616042968b063.webp",
+      "page_index": 0,
+      "source_url": null,
+      "source": "ocr",
+      "sale_unit": "weight"
+    }
+  ]
+}

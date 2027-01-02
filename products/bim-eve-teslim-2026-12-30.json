@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "brochure_id": "bim-eve-teslim-2026-12-30",
+  "currency": "TRY",
+  "products": [
+    {
+      "name": "XDRIVE TORYUM OYUNCU KOLTUĞU",
+      "brand": "XDRIVE",
+      "quantity_text": null,
+      "price_minor": 850000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1743_kucuk_543X467_7556_1_0009_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/xdrive-toryum-oyuncu-koltugu-21-12/aktuel.aspx",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "XDRIVE 15’Lİ PLUS OYUNCU KOLTUĞU",
+      "brand": "XDRIVE",
+      "quantity_text": null,
+      "price_minor": 899000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1743_kucuk_543X467_608_1_0008_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/xdrive-15-li-plus-oyuncu-koltugu-21-12/aktuel.aspx",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "RÜZGAR OYUNCU MASASI",
+      "brand": "XDRIVE",
+      "quantity_text": null,
+      "price_minor": 549000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1743_kucuk_543X467_3690_1_0007_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/ruzgar-oyuncu-masasi-21-12/aktuel.aspx",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "ANDROİD PROJEKSİYON CİHAZI PSM150",
+      "brand": "POLOSMART",
+      "quantity_text": null,
+      "price_minor": 495000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1743_kucuk_543X467_1341_1_0006_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/android-projeksiyon-cihazi-psm150-21-12/aktuel.aspx",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "MOBİL ÇOCUK ÇALIŞMA MASASI",
+      "brand": "SFYZONE",
+      "quantity_text": null,
+      "price_minor": 1099900,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1743_kucuk_543X467_588_1_0005_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/mobil-cocuk-calisma-masasi-21-12/aktuel.aspx",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "4 KAPAKLI BÖLMELİ ÇOK AMAÇLI DOLAP",
+      "brand": "DİENNİ",
+      "quantity_text": null,
+      "price_minor": 289000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1743_kucuk_543X467_5140_1_0004_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/4-kapakli-bolmeli-cok-amacli-dolap-21-12/aktuel.aspx",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "4 KAPAKLI AYAKKABILIK",
+      "brand": "DİENNİ",
+      "quantity_text": null,
+      "price_minor": 279000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1743_kucuk_543X467_5333_1_0003_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/4-kapakli-ayakkabilik-21-12/aktuel.aspx",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "HAGI KOMBİ DOLABI BOY RAFLI",
+      "brand": "FLY",
+      "quantity_text": null,
+      "price_minor": 675000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1743_kucuk_543X467_8258_1_0002_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/hagi-kombi-dolabi-boy-rafli-21-12/aktuel.aspx",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "HALI",
+      "brand": "BELLA MASION",
+      "quantity_text": null,
+      "price_minor": 490000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1743_kucuk_543X467_7425_1_0001_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/hali-21-12/aktuel.aspx",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "HALI",
+      "brand": "BELLA MASION",
+      "quantity_text": null,
+      "price_minor": 490000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1743_kucuk_543X467_4748_1_0000_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/hali-21-12/aktuel.aspx",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "HALI",
+      "brand": "BELLA MAISON",
+      "quantity_text": null,
+      "price_minor": 250000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1743_kucuk_543X467_6564_1_0001_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/hali-21-12/aktuel.aspx",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "HALI",
+      "brand": "BELLA MAISON",
+      "quantity_text": null,
+      "price_minor": 250000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1743_kucuk_543X467_8172_1_0000_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/hali-21-12/aktuel.aspx",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "HALI",
+      "brand": "BELLA MAISON",
+      "quantity_text": null,
+      "price_minor": 890000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1743_kucuk_543X467_3424_1_0001_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/hali-21-12/aktuel.aspx",
+      "sale_unit": "piece"
+    },
+    {
+      "name": "HALI",
+      "brand": "BELLA MAISON",
+      "quantity_text": null,
+      "price_minor": 890000,
+      "old_price_minor": null,
+      "image": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1743_kucuk_543X467_6113_1_0000_vector-smart-object.jpg",
+      "page_index": null,
+      "source_url": "https://www.bim.com.tr/aktuel-urunler/hali-21-12/aktuel.aspx",
+      "sale_unit": "piece"
+    }
+  ]
+}

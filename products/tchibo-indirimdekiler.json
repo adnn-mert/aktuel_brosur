@@ -1,0 +1,1797 @@
+{
+  "schema_version": 1,
+  "brochure_id": "tchibo-indirimdekiler",
+  "currency": "TRY",
+  "products": [
+    {
+      "name": "Çift Yönlü Pelüş Battaniye, Lacivert",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 239900,
+      "old_price_minor": 299900,
+      "image": "https://www.tchibo.com.tr/img/gwgJEwFE/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/147955775633/cift-yonlu-pelus-battaniye?article_id=138203841347"
+    },
+    {
+      "name": "Çift Yönlü Pelüş Battaniye, Kırmızı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 239900,
+      "old_price_minor": 299900,
+      "image": "https://www.tchibo.com.tr/img/gQQpkQjd/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/147955775633/cift-yonlu-pelus-battaniye?article_id=136328105554"
+    },
+    {
+      "name": "Mini Poşet Kapatıcı, Şarjlı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 56900,
+      "old_price_minor": 114900,
+      "image": "https://www.tchibo.com.tr/img/gwQHuwlu/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/167619596890/mini-poset-kapatici-sarjli?article_id=165001962939"
+    },
+    {
+      "name": "8 Adet Ekstra İnce Kıyafet Askısı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 44900,
+      "old_price_minor": 89900,
+      "image": "https://www.tchibo.com.tr/img/gAAXWop8/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/138134145710/8-adet-ekstra-ince-kiyafet-askisi?article_id=120285279410"
+    },
+    {
+      "name": "Paslanmaz Çelik Huni Seti",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 96900,
+      "old_price_minor": 194900,
+      "image": "https://www.tchibo.com.tr/img/gAwbsglB/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/122486723311/paslanmaz-celik-huni-seti?article_id=191628761287"
+    },
+    {
+      "name": "2 Adet Kase",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 111900,
+      "old_price_minor": 139900,
+      "image": "https://www.tchibo.com.tr/img/ggAnUFlk/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/147729377379/2-adet-kase?article_id=179272960218"
+    },
+    {
+      "name": "4 Adet Tereyağı Bıçağı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 76900,
+      "old_price_minor": 109900,
+      "image": "https://www.tchibo.com.tr/img/gQQouZsl/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/196170400111/4-adet-tereyagi-bicagi?article_id=166669464015"
+    },
+    {
+      "name": "2 Adet LED'li Mantar Lamba",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 95900,
+      "old_price_minor": 119900,
+      "image": "https://www.tchibo.com.tr/img/gggYN5yS/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/158493476374/2-adet-ledli-mantar-lamba?article_id=189264861197"
+    },
+    {
+      "name": "Çok İşlevli Şarjlı LED Lamba",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 79900,
+      "old_price_minor": 159900,
+      "image": "https://www.tchibo.com.tr/img/gAgmdEGo/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/173632009636/cok-islevli-sarjli-led-lamba?article_id=198746710234"
+    },
+    {
+      "name": "LED'li Dış Mekan Çam Ağacı, yakl. 75 cm",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 299900,
+      "old_price_minor": 599900,
+      "image": "https://www.tchibo.com.tr/img/gAQXm3VW/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/129966371816/ledli-dis-mekan-cam-agaci-yakl-75-cm?article_id=143966114868"
+    },
+    {
+      "name": "Baharatlık ve Baharat Kavanozları",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 239900,
+      "old_price_minor": 299900,
+      "image": "https://www.tchibo.com.tr/img/gQwYMOUg/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/140519714783/baharatlik-ve-baharat-kavanozlari?article_id=146407965426"
+    },
+    {
+      "name": "Taşınabilir Termos Kap",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 84900,
+      "old_price_minor": 169900,
+      "image": "https://www.tchibo.com.tr/img/gwg28uVh/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/169154556062/tasinabilir-termos-kap?article_id=134865553395"
+    },
+    {
+      "name": "Teddy Yumuşak Battaniye",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 124900,
+      "old_price_minor": 249900,
+      "image": "https://www.tchibo.com.tr/img/ggA5dYFb/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/184463832044/teddy-yumusak-battaniye?article_id=101478265287"
+    },
+    {
+      "name": "Teleskopik Toz Toplayıcı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 55900,
+      "old_price_minor": 79900,
+      "image": "https://www.tchibo.com.tr/img/ggw3rT1Z/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/109173461217/teleskopik-toz-toplayici?article_id=146380746383"
+    },
+    {
+      "name": "2 Adet Küp Saklama Kabı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 59900,
+      "old_price_minor": 99900,
+      "image": "https://www.tchibo.com.tr/img/ggAoaLPW/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/168633363722/2-adet-kup-saklama-kabi?article_id=179837262895"
+    },
+    {
+      "name": "Tüy Temizleme Cihazı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 79900,
+      "old_price_minor": 99900,
+      "image": "https://www.tchibo.com.tr/img/gQwXLPvx/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/178701953310/tuy-temizleme-cihazi?article_id=140575388269"
+    },
+    {
+      "name": "Marmelat ve Bal Kaşığı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 39900,
+      "old_price_minor": 79900,
+      "image": "https://www.tchibo.com.tr/img/gQgmNwvu/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/126475176740/marmelat-ve-bal-kasigi?article_id=128426348205"
+    },
+    {
+      "name": "Yumurta Açıcı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 55900,
+      "old_price_minor": 79900,
+      "image": "https://www.tchibo.com.tr/img/gAQocoWs/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/187267103502/yumurta-acici?article_id=141112892764"
+    },
+    {
+      "name": "Manuel Çoklu Doğrayıcı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 95900,
+      "old_price_minor": 119900,
+      "image": "https://www.tchibo.com.tr/img/gQQqHwf1/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/175767044697/manuel-coklu-dograyici?article_id=191640032295"
+    },
+    {
+      "name": "3 Adet Seyahat Düzenleme Çantası",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 91900,
+      "old_price_minor": 183900,
+      "image": "https://www.tchibo.com.tr/img/ggw4AxzD/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/136929074747/3-adet-seyahat-duzenleme-cantasi?article_id=159575764306"
+    },
+    {
+      "name": "Malzeme Arabası",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 89900,
+      "old_price_minor": 179900,
+      "image": "https://www.tchibo.com.tr/img/gwAnrE4C/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/168029041067/malzeme-arabasi?article_id=195853606852"
+    },
+    {
+      "name": "Döner Tepsi",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 71900,
+      "old_price_minor": 89900,
+      "image": "https://www.tchibo.com.tr/img/gggrsAVK/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/126411262998/doner-tepsi?article_id=156814862127"
+    },
+    {
+      "name": "Kamping Işık Zinciri ve Işıldak",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 68900,
+      "old_price_minor": 137900,
+      "image": "https://www.tchibo.com.tr/img/gAQ4VyvT/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/168184141561/kamping-isik-zinciri-ve-isildak?article_id=120886493560"
+    },
+    {
+      "name": "Elektrikli Profesyonel Temizlik Fırçası",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 171900,
+      "old_price_minor": 286900,
+      "image": "https://www.tchibo.com.tr/img/gwAJTtWC/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/147160585942/elektrikli-profesyonel-temizlik-fircasi?article_id=139818062054"
+    },
+    {
+      "name": "Limon Sıkacağı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 54900,
+      "old_price_minor": 99900,
+      "image": "https://www.tchibo.com.tr/img/gQAHFFST/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/164247533995/limon-sikacagi?article_id=122184527585"
+    },
+    {
+      "name": "Narenciye Sıkacağı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 54900,
+      "old_price_minor": 109900,
+      "image": "https://www.tchibo.com.tr/img/gAAYx7vu/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/171902171986/narenciye-sikacagi?article_id=138021983951"
+    },
+    {
+      "name": "3 Adet Uzatılabilir Çekmece Düzenleyici",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 53900,
+      "old_price_minor": 89900,
+      "image": "https://www.tchibo.com.tr/img/gQAXdzwJ/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/162497807353/3-adet-uzatilabilir-cekmece-duzenleyici?article_id=197433465030"
+    },
+    {
+      "name": "Rahatlama Yastığı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 44900,
+      "old_price_minor": 89900,
+      "image": "https://www.tchibo.com.tr/img/gQA3hfcC/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/118025349058/rahatlama-yastigi?article_id=179872362280"
+    },
+    {
+      "name": "LED'li Pin Oyunu",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 59900,
+      "old_price_minor": 119900,
+      "image": "https://www.tchibo.com.tr/img/gwQZuwqE/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/182694216410/ledli-pin-oyunu?article_id=113276673655"
+    },
+    {
+      "name": "Temizlik Fırçaları Seti",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 71900,
+      "old_price_minor": 119900,
+      "image": "https://www.tchibo.com.tr/img/gggK1QP9/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/119802348710/temizlik-fircalari-seti?article_id=190550232987"
+    },
+    {
+      "name": "2 Adet LED'li Bardak Altlığı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 71900,
+      "old_price_minor": 89900,
+      "image": "https://www.tchibo.com.tr/img/gQA5mKlh/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/122542143521/2-adet-ledli-bardak-altligi?article_id=168890733616"
+    },
+    {
+      "name": "2 Adet Çiftli Kanca",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 47900,
+      "old_price_minor": 59900,
+      "image": "https://www.tchibo.com.tr/img/gQgoNK6S/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/162024449434/2-adet-ciftli-kanca?article_id=145821962455"
+    },
+    {
+      "name": "2 Adet LED Dolap Lambası",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 55900,
+      "old_price_minor": 79900,
+      "image": "https://www.tchibo.com.tr/img/gAA3NZFs/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/169798656701/2-adet-led-dolap-lambasi?article_id=151829803027"
+    },
+    {
+      "name": "Mutfak Önlüğü",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 45900,
+      "old_price_minor": 91900,
+      "image": "https://www.tchibo.com.tr/img/gwwnlzTF/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/154381879322/mutfak-onlugu?article_id=145881311078"
+    },
+    {
+      "name": "Deterjan Kutusu",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 54900,
+      "old_price_minor": 91900,
+      "image": "https://www.tchibo.com.tr/img/ggQYNblh/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/125520639789/deterjan-kutusu?article_id=184923025608"
+    },
+    {
+      "name": "LED'li Gerçek Mum Çiçek",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 90900,
+      "old_price_minor": 129900,
+      "image": "https://www.tchibo.com.tr/img/ggwY2uQZ/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/156525172591/ledli-gercek-mum-cicek?article_id=113144893313"
+    },
+    {
+      "name": "Aşamalı Düzenleyici",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 53900,
+      "old_price_minor": 89900,
+      "image": "https://www.tchibo.com.tr/img/gQwH2cYV/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/101065354299/asamali-duzenleyici?article_id=191542193621"
+    },
+    {
+      "name": "LED Çalışma Işığı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 44900,
+      "old_price_minor": 89900,
+      "image": "https://www.tchibo.com.tr/img/gQgnyb3V/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/178809454707/led-calisma-isigi?article_id=141661563401"
+    },
+    {
+      "name": "Disko Topu",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 103900,
+      "old_price_minor": 129900,
+      "image": "https://www.tchibo.com.tr/img/gggJxpPH/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/198735205436/disko-topu?article_id=100098024628"
+    },
+    {
+      "name": "2 Adet Kurabiye Kutusu",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 84900,
+      "old_price_minor": 169900,
+      "image": "https://www.tchibo.com.tr/img/gQgHmRhv/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/196949947576/2-adet-kurabiye-kutusu?article_id=139220788075"
+    },
+    {
+      "name": "7 Adet LED'li Galaksi Kristal Küre",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 239900,
+      "old_price_minor": 299900,
+      "image": "https://www.tchibo.com.tr/img/gAA5EHQ5/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/156974394752/ledli-galaksi-kristal-kure?article_id=102653977890"
+    },
+    {
+      "name": "Kar Tanesi Desenli Çay Süzgeci",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 95900,
+      "old_price_minor": 119900,
+      "image": "https://www.tchibo.com.tr/img/gwwrcgEv/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/165535970597/kar-tanesi-desenli-cay-suzgeci?article_id=158639866495"
+    },
+    {
+      "name": "Küçük Takı Kutusu",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 79900,
+      "old_price_minor": 99900,
+      "image": "https://www.tchibo.com.tr/img/ggQmOvHv/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/188583485533/kucuk-taki-kutusu?article_id=184298953447"
+    },
+    {
+      "name": "2'si 1 Arada LED Çok İşlevli Işık",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 44900,
+      "old_price_minor": 89900,
+      "image": "https://www.tchibo.com.tr/img/gAA3ifSC/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/152099564880/2si-1-arada-led-cok-islevli-isik?article_id=139785827608"
+    },
+    {
+      "name": "Dekorlu Jumbo Kupa",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 54900,
+      "old_price_minor": 109900,
+      "image": "https://www.tchibo.com.tr/img/gwwHUVCo/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/138826080770/dekorlu-jumbo-kupa?article_id=173645752839"
+    },
+    {
+      "name": "Silindir Yastık",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 71900,
+      "old_price_minor": 119900,
+      "image": "https://www.tchibo.com.tr/img/gAQIKBtW/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/196150511119/silindir-yastik?article_id=122251207045"
+    },
+    {
+      "name": "Mikrofiber Saç Havlusu",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 35900,
+      "old_price_minor": 59900,
+      "image": "https://www.tchibo.com.tr/img/ggA4Hk83/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/188714450269/mikrofiber-sac-havlusu?article_id=190032300703"
+    },
+    {
+      "name": "2 Adet Çok İşlevli Elbise Askısı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 33900,
+      "old_price_minor": 68900,
+      "image": "https://www.tchibo.com.tr/img/gQg3xROW/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/127505258217/2-adet-cok-islevli-elbise-askisi?article_id=186373149042"
+    },
+    {
+      "name": "4 Adet Amerikan Servis",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 49900,
+      "old_price_minor": 99900,
+      "image": "https://www.tchibo.com.tr/img/gwg3igpr/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/164207756011/4-adet-amerikan-servis?article_id=135139730716"
+    },
+    {
+      "name": "12 Adet Atıştırmalık Kürdanı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 63900,
+      "old_price_minor": 79900,
+      "image": "https://www.tchibo.com.tr/img/gAAIiaPm/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/182869205896/12-adet-atistirmalik-kurdani?article_id=142921949097"
+    },
+    {
+      "name": "LED'li Galaksi Kristal Küre",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 183900,
+      "old_price_minor": 229900,
+      "image": "https://www.tchibo.com.tr/img/gQQZ03xC/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/156974394752/ledli-galaksi-kristal-kure?article_id=179470028793"
+    },
+    {
+      "name": "LED'li USB Işık Zinciri",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 59900,
+      "old_price_minor": 119900,
+      "image": "https://www.tchibo.com.tr/img/gAgG9JDo/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/130670374755/ledli-usb-isik-zinciri?article_id=102540928037"
+    },
+    {
+      "name": "Taşınabilir Kahvaltı Kabı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 44900,
+      "old_price_minor": 89900,
+      "image": "https://www.tchibo.com.tr/img/gQAH6t1n/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/108764017040/tasinabilir-kahvalti-kabi?article_id=133438942343"
+    },
+    {
+      "name": "Servis Tabağı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 44900,
+      "old_price_minor": 89900,
+      "image": "https://www.tchibo.com.tr/img/gAwXhQKv/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/130737862844/servis-tabagi?article_id=144797684890"
+    },
+    {
+      "name": "Elektrikli Temizlik Fırçası",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 85900,
+      "old_price_minor": 171900,
+      "image": "https://www.tchibo.com.tr/img/ggQn7JHO/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/114315139746/elektrikli-temizlik-fircasi?article_id=142451124062"
+    },
+    {
+      "name": "2'si 1 Arada Battaniye ve Yastık",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 77900,
+      "old_price_minor": 129900,
+      "image": "https://www.tchibo.com.tr/img/gwAYZwjs/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/181465446784/2si-1-arada-battaniye-ve-yastik?article_id=119996966142"
+    },
+    {
+      "name": "Silinebilir Masa Örtüsü, yakl. 90 x 90 cm",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 24900,
+      "old_price_minor": 49900,
+      "image": "https://www.tchibo.com.tr/img/gQgW4d6d/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/164589927178/silinebilir-masa-ortusu?article_id=184982374231"
+    },
+    {
+      "name": "Dönebilen Düzenleyici",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 88900,
+      "old_price_minor": 148900,
+      "image": "https://www.tchibo.com.tr/img/gwQXKMgy/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/155427603025/donebilen-duzenleyici?article_id=184015738067"
+    },
+    {
+      "name": "Metal Kase",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 83900,
+      "old_price_minor": 139900,
+      "image": "https://www.tchibo.com.tr/img/gQQoDc7q/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/122128687902/metal-kase?article_id=161422889829"
+    },
+    {
+      "name": "4 Adet Yuvarlak Amerikan Servisi, Yeşil",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 69900,
+      "old_price_minor": 99900,
+      "image": "https://www.tchibo.com.tr/img/gwwHsRTh/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/136165841927/4-adet-yuvarlak-amerikan-servisi?article_id=170598011104"
+    },
+    {
+      "name": "Emici Kurulama Bezi",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 47900,
+      "old_price_minor": 68900,
+      "image": "https://www.tchibo.com.tr/img/ggwYpmKp/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/142500086445/emici-kurulama-bezi?article_id=103515549409"
+    },
+    {
+      "name": "Tutamaklı Kap, Küçük",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 45900,
+      "old_price_minor": 91900,
+      "image": "https://www.tchibo.com.tr/img/gAQmPc8X/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/162816064778/tutamakli-kap?article_id=154028214617"
+    },
+    {
+      "name": "2 Adet Bulaşık Bezi Tutucu",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 62900,
+      "old_price_minor": 89900,
+      "image": "https://www.tchibo.com.tr/img/gwAGdB3q/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/123516804788/2-adet-bulasik-bezi-tutucu?article_id=125931638139"
+    },
+    {
+      "name": "Şarjlı LED Duvar Lambası",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 119900,
+      "old_price_minor": 149900,
+      "image": "https://www.tchibo.com.tr/img/ggQp89TZ/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/135684662895/sarjli-led-duvar-lambasi?article_id=170226415970"
+    },
+    {
+      "name": "2 Adet LED'li Seramik Melek",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 95900,
+      "old_price_minor": 119900,
+      "image": "https://www.tchibo.com.tr/img/gAgZBHz2/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/166108336381/ledli-seramik-melek?article_id=193825044794"
+    },
+    {
+      "name": "4 Adet Çamaşır Makinesi Titreşim Damperi",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 35900,
+      "old_price_minor": 59900,
+      "image": "https://www.tchibo.com.tr/img/ggQHrPtu/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/183656574474/4-adet-camasir-makinesi-titresim-damperi?article_id=103356550024"
+    },
+    {
+      "name": "4 Adet Kapı Askısı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 29900,
+      "old_price_minor": 59900,
+      "image": "https://www.tchibo.com.tr/img/gwQWGPTR/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/103646474269/4-adet-kapi-askisi?article_id=143540502509"
+    },
+    {
+      "name": "4 Adet Buzdolabı Magneti",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 29900,
+      "old_price_minor": 59900,
+      "image": "https://www.tchibo.com.tr/img/gwAW8O04/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/112549770878/4-adet-buzdolabi-magneti?article_id=111652994028"
+    },
+    {
+      "name": "3 Adet Mini Mutfak Aleti",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 69900,
+      "old_price_minor": 99900,
+      "image": "https://www.tchibo.com.tr/img/gwgako06/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/191311212465/3-adet-mini-mutfak-aleti?article_id=107311579300"
+    },
+    {
+      "name": "Deterjan Dispenseri ve Sünger Tutucu",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 54900,
+      "old_price_minor": 91900,
+      "image": "https://www.tchibo.com.tr/img/ggAIKmi2/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/189907453353/deterjan-dispenseri-ve-sunger-tutucu?article_id=183047289815"
+    },
+    {
+      "name": "2 Adet Leke Çıkarıcı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 35900,
+      "old_price_minor": 59900,
+      "image": "https://www.tchibo.com.tr/img/gAQWvcb5/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/117953614203/2-adet-leke-cikarici?article_id=180570994243"
+    },
+    {
+      "name": "İç İçe Geçirilebilir Saklama Kutusu",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 50900,
+      "old_price_minor": 102900,
+      "image": "https://www.tchibo.com.tr/img/gAwH7RXD/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/153972435145/ic-ice-gecirilebilir-saklama-kutusu?article_id=105486154071"
+    },
+    {
+      "name": "4 Adet Yuvarlak Amerikan Servisi, Kırmızı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 69900,
+      "old_price_minor": 99900,
+      "image": "https://www.tchibo.com.tr/img/gQw38gMF/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/136165841927/4-adet-yuvarlak-amerikan-servisi?article_id=172473746897"
+    },
+    {
+      "name": "Teleskopik Süzgeç",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 69900,
+      "old_price_minor": 99900,
+      "image": "https://www.tchibo.com.tr/img/gQAYK7eQ/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/151653917066/teleskopik-suzgec?article_id=171352472380"
+    },
+    {
+      "name": "2 Adet LED Işıklı Anahtar",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 49900,
+      "old_price_minor": 99900,
+      "image": "https://www.tchibo.com.tr/img/gAgZPJ4M/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/101232522672/2-adet-led-isikli-anahtar?article_id=197247667463"
+    },
+    {
+      "name": "2 Çift Toz Eldiveni",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 49900,
+      "old_price_minor": 71900,
+      "image": "https://www.tchibo.com.tr/img/gAAqE9RY/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/134423936398/2-cift-toz-eldiveni?article_id=195497222897"
+    },
+    {
+      "name": "Pelüş Kırlent, Ekose, 50 x 50 cm",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 95900,
+      "old_price_minor": 119900,
+      "image": "https://www.tchibo.com.tr/img/ggA5kW2g/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/139052479024/pelus-kirlent?article_id=169102592509"
+    },
+    {
+      "name": "2 Adet Ekstra Büyük Çamaşır Filesi",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 47900,
+      "old_price_minor": 79900,
+      "image": "https://www.tchibo.com.tr/img/gggLsBJ0/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/187016569490/2-adet-ekstra-buyuk-camasir-filesi?article_id=111018492581"
+    },
+    {
+      "name": "LED'li Gerçek Mum Çam Ağacı, Büyük",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 94900,
+      "old_price_minor": 189900,
+      "image": "https://www.tchibo.com.tr/img/ggA3EEiJ/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/107853504839/gercek-led-mum-cam-agaci?article_id=104575663215"
+    },
+    {
+      "name": "Aydınlatmalı Elbise Askısı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 82900,
+      "old_price_minor": 137900,
+      "image": "https://www.tchibo.com.tr/img/gAAKGRID/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/115674874108/aydinlatmali-elbise-askisi?article_id=181385225003"
+    },
+    {
+      "name": "LED'li Şişe Mantarı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 71900,
+      "old_price_minor": 89900,
+      "image": "https://www.tchibo.com.tr/img/gAwpUtYL/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/109984293134/ledli-sise-mantari?article_id=170766469409"
+    },
+    {
+      "name": "Cam ve Aynalar için Sihirli Bez",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 35900,
+      "old_price_minor": 59900,
+      "image": "https://www.tchibo.com.tr/img/gAAad9X2/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/171273713573/cam-ve-aynalar-icin-sihirli-bez?article_id=124148643132"
+    },
+    {
+      "name": "Toplama Hazneli Şişe Açacağı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 34900,
+      "old_price_minor": 69900,
+      "image": "https://www.tchibo.com.tr/img/gAQrQFQ9/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/136591600749/toplama-hazneli-sise-acacagi?article_id=185123613493"
+    },
+    {
+      "name": "Süngerlik",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 34900,
+      "old_price_minor": 69900,
+      "image": "https://www.tchibo.com.tr/img/gAA2c021/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/146508664190/sungerlik?article_id=108461464087"
+    },
+    {
+      "name": "Piknik Çatal Bıçak Takımı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 34900,
+      "old_price_minor": 69900,
+      "image": "https://www.tchibo.com.tr/img/gAwmg7tY/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/190309748836/piknik-catal-bicak-takimi?article_id=137548189111"
+    },
+    {
+      "name": "Mıknatıslı Silikon Klipsler",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 33900,
+      "old_price_minor": 68900,
+      "image": "https://www.tchibo.com.tr/img/gwQ3rUDU/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/125166851146/miknatisli-silikon-klipsler?article_id=119864028083"
+    },
+    {
+      "name": "XL Piknik Örtüsü",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 66900,
+      "old_price_minor": 134900,
+      "image": "https://www.tchibo.com.tr/img/gQwXgfvO/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/155976505470/xl-piknik-ortusu?article_id=167158365168"
+    },
+    {
+      "name": "Plastik Süzgeç »Çilek«",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 64900,
+      "old_price_minor": 107900,
+      "image": "https://www.tchibo.com.tr/img/ggAYDmDu/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/119655506424/plastik-suzgec-cilek?article_id=196028554272"
+    },
+    {
+      "name": "Kuşkonmaz ve Sebze Soyacağı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 55900,
+      "old_price_minor": 69900,
+      "image": "https://www.tchibo.com.tr/img/gggXfTS7/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/162927140522/kuskonmaz-ve-sebze-soyacagi?article_id=146131976017"
+    },
+    {
+      "name": "İkili Güçlü Fırça Seti",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 64900,
+      "old_price_minor": 107900,
+      "image": "https://www.tchibo.com.tr/img/gAwIsr1b/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/196747012661/ikili-guclu-firca-seti?article_id=123492020530"
+    },
+    {
+      "name": "Esnek Meyve ve Sebze Fırçası",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 41900,
+      "old_price_minor": 59900,
+      "image": "https://www.tchibo.com.tr/img/gwwGdxQx/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/117735037062/esnek-meyve-ve-sebze-fircasi?article_id=117913311627"
+    },
+    {
+      "name": "4 Adet Saklama Kutusu",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 59900,
+      "old_price_minor": 119900,
+      "image": "https://www.tchibo.com.tr/img/gwQntsfp/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/120852319179/4-adet-saklama-kutusu?article_id=123474260407"
+    },
+    {
+      "name": "File Buzdolabı Çantası",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 41900,
+      "old_price_minor": 59900,
+      "image": "https://www.tchibo.com.tr/img/gww4eZcW/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/188734339261/file-buzdolabi-cantasi?article_id=172524478322"
+    },
+    {
+      "name": "Şişe Fırçası",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 29900,
+      "old_price_minor": 59900,
+      "image": "https://www.tchibo.com.tr/img/gwQWNwN1/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/159129991224/sise-fircasi?article_id=139789030923"
+    },
+    {
+      "name": "Toplama Kaplı Üniversal Soyucu",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 29900,
+      "old_price_minor": 59900,
+      "image": "https://www.tchibo.com.tr/img/ggAmex3q/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/177377985490/toplama-kapli-universal-soyucu?article_id=115451572863"
+    },
+    {
+      "name": "Al-Götür Müsli Kabı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 53900,
+      "old_price_minor": 89900,
+      "image": "https://www.tchibo.com.tr/img/gwAJwIbs/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/159730067113/al-gotur-musli-kabi?article_id=188592290560"
+    },
+    {
+      "name": "2 Adet Ölçü Kabı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 50900,
+      "old_price_minor": 102900,
+      "image": "https://www.tchibo.com.tr/img/ggwn2KXD/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/105853244185/2-adet-olcu-kabi?article_id=182692297087"
+    },
+    {
+      "name": "Tutamaklı Kap, Büyük",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 50900,
+      "old_price_minor": 102900,
+      "image": "https://www.tchibo.com.tr/img/gQAWvc6q/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/162816064778/tutamakli-kap?article_id=148401007238"
+    },
+    {
+      "name": "Ekstra Büyük Kurulama Bezi",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 29900,
+      "old_price_minor": 49900,
+      "image": "https://www.tchibo.com.tr/img/ggQ2Nwqf/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/124888607029/ekstra-buyuk-kurulama-bezi?article_id=169800803611"
+    },
+    {
+      "name": "3 LED'li Outdoor Kazığı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 49900,
+      "old_price_minor": 99900,
+      "image": "https://www.tchibo.com.tr/img/gQg2fy0u/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/156143673843/3-ledli-outdoor-kazigi?article_id=146836360239"
+    },
+    {
+      "name": "Katlanabilir Düzenleme Kutusu, Yüksek",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 47900,
+      "old_price_minor": 79900,
+      "image": "https://www.tchibo.com.tr/img/gAgXLzXh/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/117321346119/katlanabilir-duzenleme-kutusu?article_id=175220513129"
+    },
+    {
+      "name": "Katlanabilir Düzenleme Kutusu, Alçak",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 47900,
+      "old_price_minor": 79900,
+      "image": "https://www.tchibo.com.tr/img/gAwpebV2/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/117321346119/katlanabilir-duzenleme-kutusu?article_id=173344777336"
+    },
+    {
+      "name": "Banyo Sileceği",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 47900,
+      "old_price_minor": 79900,
+      "image": "https://www.tchibo.com.tr/img/gwQYKENl/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/153101263833/banyo-silecegi?article_id=159057832022"
+    },
+    {
+      "name": "3 Mutfak Havlusu",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 47900,
+      "old_price_minor": 79900,
+      "image": "https://www.tchibo.com.tr/img/ggAoZKCn/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/184702298177/3-mutfak-havlusu?article_id=126654940201"
+    },
+    {
+      "name": "6 Adet Yolculuk için Ayakkabı ve Çamaşır Torbası",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 44900,
+      "old_price_minor": 89900,
+      "image": "https://www.tchibo.com.tr/img/gQQYyaOD/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/145832371356/6-adet-yolculuk-icin-ayakkabi-ve-camasir-torbasi?article_id=143866148111"
+    },
+    {
+      "name": "Pasta Spatulası",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 44900,
+      "old_price_minor": 89900,
+      "image": "https://www.tchibo.com.tr/img/gwAGXnFQ/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/160736685251/pasta-spatulasi?article_id=129809137808"
+    },
+    {
+      "name": "2 Adet Çabuk Kuruyan Mutfak Havlusu",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 41900,
+      "old_price_minor": 69900,
+      "image": "https://www.tchibo.com.tr/img/gQA44CB7/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/193605594786/2-adet-cabuk-kuruyan-mutfak-havlusu?article_id=130406411787"
+    },
+    {
+      "name": "Runner Masa Örtüsü",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 39900,
+      "old_price_minor": 79900,
+      "image": "https://www.tchibo.com.tr/img/gAQHV5Le/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/134965690149/runner-masa-ortusu?article_id=170822848227"
+    },
+    {
+      "name": "2 Adet Üniversal Kablo Düzenleyici",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 39900,
+      "old_price_minor": 56900,
+      "image": "https://www.tchibo.com.tr/img/gwg6UfrR/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/135918882262/2-adet-universal-kablo-duzenleyici?article_id=121952780486"
+    },
+    {
+      "name": "Taşınabilir İnce Beslenme Kutusu",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 39900,
+      "old_price_minor": 79900,
+      "image": "https://www.tchibo.com.tr/img/gQgpv6x4/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/136185730919/tasinabilir-ince-beslenme-kutusu?article_id=196041953363"
+    },
+    {
+      "name": "Döşeme ve Tekstil Fırçası",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 39900,
+      "old_price_minor": 79900,
+      "image": "https://www.tchibo.com.tr/img/ggQ3valT/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/153499077226/doseme-ve-tekstil-fircasi?article_id=182594879274"
+    },
+    {
+      "name": "4 Adet Piknik Tabağı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 39900,
+      "old_price_minor": 79900,
+      "image": "https://www.tchibo.com.tr/img/gQAmyKhw/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/181406452227/4-adet-piknik-tabagi?article_id=141299660697"
+    },
+    {
+      "name": "Mucize Bez",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 35900,
+      "old_price_minor": 59900,
+      "image": "https://www.tchibo.com.tr/img/gAAad9X2/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/173560274781/mucize-bez?article_id=138877803211"
+    },
+    {
+      "name": "2 Adet Silikon Sünger",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 29900,
+      "old_price_minor": 59900,
+      "image": "https://www.tchibo.com.tr/img/ggw28ez5/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/104055918446/2-adet-silikon-sunger?article_id=106585728294"
+    },
+    {
+      "name": "2 Adet Katlanabilir Düzenleme Kutusu",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 44900,
+      "old_price_minor": 74900,
+      "image": "https://www.tchibo.com.tr/img/gAw6j1aK/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/100003753046/2-adet-katlanabilir-duzenleme-kutusu?article_id=181333102351"
+    },
+    {
+      "name": "Katlanabilen Mini Koruyucu Kapak",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 41900,
+      "old_price_minor": 84900,
+      "image": "https://www.tchibo.com.tr/img/gQwmf6Cs/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/100492988515/?article_id=149573013180"
+    },
+    {
+      "name": "3'ü 1 Arada Ayakkabı Fırçası",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 29900,
+      "old_price_minor": 59900,
+      "image": "https://www.tchibo.com.tr/img/gQArsQnR/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/102986496080/3u-1-arada-ayakkabi-fircasi?article_id=101662250766"
+    },
+    {
+      "name": "2 Adet LED Bahçe Lambası, büyük",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 142900,
+      "old_price_minor": 286900,
+      "image": "https://www.tchibo.com.tr/img/gggGbOCD/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/103256481989/2-adet-led-bahce-lambasi?article_id=112078606387"
+    },
+    {
+      "name": "2 Adet LED Bahçe Lambası, küçük",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 114900,
+      "old_price_minor": 229900,
+      "image": "https://www.tchibo.com.tr/img/gAwG7ORV/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/103256481989/2-adet-led-bahce-lambasi?article_id=113954342180"
+    },
+    {
+      "name": "Esnek Toz Toplayıcı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 55900,
+      "old_price_minor": 79900,
+      "image": "https://www.tchibo.com.tr/img/gggYaGX0/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/106886900009/esnek-toz-toplayici?article_id=120983174517"
+    },
+    {
+      "name": "2 Adet Bulaşık Bezi",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 48900,
+      "old_price_minor": 69900,
+      "image": "https://www.tchibo.com.tr/img/ggAoe44L/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/109547138852/2-adet-bulasik-bezi?article_id=183218951435"
+    },
+    {
+      "name": "2 Adet Kapaklı Düzenleme Sandığı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 64900,
+      "old_price_minor": 129900,
+      "image": "https://www.tchibo.com.tr/img/gwwHPRGu/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/113205502301/2-adet-kapakli-duzenleme-sandigi?article_id=138882901099"
+    },
+    {
+      "name": "Buzdolabı İçin Şişe Tutucu",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 34900,
+      "old_price_minor": 69900,
+      "image": "https://www.tchibo.com.tr/img/gggmseVG/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/114613508179/buzdolabi-icin-sise-tutucu?article_id=124055902346"
+    },
+    {
+      "name": "Tutamaklı To-Go Kapı, Küçük",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 68900,
+      "old_price_minor": 114900,
+      "image": "https://www.tchibo.com.tr/img/gQA2vHsp/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/115197941842/tutamakli-to-go-kapi?article_id=152296267030"
+    },
+    {
+      "name": "Tutamaklı To-Go Kapı, Büyük",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 75900,
+      "old_price_minor": 125900,
+      "image": "https://www.tchibo.com.tr/img/gAwGv3bZ/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/115197941842/tutamakli-to-go-kapi?article_id=148544795444"
+    },
+    {
+      "name": "3 Adet Emici Kurulama Bezi",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 39900,
+      "old_price_minor": 79900,
+      "image": "https://www.tchibo.com.tr/img/gAgnyOR0/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/118864126404/3-adet-emici-kurulama-bezi?article_id=103581808008"
+    },
+    {
+      "name": "LED'li Halat",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 95900,
+      "old_price_minor": 119900,
+      "image": "https://www.tchibo.com.tr/img/gAQKINH9/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/118887589743/ledli-halat?article_id=172642205202"
+    },
+    {
+      "name": "4 Adet Dekorlu Tatlı Tabağı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 119900,
+      "old_price_minor": 199900,
+      "image": "https://www.tchibo.com.tr/img/gwAaGRTz/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/119225736160/4-adet-dekorlu-tatli-tabagi?article_id=144864364350"
+    },
+    {
+      "name": "To-go Yoğurt Kabı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 53900,
+      "old_price_minor": 89900,
+      "image": "https://www.tchibo.com.tr/img/ggwYBdva/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/120546129633/to-go-yogurt-kabi?article_id=159803571234"
+    },
+    {
+      "name": "LED'li Mantar Lamba",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 143900,
+      "old_price_minor": 179900,
+      "image": "https://www.tchibo.com.tr/img/gwwYvrvq/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/120816552637/ledli-mantar-lamba?article_id=191140596990"
+    },
+    {
+      "name": "Motifli Perde",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 74900,
+      "old_price_minor": 149900,
+      "image": "https://www.tchibo.com.tr/img/gQwbsSFL/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/121774899259/motifli-perde?article_id=172871403357"
+    },
+    {
+      "name": "5 Adet Temizlik Bezi",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 41900,
+      "old_price_minor": 69900,
+      "image": "https://www.tchibo.com.tr/img/gwgYbzjD/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/121969777737/5-adet-temizlik-bezi?article_id=127240943172"
+    },
+    {
+      "name": "Katlanabilir Düzenleme Kutusu, Küçük Boy",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 33900,
+      "old_price_minor": 56900,
+      "image": "https://www.tchibo.com.tr/img/gwQqkWiD/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/123456902488/katlanabilir-duzenleme-kutusu?article_id=122272907339"
+    },
+    {
+      "name": "Katlanabilir Düzenleme Kutusu, Orta Boy",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 40900,
+      "old_price_minor": 68900,
+      "image": "https://www.tchibo.com.tr/img/gwQ60mBA/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/123456902488/katlanabilir-duzenleme-kutusu?article_id=120397171546"
+    },
+    {
+      "name": "Katlanabilir Düzenleme Kutusu, Büyük Boy",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 47900,
+      "old_price_minor": 79900,
+      "image": "https://www.tchibo.com.tr/img/ggQq0WAE/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/123456902488/katlanabilir-duzenleme-kutusu?article_id=118521435753"
+    },
+    {
+      "name": "Oluklu LED Küre",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 71900,
+      "old_price_minor": 143900,
+      "image": "https://www.tchibo.com.tr/img/gQwpdzuC/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/125492929684/oluklu-led-cam-nesne?article_id=161062144842"
+    },
+    {
+      "name": "Uzatılabilir Süzgeç",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 59900,
+      "old_price_minor": 99900,
+      "image": "https://www.tchibo.com.tr/img/gwA3dWQD/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/127313954086/uzatilabilir-suzgec?article_id=140504768638"
+    },
+    {
+      "name": "4 Adet Saklama Kabı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 83900,
+      "old_price_minor": 119900,
+      "image": "https://www.tchibo.com.tr/img/ggQI58Wu/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/131167196013/4-adet-saklama-kabi?article_id=134157883373"
+    },
+    {
+      "name": "KATLANABİLİR KORUYUCU KAPAK",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 41900,
+      "old_price_minor": 84900,
+      "image": "https://www.tchibo.com.tr/img/gQQGYsHR/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/131219277200/katlanabilir-koruyucu-kapak?article_id=139964715199"
+    },
+    {
+      "name": "Şans Kurbağası",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 54900,
+      "old_price_minor": 109900,
+      "image": "https://www.tchibo.com.tr/img/gQQJv0GA/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/131262629531/sans-kurbagasi?article_id=155717415987"
+    },
+    {
+      "name": "Baza Düzenleyici",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 59900,
+      "old_price_minor": 99900,
+      "image": "https://www.tchibo.com.tr/img/gww62M6x/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/132288464242/baza-duzenleyici?article_id=107909590135"
+    },
+    {
+      "name": "Metal Bulaşık Malzemesi Standı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 44900,
+      "old_price_minor": 89900,
+      "image": "https://www.tchibo.com.tr/img/gwA2MpFg/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/133791903638/metal-bulasik-malzemesi-standi?article_id=162297860439"
+    },
+    {
+      "name": "2 Adet Saklama Kutusu",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 77900,
+      "old_price_minor": 129900,
+      "image": "https://www.tchibo.com.tr/img/gAAaUwWq/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/134173402386/2-adet-saklama-kutusu?article_id=147031616726"
+    },
+    {
+      "name": "Batik Şeritli Masa Koşucu",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 39900,
+      "old_price_minor": 79900,
+      "image": "https://www.tchibo.com.tr/img/gQAVkJ59/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/134814836421/batik-seritli-masa-kosucu?article_id=171032895032"
+    },
+    {
+      "name": "Esnek Şişe Fırçası",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 47900,
+      "old_price_minor": 59900,
+      "image": "https://www.tchibo.com.tr/img/gwA5ApBU/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/136257028679/esnek-sise-fircasi?article_id=104364879554"
+    },
+    {
+      "name": "Pelüş Kırlent, Yazılı, 50 x 50 cm",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 95900,
+      "old_price_minor": 119900,
+      "image": "https://www.tchibo.com.tr/img/ggQ5EW3d/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/139052479024/pelus-kirlent?article_id=149102609006"
+    },
+    {
+      "name": "2 Adet LED Işık Çubuğu",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 44900,
+      "old_price_minor": 89900,
+      "image": "https://www.tchibo.com.tr/img/ggQmifBL/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/141887942677/2-adet-led-isik-cubugu?article_id=133096694335"
+    },
+    {
+      "name": "Büyük Katlanabilir Düzenleme Kutusu",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 53900,
+      "old_price_minor": 89900,
+      "image": "https://www.tchibo.com.tr/img/gAQ6jwrR/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/143076698995/buyuk-katlanabilir-duzenleme-kutusu?article_id=158286031484"
+    },
+    {
+      "name": "Katlanabilir Temizlik Malzemeleri Kovası",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 119900,
+      "old_price_minor": 199900,
+      "image": "https://www.tchibo.com.tr/img/gAAIpvdk/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/143327233007/katlanabilir-temizlik-malzemeleri-kovasi?article_id=193298811307"
+    },
+    {
+      "name": "2 Adet Gofre Pike Mutfak Bezi",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 44900,
+      "old_price_minor": 89900,
+      "image": "https://www.tchibo.com.tr/img/gQgH9dJh/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/144377203476/2-adet-gofre-pike-mutfak-bezi?article_id=125935999171"
+    },
+    {
+      "name": "5 Adet Ekstra İnce Elbise Askısı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 57900,
+      "old_price_minor": 95900,
+      "image": "https://www.tchibo.com.tr/img/gwQ5zdiA/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/144563823746/5-adet-ekstra-ince-elbise-askisi?article_id=169917139264"
+    },
+    {
+      "name": "Kazıyıcılı Bulaşık Fırçası",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 34900,
+      "old_price_minor": 69900,
+      "image": "https://www.tchibo.com.tr/img/gQQGK844/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/147001911101/kaziyicili-bulasik-fircasi?article_id=128411873882"
+    },
+    {
+      "name": "Vakumlu 2 Adet Kanca",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 63900,
+      "old_price_minor": 79900,
+      "image": "https://www.tchibo.com.tr/img/gwwY4T2u/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/151979995604/vakumlu-2-adet-kanca?article_id=163913238863"
+    },
+    {
+      "name": "Tabak \"Stern\"",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 56900,
+      "old_price_minor": 114900,
+      "image": "https://www.tchibo.com.tr/img/gAgHj33O/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/153554732760/tabak-stern?article_id=161590927273"
+    },
+    {
+      "name": "Katlanabilir Salata Kasesi",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 89900,
+      "old_price_minor": 149900,
+      "image": "https://www.tchibo.com.tr/img/gggIZZgw/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/154986201977/katlanabilir-salata-kasesi?article_id=107897582271"
+    },
+    {
+      "name": "Katlanabilir Temizlik Kovası",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 53900,
+      "old_price_minor": 89900,
+      "image": "https://www.tchibo.com.tr/img/gQgWv8rS/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/155630537940/katlanabilir-temizlik-kovasi?article_id=144932014176"
+    },
+    {
+      "name": "Silinebilen Masa Örtüsü, 90 x 90 cm",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 47900,
+      "old_price_minor": 79900,
+      "image": "https://www.tchibo.com.tr/img/ggg4qjAX/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/157992408350/silinebilen-masa-ortusu?article_id=117276261236"
+    },
+    {
+      "name": "Temizlik Bezi Seti",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 24900,
+      "old_price_minor": 49900,
+      "image": "https://www.tchibo.com.tr/img/gggGLi1v/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/158199590031/temizlik-bezi-seti?article_id=128037729804"
+    },
+    {
+      "name": "Taşınabilir Yoğurt Kabı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 44900,
+      "old_price_minor": 89900,
+      "image": "https://www.tchibo.com.tr/img/ggwGdrpd/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/160251259453/tasinabilir-yogurt-kabi?article_id=189002925250"
+    },
+    {
+      "name": "2 Adet Katlanabilir Mutfak Gereci",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 89900,
+      "old_price_minor": 149900,
+      "image": "https://www.tchibo.com.tr/img/gAQYbQeB/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/161018503715/2-adet-katlanabilir-mutfak-gereci?article_id=178333122236"
+    },
+    {
+      "name": "2'si 1 Arada Ayna Sileceği",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 35900,
+      "old_price_minor": 59900,
+      "image": "https://www.tchibo.com.tr/img/gwQHc4AZ/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/162131950831/2si-1-arada-ayna-silecegi?article_id=158668476765"
+    },
+    {
+      "name": "Elektrikli Mini Tıraş Makinesi",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 130900,
+      "old_price_minor": 217900,
+      "image": "https://www.tchibo.com.tr/img/gQQoRMxP/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/162696495502/elektrikli-mini-tiras-makinesi?article_id=145268509925"
+    },
+    {
+      "name": "2 Adet Pasta Servis Tabağı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 68900,
+      "old_price_minor": 137900,
+      "image": "https://www.tchibo.com.tr/img/gAwog0XR/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/163229520397/2-adet-pasta-servis-tabagi?article_id=101655761651"
+    },
+    {
+      "name": "Projektörlü LED'li Gerçek Mum",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 89900,
+      "old_price_minor": 179900,
+      "image": "https://www.tchibo.com.tr/img/gQQ5vpO6/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/163555598935/projektorlu-ledli-gercek-mum?article_id=151644005460"
+    },
+    {
+      "name": "3 Adet Fonksiyonel Kurulama Bezi",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 41900,
+      "old_price_minor": 84900,
+      "image": "https://www.tchibo.com.tr/img/ggg3vmgA/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/164656978172/3-adet-fonksiyonel-kurulama-bezi?article_id=132078589890"
+    },
+    {
+      "name": "Büyük Boy LED'li Seramik Melek",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 119900,
+      "old_price_minor": 149900,
+      "image": "https://www.tchibo.com.tr/img/gQg5BHj0/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/166108336381/ledli-seramik-melek?article_id=164553259059"
+    },
+    {
+      "name": "Derz Temizleme Fırçası, yumuşak/sert",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 35900,
+      "old_price_minor": 59900,
+      "image": "https://www.tchibo.com.tr/img/gQwntZVp/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/173098984741/derz-temizleme-fircasi-yumusak-sert?article_id=107108021610"
+    },
+    {
+      "name": "4 Adet Yuvarlak Amerikan Servisi",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 39900,
+      "old_price_minor": 79900,
+      "image": "https://www.tchibo.com.tr/img/ggQHMvYg/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/174983922885/4-adet-yuvarlak-amerikan-servisi?article_id=176580865582"
+    },
+    {
+      "name": "LED'li Cam Küre »Yapraklar«",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 179900,
+      "old_price_minor": 299900,
+      "image": "https://www.tchibo.com.tr/img/gwApQA5a/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/176300069592/ledli-cam-kure-yapraklar?article_id=189335480828"
+    },
+    {
+      "name": "Elektrikli Kozmetik Tıraş Makinesi",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 84900,
+      "old_price_minor": 169900,
+      "image": "https://www.tchibo.com.tr/img/gwQ2eJcb/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/178865110241/elektrikli-kozmetik-tiras-makinesi?article_id=171140192626"
+    },
+    {
+      "name": "3 Adet Üniversal Temizlik Bezi",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 49900,
+      "old_price_minor": 71900,
+      "image": "https://www.tchibo.com.tr/img/gAgY6ikM/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/180177010182/3-adet-universal-temizlik-bezi?article_id=126024378925"
+    },
+    {
+      "name": "Takı Saklama Kutusu",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 89900,
+      "old_price_minor": 179900,
+      "image": "https://www.tchibo.com.tr/img/gAQnNj3h/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/181131547133/taki-saklama-kutusu?article_id=184745529244"
+    },
+    {
+      "name": "Toplama Kabı Bulunan Mini Rende",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 71900,
+      "old_price_minor": 119900,
+      "image": "https://www.tchibo.com.tr/img/ggAqkzcx/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/181696091804/toplama-kabi-bulunan-mini-rende?article_id=113524789650"
+    },
+    {
+      "name": "3 Üniversal Temizlik Bezi",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 41900,
+      "old_price_minor": 69900,
+      "image": "https://www.tchibo.com.tr/img/gAQ3LEDn/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/182463571390/3-universal-temizlik-bezi?article_id=140753539004"
+    },
+    {
+      "name": "Metal LED'li Dış Mekan Yıldızı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 239900,
+      "old_price_minor": 479900,
+      "image": "https://www.tchibo.com.tr/img/ggAW88mg/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/189354976561/metal-ledli-dis-mekan-yildizi?article_id=132125697139"
+    },
+    {
+      "name": "Ayakkabı İçin Yıkama Filesi",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 143900,
+      "old_price_minor": 179900,
+      "image": "https://www.tchibo.com.tr/img/gAAK2DXr/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/195919866099/ayakkabi-icin-yikama-filesi?article_id=189870015518"
+    },
+    {
+      "name": "2 Adet Elbise Kılıfı",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 44900,
+      "old_price_minor": 89900,
+      "image": "https://www.tchibo.com.tr/img/gww3ORs7/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/199053462861/2-adet-elbise-kilifi?article_id=181695238565"
+    },
+    {
+      "name": "Dekoratif Suni Post",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 89900,
+      "old_price_minor": 149900,
+      "image": "https://www.tchibo.com.tr/img/ggQJiAdi/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/199355405641/dekoratif-suni-post?article_id=191297784287"
+    },
+    {
+      "name": "Yumuşak Battaniye, 150 x 200 cm",
+      "brand": null,
+      "quantity_text": null,
+      "price_minor": 95900,
+      "old_price_minor": 159900,
+      "image": "https://www.tchibo.com.tr/img/gwwHEWYI/900/image.jpeg",
+      "page_index": null,
+      "source_url": "https://www.tchibo.com.tr/products/199474974917/yumusak-battaniye-150-x-200-cm?article_id=164170392917"
+    }
+  ]
+}
